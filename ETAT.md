@@ -149,7 +149,8 @@
 - Tests sur téléphone (iPhone + Android) : GPS réel, voix MP3 et voix du téléphone, vidéos et sous-titres.
 
 ## Derniers faits (une ligne chacun ; détail dans ETAT_ARCHIVE.md)
-- 26/11 Claude Code (session promo) : teaser « Je code un jeu… » (21 s, FR, validé par Gonzalo) monté par `promo/monter_teaser.py` (sons CC0 + Earshot, voix OmniVoice) ; PROGRAMMÉ le 27/11 à 08:00 Paris : reel 9:16 sur Facebook + Instagram Dordrone (Business Suite), Short 1:1 sur YouTube DORDRONE (https://youtube.com/shorts/tTybx1bDBEo, IA déclarée). ⚠ L'extrait « Voyageurs… vous voici enfin » vient de l'intro v4 : vérifier qu'il ne contient pas la musique CapCut.
+- 28/11 Claude Code (session promo) : vidéo de LANCEMENT du 15/12 (31,6 s, FR, voix d'Aymeric OmniVoice, validée par Gonzalo) montée par `promo/lancement_15-12/monter_lancement.py` ; carte finale « 20 codes testeurs offerts · valables 15 jours · à jouer sur place, à Saint-Geniès » + « Écris TEMPLIER en message privé » (jamais « de chez vous ») ; PROGRAMMÉE le 28/11 à 18:00 Paris sur Facebook + Instagram Dordrone, YouTube DORDRONE (https://youtube.com/shorts/rQxrVpc7_Zs) et TikTok.
+- 26/11 Claude Code (session promo) : teaser « Je code un jeu… » (21 s, FR, validé par Gonzalo) monté par `promo/monter_teaser.py` (sons CC0 + Earshot, voix OmniVoice) ; PROGRAMMÉ le 27/11 à 08:00 Paris : reel 9:16 sur Facebook + Instagram Dordrone (Business Suite), Short 1:1 sur YouTube DORDRONE (https://youtube.com/shorts/tTybx1bDBEo, IA déclarée). + 27/11 13 h 56 : PUBLIÉ sur TikTok (compte de Gonzalo, version sans musique CapCut, étiquettes IA + « Ta marque ») → SUPPRIMÉ par TikTok 2 min après (décision automatique, « Règles de la communauté ») → appel fait par Gonzalo le 27/11, ACCEPTÉ : le teaser est de nouveau public sur TikTok. ⚠ L'extrait « Voyageurs… vous voici enfin » vient de l'intro v4 : vérifier qu'il ne contient pas la musique CapCut.
 - 20/11 Claude Code : PUBLIÉ sw v24 (accord de Gonzalo) = correction des énigmes vides de la v23 + énigmes par niveau (variantes c/g), x1 refait (+ x1t), chapelle Chevalier KC, 502 voix de Claude chat. Vérifié en ligne (escape-game-dordogne.fr) : v24 servie, 33 étapes dont 28 chiffrées, aucune réponse en clair, énigme p0 affichée avec champ + Valider + Indice.
 - 08/11 Claude chat : voix MP3 d'Aymeric branchées et en ligne (sw v17).
 - 07/11 Claude chat : sw v13 → v16 (bouton panneau, étapes silencieuses, réponses tolérantes aux fautes, sceaux de fin) — voir `CONSIGNES_FAIT_PAR_CLAUDE_07-11.md`.
@@ -298,3 +299,25 @@
   ✅ 27/11 PUBLIÉ (accord de Gonzalo), sans les changements partenaires de vitrine.js.
   Point 2 vérifié dans le code : `panneauToujours() = DEBUG || estTesteur()`, rien ne dépend de la vente → OK, rien à changer.
 - earshot installé sur le PC de Gonzalo (sons gratuits) : `fabriquer_rires.bat` = exemple d'utilisation. Crédits Runway restants : ~67.
+
+## 28/11 soir (Claude chat) — codes TEMPLIER
+- 1re demande : Katy Scarlett (commentaire FB) → code testeur SG-WG74-FW, envoyé en MP Messenger le 28/11 (une réponse publique avec le code a été supprimée ~50 min après). Suivi : `promo/lancement_15-12/demandes_templier.md` + feuille « Codes TEMPLIER » (https://claude.ai/artifact/4dhcLsGeTfpcUegtj45HYn) + copie Drive « Escape Game Dordogne ».
+- Nouveau texte pour la tâche « Veille TEMPLIER (codes testeurs) » : `promo/lancement_15-12/consigne_veille_templier.md` (à coller par Gonzalo dans l'appli). Idée : réserve de 29 codes créés d'avance (en attente du « oui » de Gonzalo).
+- Message type : lien = accueil du site (pas le mode testeur) + « ne tape le code QUE sur place ».
+- ➡ Idée pour Code (à valider par Gonzalo) : type de code « Testeur sur place » = 1re activation seulement à < 2 km de Saint-Geniès, puis 15 jours.
+
+- ➡ 30/11 (Claude chat) : `CONSIGNES_NIVEAU_DEFAUT_30-11.md` — écran « Choisissez votre quête » : présélectionner Écuyer au lieu de Grand Maître (correction d'une ligne dans ecranNiveau).
+
+## 01/12 (Claude chat) : retours du test terrain de Gonzalo
+- Énigme finale trop facile (1327 donné deux fois) : voir `CONSIGNES_ENIGME_FINALE_01-12.md`, idée validée par Gonzalo.
+- Voix avec un petit bout en trop à la fin (eau de neige p1, fanfare d1-d3) : comparatif dans `Dossier des modifications/6_Voix a couper/ECOUTER.html`. Gonzalo écoute et choisit, consigne de coupe à suivre.
+- Panneaux de l eau de neige collés par l humidité : problème matériel, pas l app.
+- 01/12 22:40 : voix finale + avertissement validées par Gonzalo, tout est prêt pour Claude Code (CONSIGNES_ENIGME_FINALE_01-12.md).
+- ✅ 01/12 (Claude Code) CONSIGNES_ENIGME_FINALE appliquées EN LOCAL, NON PUBLIÉ (sw v26 / VERSION_APP v26) :
+  - app.js `fragmentsAffiches()` : finale ET carnet montrent les chiffres dans l'ordre où l'équipe les a trouvés
+    (`S.ordreFragments`), anciennes parties = mélange stable ; jamais 1327 (testé pour les 3 niveaux : 1372, 2731, 3217…).
+    Validation inchangée (1372 refusé, 1327 → fin).
+  - episode.json rechiffré (récit « vingt ans après », question, indices 1307 + 20, avertissement clapets).
+  - Voix OmniVoice copiées (avertissement + final_* ×3 langues), index.json fusionné (textes = épisode, vérifiés) ;
+    d1_question / d2_question FR coupées de 0,1 s (index : 4,4 s / 3,0 s : l'encodeur ajoute ~0,05 s de silence au début).
+  - ⚠ app.js contient toujours les changements partenaires (?pv=) non publiés : à la publication, ne prendre que les morceaux de la finale.

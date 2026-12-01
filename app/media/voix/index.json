@@ -457,23 +457,23 @@
   },
   "final_question": {
    "fichier": "media/voix/fr/final_question.mp3",
-   "duree": 7.2,
-   "texte": "Assemblez vos quatre chiffres, chacun à sa place, pour former le code de mon secret."
+   "duree": 7.1,
+   "texte": "Remettez vos quatre chiffres dans le bon ordre : ils forment l'année où fut bâtie la chapelle du Cheylard."
   },
   "final_recit": {
    "fichier": "media/voix/fr/final_recit.mp3",
-   "duree": 14.6,
-   "texte": "Vingt ans après ma fuite, en 1327, Gaubert la Chaminade fit bâtir la chapelle du Cheylard… et y fit peindre saint Georges, apparu aux croisés. Ce n'était pas un hasard."
+   "duree": 12.6,
+   "texte": "Vingt ans après l'arrestation de mes frères, Gaubert la Chaminade fit bâtir la chapelle du Cheylard… et y fit peindre saint Georges, apparu aux croisés. Ce n'était pas un hasard."
   },
   "final_indice1": {
    "fichier": "media/voix/fr/final_indice1.mp3",
-   "duree": 3.9,
-   "texte": "Ouvrez le carnet : chaque chiffre a sa place."
+   "duree": 6.1,
+   "texte": "Souvenez-vous du blason caché : en quelle année le roi fit-il arrêter mes frères ?"
   },
   "final_indice2": {
    "fichier": "media/voix/fr/final_indice2.mp3",
-   "duree": 4.9,
-   "texte": "C'est une année : celle où l'on bâtit la chapelle du Cheylard."
+   "duree": 3.3,
+   "texte": "1307… et vingt ans de plus."
   },
   "intro": {
    "fichier": "media/voix/fr/intro.mp3",
@@ -482,8 +482,8 @@
   },
   "avertissement": {
    "fichier": "media/voix/fr/avertissement.mp3",
-   "duree": 18.5,
-   "texte": "Attention à la circulation dans le bourg. Respectez les lieux : l'église est un lieu de culte, entrez en silence et pas pendant les offices. Frère Aymeric et son secret sont une fiction ; les lieux, les dates et les familles sont réels."
+   "duree": 28.2,
+   "texte": "Attention à la circulation dans le bourg. Respectez les lieux : l'église est un lieu de culte, entrez en silence et pas pendant les offices. Frère Aymeric et son secret sont une fiction ; les lieux, les dates et les familles sont réels. Sur les totems, les clapets peuvent coller à cause de l'humidité : ils sont un peu décalés, poussez doucement le bord qui dépasse pour les séparer, puis soulevez."
   },
   "sceau_or": {
    "fichier": "media/voix/fr/sceau_or.mp3",
@@ -2159,23 +2159,23 @@
   },
   "final_question": {
    "fichier": "media/voix/en/final_question.mp3",
-   "duree": 6.6,
-   "texte": "Put your four digits together, each in its place, to form the code of my secret."
+   "duree": 6.9,
+   "texte": "Put your four digits in the right order: they form the year the Cheylard chapel was built."
   },
   "final_recit": {
    "fichier": "media/voix/en/final_recit.mp3",
-   "duree": 16.3,
-   "texte": "Twenty years after my escape, in 1327, Gaubert la Chaminade had the Cheylard chapel built… and had Saint George painted there, who appeared to the crusaders. It was no coincidence."
+   "duree": 14.4,
+   "texte": "Twenty years after my brothers were arrested, Gaubert la Chaminade had the Cheylard chapel built… and had Saint George painted there, who appeared to the crusaders. It was no coincidence."
   },
   "final_indice1": {
    "fichier": "media/voix/en/final_indice1.mp3",
-   "duree": 3.9,
-   "texte": "Open the notebook: each digit has its place."
+   "duree": 6.7,
+   "texte": "Remember the hidden coat of arms: in which year did the King have my brothers arrested?"
   },
   "final_indice2": {
    "fichier": "media/voix/en/final_indice2.mp3",
-   "duree": 4.4,
-   "texte": "It is a year: the year the Cheylard chapel was built."
+   "duree": 3.0,
+   "texte": "1307… plus twenty years."
   },
   "intro": {
    "fichier": "media/voix/en/intro.mp3",
@@ -2184,8 +2184,8 @@
   },
   "avertissement": {
    "fichier": "media/voix/en/avertissement.mp3",
-   "duree": 17.9,
-   "texte": "Watch out for traffic in the village. Respect the places: the church is a place of worship, enter quietly and not during services. Brother Aymeric and his secret are fiction; the places, dates and families are real."
+   "duree": 27.6,
+   "texte": "Watch out for traffic in the village. Respect the places: the church is a place of worship, enter quietly and not during services. Brother Aymeric and his secret are fiction; the places, dates and families are real. On the posts, the flaps can stick together in damp weather: they overlap slightly, so gently push the edge that sticks out to separate them, then lift."
   },
   "sceau_or": {
    "fichier": "media/voix/en/sceau_or.mp3",
@@ -3861,23 +3861,23 @@
   },
   "final_question": {
    "fichier": "media/voix/es/final_question.mp3",
-   "duree": 7.4,
-   "texte": "Juntad vuestras cuatro cifras, cada una en su sitio, para formar el código de mi secreto."
+   "duree": 7.8,
+   "texte": "Poned vuestras cuatro cifras en el orden correcto: forman el año en que se construyó la capilla del Cheylard."
   },
   "final_recit": {
    "fichier": "media/voix/es/final_recit.mp3",
-   "duree": 17.2,
-   "texte": "Veinte años después de mi huida, en 1327, Gaubert la Chaminade mandó construir la capilla del Cheylard… y pintar en ella a san Jorge, aparecido a los cruzados. No fue casualidad."
+   "duree": 13.8,
+   "texte": "Veinte años después del arresto de mis hermanos, Gaubert la Chaminade mandó construir la capilla del Cheylard… y pintar en ella a san Jorge, aparecido a los cruzados. No fue casualidad."
   },
   "final_indice1": {
    "fichier": "media/voix/es/final_indice1.mp3",
-   "duree": 3.9,
-   "texte": "Abrid el cuaderno: cada cifra tiene su sitio."
+   "duree": 6.0,
+   "texte": "Recordad el escudo escondido: ¿en qué año mandó el rey arrestar a mis hermanos?"
   },
   "final_indice2": {
    "fichier": "media/voix/es/final_indice2.mp3",
-   "duree": 4.8,
-   "texte": "Es un año: el de la construcción de la capilla del Cheylard."
+   "duree": 3.4,
+   "texte": "1307… y veinte años más."
   },
   "intro": {
    "fichier": "media/voix/es/intro.mp3",
@@ -3886,8 +3886,8 @@
   },
   "avertissement": {
    "fichier": "media/voix/es/avertissement.mp3",
-   "duree": 19.5,
-   "texte": "Cuidado con el tráfico en el pueblo. Respetad los lugares: la iglesia es un lugar de culto, entrad en silencio y no durante los oficios. Fray Aymeric y su secreto son ficción; los lugares, las fechas y las familias son reales."
+   "duree": 30.9,
+   "texte": "Cuidado con el tráfico en el pueblo. Respetad los lugares: la iglesia es un lugar de culto, entrad en silencio y no durante los oficios. Fray Aymeric y su secreto son ficción; los lugares, las fechas y las familias son reales. En los tótems, las solapas pueden pegarse por la humedad: están un poco desplazadas, empujad suavemente el borde que sobresale para separarlas y luego levantadlas."
   },
   "sceau_or": {
    "fichier": "media/voix/es/sceau_or.mp3",

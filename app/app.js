@@ -416,10 +416,31 @@ function casesFragments() {
   return cases.map(x => S.fragments[x.i]);   // undefined : pas encore trouvé
 }
 function fragmentsManquants() { return casesFragments().filter(f => f === undefined).length; }
+// 01/12 (retour terrain) : à l'écran, les chiffres ne sont JAMAIS montrés à leur place dans le code
+// (sinon l'énigme finale est donnée). Ordre = ordre où l'équipe les a trouvés (S.ordreFragments) ;
+// parties plus anciennes : mélange stable (même ordre à chaque réouverture). Les « ? » restent à la fin.
+function fragmentsAffiches() {
+  const cases = S.ordre.map(i => ({ i, e: resoudre(i) })).filter(x => x.e.fragment !== undefined && x.e.fragment !== null);
+  cases.sort((a, b) => (a.e.position || 99) - (b.e.position || 99));
+  const juste = cases.map(x => S.fragments[x.i]);
+  let graine = 0;
+  for (const c of String(S.partie || S.debut || '')) graine = (graine * 31 + c.charCodeAt(0)) >>> 0;
+  const melange = i => ((i + 1) * 2654435761 + graine) >>> 0 & 0xffff;
+  const rang = i => { const k = (S.ordreFragments || []).indexOf(i); return k < 0 ? 1000 + melange(i) : k; };
+  const trouves = cases.filter(x => S.fragments[x.i] !== undefined).sort((a, b) => rang(a.i) - rang(b.i)).map(x => S.fragments[x.i]);
+  if (trouves.length === juste.length && trouves.length > 1 && trouves.join('') === juste.join('')) {
+    trouves.push(trouves.shift());                       // jamais le bon ordre
+    if (trouves.join('') === juste.join('')) trouves.reverse();
+  }
+  return trouves.concat(Array(juste.length - trouves.length).fill(undefined));
+}
 function reussir() {
   if (S.phase === 'final') { terminer(); return; }
   const e = resoudre(S.idx);
-  if (e.fragment !== undefined && e.fragment !== null) S.fragments[S.idx] = String(e.fragment);
+  if (e.fragment !== undefined && e.fragment !== null) {
+    S.fragments[S.idx] = String(e.fragment);
+    S.ordreFragments = (S.ordreFragments || []).filter(i => i !== S.idx).concat(S.idx);
+  }
   S.phase = 'apres';
   sauver();
   afficher();
@@ -1103,7 +1124,7 @@ function ecranCode(v) {
 }
 // ---------- 18/11 soir : mode testeur ----------
 // Code « Testeur » (admin) : 15 jours, partout, avec « Je suis devant le panneau » et « Signaler un problème ».
-const VERSION_APP = 'v24';
+const VERSION_APP = 'v26';
 function estTesteur() {
   const a = slugEpisode && lire(cleAcces());
   return !!(a && a.testeur && !accesPerime());
@@ -1262,7 +1283,7 @@ function changerLangue(l) {
 function nouvelEtat(equipe, parcours, niveau) {
   return {
     equipe, parcours, niveau, partie: idAleatoire(), ordre: calculerOrdre(parcours, niveau), rang: 0, debut: Date.now(), fin: null, penalite: 0, idx: 0, phase: null,
-    voix: true, variantes: {}, indices: {}, solutions: {}, fragments: {}, vues: []
+    voix: true, variantes: {}, indices: {}, solutions: {}, fragments: {}, ordreFragments: [], vues: []
   };
 }
 // Après l'écran d'équipe : trajet jusqu'au panneau de la vidéo de bienvenue, ou la vidéo tout de suite, ou le jeu.
@@ -1560,7 +1581,7 @@ function zoneIndices(v, e) {
 }
 
 function zoneFragments() {
-  const cases = casesFragments();
+  const cases = fragmentsAffiches();
   if (!cases.length) return null;
   const trouves = cases.filter(f => f !== undefined).length;
   return el('div', {},
