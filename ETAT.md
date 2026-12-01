@@ -313,7 +313,8 @@
 - Voix avec un petit bout en trop à la fin (eau de neige p1, fanfare d1-d3) : comparatif dans `Dossier des modifications/6_Voix a couper/ECOUTER.html`. Gonzalo écoute et choisit, consigne de coupe à suivre.
 - Panneaux de l eau de neige collés par l humidité : problème matériel, pas l app.
 - 01/12 22:40 : voix finale + avertissement validées par Gonzalo, tout est prêt pour Claude Code (CONSIGNES_ENIGME_FINALE_01-12.md).
-- ✅ 01/12 (Claude Code) CONSIGNES_ENIGME_FINALE appliquées EN LOCAL, NON PUBLIÉ (sw v26 / VERSION_APP v26) :
+- ✅ 01/12 (Claude Code) CONSIGNES_ENIGME_FINALE appliquées et PUBLIÉES (accord de Gonzalo, commit 7db01c9, sw v26 vérifié en ligne,
+  sans les changements partenaires) :
   - app.js `fragmentsAffiches()` : finale ET carnet montrent les chiffres dans l'ordre où l'équipe les a trouvés
     (`S.ordreFragments`), anciennes parties = mélange stable ; jamais 1327 (testé pour les 3 niveaux : 1372, 2731, 3217…).
     Validation inchangée (1372 refusé, 1327 → fin).
