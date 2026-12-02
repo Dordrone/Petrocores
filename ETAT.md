@@ -10,7 +10,7 @@
 1. **À FAIRE EN PRIORITÉ : Écuyer présélectionné par défaut** sur l'écran « Choisissez votre quête » (propositions de parcours),
    au lieu de Grand Maître. Toujours PAS appliqué au 02/12 (vérifié dans app/app.js). Détail : `CONSIGNES_NIVEAU_DEFAUT_30-11.md`.
    Tester, montrer à Gonzalo, publier après son accord.
-   ✅ 02/12 (Claude Code) FAIT EN LOCAL, NON PUBLIÉ (sw v27 / VERSION_APP v27) : ecranNiveau → `choisi = S.niveau ouvert ? S.niveau : 'ecuyer'`.
+   ✅ 02/12 (Claude Code) PUBLIÉ avec l'accord de Gonzalo (commit 187cae3, sw v27 vérifié en ligne, sans les changements partenaires) : ecranNiveau → `choisi = S.niveau ouvert ? S.niveau : 'ecuyer'`.
    Testé : nouvelle partie → Écuyer ; code tapé en cours de partie (niveauSuite) → Écuyer ; Chevalier déjà choisi → reste Chevalier.
    À la publication : ne pas prendre les changements partenaires (?pv=) de app.js.
 2. **Outils IA de Gonzalo (déc. 2026)** :
