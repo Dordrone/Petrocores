@@ -1124,7 +1124,7 @@ function ecranCode(v) {
 }
 // ---------- 18/11 soir : mode testeur ----------
 // Code « Testeur » (admin) : 15 jours, partout, avec « Je suis devant le panneau » et « Signaler un problème ».
-const VERSION_APP = 'v26';
+const VERSION_APP = 'v27';
 function estTesteur() {
   const a = slugEpisode && lire(cleAcces());
   return !!(a && a.testeur && !accesPerime());
@@ -1385,7 +1385,8 @@ function ecranAccueil(v) {
 // « Choisissez votre quête » : au départ (avec ou sans code), et de nouveau quand un code est saisi en cours de partie.
 function ecranNiveau(v) {
   const max = rangNiveau(niveauMax());
-  let choisi = S.niveauSuite || !S.niveau || rangNiveau(S.niveau) > max ? NIVEAUX[max] : S.niveau;
+  // 02/12 (Gonzalo) : Écuyer présélectionné par défaut ; on garde le niveau déjà choisi s'il est ouvert (aussi après un code tapé en cours de partie).
+  let choisi = (S.niveau && rangNiveau(S.niveau) <= max) ? S.niveau : 'ecuyer';
   v.append(el('h1', {}, t('niveauChoisir')));
   const cartes = NIVEAUX.map((id, r) => {
     const n = ep.niveaux[id], ouvert = r <= max;

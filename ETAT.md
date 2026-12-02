@@ -6,6 +6,24 @@
 > dans « Derniers faits » (le détail va à la fin de `ETAT_ARCHIVE.md`). Les fichiers `CONSIGNES_*.md` gardent le détail de chaque demande.
 > Carte du code et des documents : `graphify-out/GRAPH_REPORT.md` (graphe du 12/11, textes + code).
 
+## ⚠ À LIRE EN PREMIER (02/12, Claude chat, à la demande de Gonzalo)
+1. **À FAIRE EN PRIORITÉ : Écuyer présélectionné par défaut** sur l'écran « Choisissez votre quête » (propositions de parcours),
+   au lieu de Grand Maître. Toujours PAS appliqué au 02/12 (vérifié dans app/app.js). Détail : `CONSIGNES_NIVEAU_DEFAUT_30-11.md`.
+   Tester, montrer à Gonzalo, publier après son accord.
+   ✅ 02/12 (Claude Code) FAIT EN LOCAL, NON PUBLIÉ (sw v27 / VERSION_APP v27) : ecranNiveau → `choisi = S.niveau ouvert ? S.niveau : 'ecuyer'`.
+   Testé : nouvelle partie → Écuyer ; code tapé en cours de partie (niveauSuite) → Écuyer ; Chevalier déjà choisi → reste Chevalier.
+   À la publication : ne pas prendre les changements partenaires (?pv=) de app.js.
+2. **Outils IA de Gonzalo (déc. 2026)** :
+   - Runway : abonnement résilié, mais il RESTE quelques crédits utilisables (~67 au 26/11). On peut s'en servir,
+     toujours avec l'accord de Gonzalo à chaque fois, SANS JAMAIS dépasser les crédits restants (pas de recharge, pas d'achat).
+   - Nouveaux forfaits : **ElevenLabs Starter** (voix, sur son compte xlloollx.gm@gmail.com) et **Kling AI** (vidéo).
+     Gonzalo prévoit de les résilier le 1er janvier 2027.
+   - La règle CRÉDITS de CLAUDE.md vaut pour eux aussi : jamais de génération ElevenLabs ou Kling sans son « oui ».
+     Proposer d'abord quoi + coût estimé. Les voix d'Aymeric restent faites GRATUITEMENT avec OmniVoice (local)
+     sauf avis contraire de Gonzalo.
+3. **Rangement des dossiers (02/12)** : voir la rubrique « RANGEMENT » en fin de fichier
+   (nouveau dossier `Documents\Site webClaude\ESCAPE GAMES - TRAVAIL\`).
+
 ## Où en est-on (12/11)
 - En ligne : https://dordrone.github.io/Petrocores/app/ — **sw v17** (voix enregistrées d'Aymeric). Vrai jeu : `?episode=saint-genies` ;
   démo : `?episode=demo` (bouton « Démo (test) » sur l'accueil seulement avec `?debug=1`).
@@ -322,3 +340,13 @@
   - Voix OmniVoice copiées (avertissement + final_* ×3 langues), index.json fusionné (textes = épisode, vérifiés) ;
     d1_question / d2_question FR coupées de 0,1 s (index : 4,4 s / 3,0 s : l'encodeur ajoute ~0,05 s de silence au début).
   - ⚠ app.js contient toujours les changements partenaires (?pv=) non publiés : à la publication, ne prendre que les morceaux de la finale.
+
+## 02/12 (Claude chat) : RANGEMENT des dossiers (accord de Gonzalo)
+- Nouveau dossier À CÔTÉ du dépôt : `Documents\Site webClaude\ESCAPE GAMES - TRAVAIL\` (Saint-Genies, Saint-Amand-de-Coly, Montignac, Salignac, Commun, Archives). Le dépôt `Preparation SCAPEGAME` ne bouge pas.
+- DÉPLACÉS hors du dépôt (aucun fichier suivi par git) :
+  · `Dossier des modifications\` → `ESCAPE GAMES - TRAVAIL\Saint-Genies\Dossier des modifications\` ⚠ Claude Code : `promo/lancement_15-12/monter_lancement.py` (ACCUEIL, MUSIQUE) pointe encore vers l'ancien chemin. À corriger s'il doit être relancé.
+  · `Photos iCloud\` → `ESCAPE GAMES - TRAVAIL\Saint-Genies\Photos iCloud\`
+  · Toutes les CONSIGNES_*.md déjà appliquées (dont ENIGME_FINALE_01-12, publiée en v26) + CORRECTIONS_TERRAIN, PROMPT_FABLE, CGV_BROUILLON, VITRINE_TEXTES, publier_v13.ps1, fabriquer_rires.bat → `ESCAPE GAMES - TRAVAIL\Archives\consignes terminees\`
+  · QR_Petrocores_test.* → Saint-Genies\QR test ; telecharger_sons.py, installer_ffmpeg.* → Commun
+- Restent à la racine : CONSIGNES_NIVEAU_DEFAUT_30-11.md (PAS encore appliquée : Écuyer par défaut), earshot (install pip -e), sons_petrocores, promo, PRIVE_ne_pas_publier, Petrocores_Saint-Genies_Etape1.xlsx (lu par maj_xls.py).
+- Les nouvelles consignes iront toujours à la racine du dépôt ; une fois appliquées → Archives.
