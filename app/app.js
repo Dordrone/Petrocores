@@ -900,6 +900,8 @@ function jouerVideo(chemin, suite) {
   };
   const video = el('video', { preload: 'auto', playsInline: true, onended: fermer });
   video.setAttribute('playsinline', '');
+  // 03/12 : le bouton 🔇 du jeu coupe aussi le son des vidéos (bruitages des animations, voix).
+  video.muted = !!(S && S.voix === false);
   const montrerSousTitres = () => {
     const pistes = [...video.querySelectorAll('track')];
     const voulue = pistes.find(p => p.srclang === langue && !p.dataset.ko) || pistes.find(p => p.srclang === 'fr' && !p.dataset.ko);
@@ -1124,7 +1126,7 @@ function ecranCode(v) {
 }
 // ---------- 18/11 soir : mode testeur ----------
 // Code « Testeur » (admin) : 15 jours, partout, avec « Je suis devant le panneau » et « Signaler un problème ».
-const VERSION_APP = 'v27';
+const VERSION_APP = 'v28';
 function estTesteur() {
   const a = slugEpisode && lire(cleAcces());
   return !!(a && a.testeur && !accesPerime());
