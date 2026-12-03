@@ -13,6 +13,13 @@
    épisode rechiffré. Nouveau : le bouton 🔇 du jeu coupe aussi le son des vidéos. Les mp4 ne sont PAS précachés (le sw laisse les mp4
    au réseau, l'iPhone les lit par morceaux) : comme les autres vidéos, elles se chargent sur place. Consignes rangées dans
    ESCAPE GAMES - TRAVAIL\Archives\consignes terminees\.
+0bis. **03/12 — NOUVEAU : `CONSIGNES_ANIMATION_LE_TRAIN_03-12.md`** : animation du totem « Le train » (p2), vidéo 9:16 AVEC SON à afficher en entier.
+   Ligne déjà ajoutée dans fabriquer_episode.py ; copier le mp4, rechiffrer, montrer la version locale à Gonzalo, publier après son accord.
+0ter. **03/12 — NOUVEAU : `CONSIGNES_ANIMATION_EAU_DE_NEIGE_03-12.md`** : animation du totem « L'eau de neige » (p1), 3:4 AVEC SON.
+   Ligne déjà ajoutée dans fabriquer_episode.py ; à faire dans la même version que le train (0bis).
+   ✅ 03/12 (Claude Code) 0bis + 0ter PUBLIÉS avec l'accord de Gonzalo (commit 8817911, sw v29, sans les changements partenaires) :
+   2 mp4 dans app/media/, épisode rechiffré. Aucun changement de code : #intro video est déjà en object-fit: contain sur fond noir,
+   la vidéo 9:16 du train s'affiche en entier (vérifié en 375x812). Consignes rangées dans les archives.
 1. **À FAIRE EN PRIORITÉ : Écuyer présélectionné par défaut** sur l'écran « Choisissez votre quête » (propositions de parcours),
    au lieu de Grand Maître. Toujours PAS appliqué au 02/12 (vérifié dans app/app.js). Détail : `CONSIGNES_NIVEAU_DEFAUT_30-11.md`.
    Tester, montrer à Gonzalo, publier après son accord.
