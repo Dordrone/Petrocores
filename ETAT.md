@@ -7,6 +7,12 @@
 > Carte du code et des documents : `graphify-out/GRAPH_REPORT.md` (graphe du 12/11, textes + code).
 
 ## ⚠ À LIRE EN PREMIER (02/12, Claude chat, à la demande de Gonzalo)
+0. **03/12 — PRIORITÉ : `CONSIGNES_MISE_EN_PLACE_ANIMATIONS_03-12.md`** : intégrer les 4 animations (La pierre, La Lauze, Abbé Delprat, Bienvenue), MONTRER LA VERSION LOCALE à Gonzalo, publier seulement après son accord. Faire aussi le point 1 ci-dessous (Écuyer par défaut) dans la même version.
+   ✅ 03/12 (Claude Code) PUBLIÉ avec l'accord de Gonzalo (commit 089ea39, sw v28, sans les changements partenaires) : 5 mp4 dans app/media/,
+   ligne `_par_id["p0"]["video_apres"]` ajoutée dans fabriquer_episode.py (le moteur gérait déjà `video_apres` et `video` des variantes d1c/d1g),
+   épisode rechiffré. Nouveau : le bouton 🔇 du jeu coupe aussi le son des vidéos. Les mp4 ne sont PAS précachés (le sw laisse les mp4
+   au réseau, l'iPhone les lit par morceaux) : comme les autres vidéos, elles se chargent sur place. Consignes rangées dans
+   ESCAPE GAMES - TRAVAIL\Archives\consignes terminees\.
 1. **À FAIRE EN PRIORITÉ : Écuyer présélectionné par défaut** sur l'écran « Choisissez votre quête » (propositions de parcours),
    au lieu de Grand Maître. Toujours PAS appliqué au 02/12 (vérifié dans app/app.js). Détail : `CONSIGNES_NIVEAU_DEFAUT_30-11.md`.
    Tester, montrer à Gonzalo, publier après son accord.
@@ -350,3 +356,7 @@
   · QR_Petrocores_test.* → Saint-Genies\QR test ; telecharger_sons.py, installer_ffmpeg.* → Commun
 - Restent à la racine : CONSIGNES_NIVEAU_DEFAUT_30-11.md (PAS encore appliquée : Écuyer par défaut), earshot (install pip -e), sons_petrocores, promo, PRIVE_ne_pas_publier, Petrocores_Saint-Genies_Etape1.xlsx (lu par maj_xls.py).
 - Les nouvelles consignes iront toujours à la racine du dépôt ; une fois appliquées → Archives.
+- 02/12 (Claude chat) : animation du totem « La pierre » (m1, Aymeric + écuyer, Kling, VALIDÉE par Gonzalo) → `CONSIGNES_ANIMATION_LA_PIERRE_02-12.md`.
+- 03/12 (Claude chat) : animation du totem La Lauze (l1 seulement, Aymeric à cheval, Kling, VALIDÉE) → `CONSIGNES_ANIMATION_LA_LAUZE_03-12.md`. À faire avec celle de La pierre.
+- 03/12 (Claude chat) : animations Abbé Delprat (d1 : fanfare en Écuyer, Aymeric en Chevalier/Grand Maître, avec son, VALIDÉES) → `CONSIGNES_ANIMATION_DELPRAT_03-12.md`.
+- 03/12 (Claude chat) : animation de l'écuyer après le panneau de bienvenue (après p0, avant le trajet vers p1 « L'eau de neige », avec son) → `CONSIGNES_ANIMATION_BIENVENUE_03-12.md`.
