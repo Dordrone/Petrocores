@@ -11,13 +11,16 @@
       "duree_min": 45
     },
     {
-      "id": "sarlat",
-      "nom": { "fr": "Sarlat", "en": "Sarlat", "es": "Sarlat" },
+      "id": "salignac",
+      "nom": { "fr": "Salignac", "en": "Salignac", "es": "Salignac" },
       "statut": "bientot",
-      "episode": null,
-      "arrivee": { "lat": 44.8890, "lon": 1.2167, "rayon_m": 25,
-                   "label": { "fr": "Sarlat (point provisoire)", "en": "Sarlat (provisional point)", "es": "Sarlat (punto provisional)" } },
-      "_a_faire": "Coordonnées PROVISOIRES (centre de Sarlat) : Gonzalo doit donner le vrai parking."
+      "episode": null
+    },
+    {
+      "id": "saint-amand-de-coly",
+      "nom": { "fr": "Saint-Amand-de-Coly", "en": "Saint-Amand-de-Coly", "es": "Saint-Amand-de-Coly" },
+      "statut": "bientot",
+      "episode": null
     }
   ]
 }

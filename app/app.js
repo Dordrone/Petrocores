@@ -321,11 +321,16 @@ function resoudre(i) {
   const v = base.variantes.find(x => x.id === id);
   return v ? Object.assign({}, base, v) : base;
 }
+// 04/12 : le niveau Écuyer a sa propre question finale (avec l'aide 1307) dans final.question_niveaux.ecuyer.
+function questionFinale() {
+  const f = ep.final, q = f.question_niveaux && S.niveau && f.question_niveaux[S.niveau];
+  return q || f.question;
+}
 function etapeCourante() {
   if (S.phase === 'final') {
     const f = ep.final;
     return {
-      nom: UI.enigmeFinale, question: f.question, recit: f.recit, photo: f.photo, indices: f.indices,
+      nom: UI.enigmeFinale, question: questionFinale(), recit: f.recit, photo: f.photo, indices: f.indices,
       type: f.type || 'code', choix: f.choix, reponses: f.reponses || [f.reponse]
     };
   }
@@ -419,20 +424,31 @@ function fragmentsManquants() { return casesFragments().filter(f => f === undefi
 // 01/12 (retour terrain) : à l'écran, les chiffres ne sont JAMAIS montrés à leur place dans le code
 // (sinon l'énigme finale est donnée). Ordre = ordre où l'équipe les a trouvés (S.ordreFragments) ;
 // parties plus anciennes : mélange stable (même ordre à chaque réouverture). Les « ? » restent à la fin.
+// 04/12 (retour terrain : « 1237 » affiché, presque 1327) : chaque case montre le chiffre d'une AUTRE case
+// (permutation sans point fixe, tirée une fois par partie, donc stable à chaque réouverture). Pendant la partie,
+// un chiffre trouvé apparaît déjà à sa place mélangée : aucun chiffre n'est jamais dans sa bonne case.
 function fragmentsAffiches() {
   const cases = S.ordre.map(i => ({ i, e: resoudre(i) })).filter(x => x.e.fragment !== undefined && x.e.fragment !== null);
   cases.sort((a, b) => (a.e.position || 99) - (b.e.position || 99));
-  const juste = cases.map(x => S.fragments[x.i]);
+  const n = cases.length;
+  const affiche = Array(n).fill(undefined);
+  if (n < 2) { cases.forEach((x, k) => { affiche[k] = S.fragments[x.i]; }); return affiche; }
   let graine = 0;
   for (const c of String(S.partie || S.debut || '')) graine = (graine * 31 + c.charCodeAt(0)) >>> 0;
-  const melange = i => ((i + 1) * 2654435761 + graine) >>> 0 & 0xffff;
-  const rang = i => { const k = (S.ordreFragments || []).indexOf(i); return k < 0 ? 1000 + melange(i) : k; };
-  const trouves = cases.filter(x => S.fragments[x.i] !== undefined).sort((a, b) => rang(a.i) - rang(b.i)).map(x => S.fragments[x.i]);
-  if (trouves.length === juste.length && trouves.length > 1 && trouves.join('') === juste.join('')) {
-    trouves.push(trouves.shift());                       // jamais le bon ordre
-    if (trouves.join('') === juste.join('')) trouves.reverse();
+  const hasard = () => { graine = (Math.imul(graine ^ (graine >>> 15), 2246822507) + 0x9e3779b9) >>> 0; return graine / 4294967296; };
+  let place;
+  do {                                   // mélange de Fisher-Yates, recommencé tant qu'une case garde son chiffre
+    place = [...Array(n).keys()];
+    for (let k = n - 1; k > 0; k--) { const j = Math.floor(hasard() * (k + 1)); [place[k], place[j]] = [place[j], place[k]]; }
+  } while (place.some((p, k) => p === k));
+  const juste = cases.map(x => String(x.e.fragment));
+  cases.forEach((x, k) => { if (S.fragments[x.i] !== undefined) affiche[place[k]] = S.fragments[x.i]; });
+  // Chiffres répétés : un chiffre identique pourrait tomber dans « sa » case ; on échange alors avec une voisine.
+  for (let k = 0; k < n; k++) if (affiche[k] !== undefined && affiche[k] === juste[k]) {
+    const j = [...Array(n).keys()].find(j => j !== k && affiche[j] !== juste[k] && affiche[k] !== juste[j]);
+    if (j !== undefined) [affiche[k], affiche[j]] = [affiche[j], affiche[k]];
   }
-  return trouves.concat(Array(juste.length - trouves.length).fill(undefined));
+  return affiche;
 }
 function reussir() {
   if (S.phase === 'final') { terminer(); return; }
@@ -790,7 +806,7 @@ function fichierVoix(k, texte) {
 }
 // Clé du MP3 : id de la VARIANTE active si c'est elle qui donne ce texte (ex. d1c_question), sinon id de l'étape (ex. d1_trouver).
 function cleVoix(champ) {
-  if (S.phase === 'final') return 'final_' + champ;
+  if (S.phase === 'final') return 'final_' + champ + (champ === 'question' && questionFinale() !== ep.final.question ? '_' + S.niveau : '');
   const base = ep.etapes[S.idx], e = resoudre(S.idx);
   const v = e.id !== base.id && (base.variantes || []).find(x => x.id === e.id);
   const propre = v && v[/^indice\d+$/.test(champ) ? 'indices' : champ] !== undefined;
@@ -1126,7 +1142,7 @@ function ecranCode(v) {
 }
 // ---------- 18/11 soir : mode testeur ----------
 // Code « Testeur » (admin) : 15 jours, partout, avec « Je suis devant le panneau » et « Signaler un problème ».
-const VERSION_APP = 'v29';
+const VERSION_APP = 'v30';
 function estTesteur() {
   const a = slugEpisode && lire(cleAcces());
   return !!(a && a.testeur && !accesPerime());
