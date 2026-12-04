@@ -20,6 +20,14 @@
    ✅ 03/12 (Claude Code) 0bis + 0ter PUBLIÉS avec l'accord de Gonzalo (commit 8817911, sw v29, sans les changements partenaires) :
    2 mp4 dans app/media/, épisode rechiffré. Aucun changement de code : #intro video est déjà en object-fit: contain sur fond noir,
    la vidéo 9:16 du train s'affiche en entier (vérifié en 375x812). Consignes rangées dans les archives.
+0quater. **04/12 — NOUVEAU : `CONSIGNES_RETOURS_TERRAIN_04-12.md`** : liste « Aller à une étape » qui ne défile pas en entier, texte c2 (« quel code »),
+   mélange des chiffres de la finale + question Écuyer avec 1307, Sarlat → Salignac et Saint-Amand-de-Coly (bientôt, sans coordonnées). Même version que 0bis/0ter.
+   ✅ 04/12 (Claude Code) PUBLIÉ avec l'accord de Gonzalo (commit 4e0f851, sw v30, sans les changements partenaires) :
+   #couche .cadre défile (max-height 100 %, overflow auto) ; fragmentsAffiches = permutation sans point fixe tirée par partie
+   (graine S.partie, stable, chiffres trouvés déjà à leur place mélangée ; testé sur 500 parties : 0 chiffre à sa place, les 9 ordres possibles) ;
+   questionFinale() lit final.question_niveaux[niveau] + clé voix final_question_ecuyer ; voix dossier 8 fusionnées (textes vérifiés) ;
+   m1 = totem_la_pierre_brume.mp4 + sg_totem_la_pierre_vraie.jpg (ancienne totem_la_pierre_aymeric.mp4 retirée) ; villages.json sans arrivee
+   pour les « bientôt » (boutons inactifs, rien à changer dans le code). Le site ne citait pas Sarlat. Consigne rangée dans les archives.
 1. **À FAIRE EN PRIORITÉ : Écuyer présélectionné par défaut** sur l'écran « Choisissez votre quête » (propositions de parcours),
    au lieu de Grand Maître. Toujours PAS appliqué au 02/12 (vérifié dans app/app.js). Détail : `CONSIGNES_NIVEAU_DEFAUT_30-11.md`.
    Tester, montrer à Gonzalo, publier après son accord.
@@ -180,6 +188,7 @@
 - Tests sur téléphone (iPhone + Android) : GPS réel, voix MP3 et voix du téléphone, vidéos et sous-titres.
 
 ## Derniers faits (une ligne chacun ; détail dans ETAT_ARCHIVE.md)
+- 04/12 Claude Code (session promo) : vidéo compte à rebours « J-11 » (29,4 s, FR, validée par Gonzalo) montée par `promo/compte_a_rebours/monter_jx.py [J]` (photos fixes + mouvement de caméra des 7 nouvelles animations, carte finale 20 codes TEMPLIER) ; PROGRAMMÉE le 04/12 à 18:00 Paris sur Facebook + Instagram Dordrone, YouTube DORDRONE (https://youtube.com/shorts/i3Nhwwnv5QE) et TikTok. Pour un autre jour : `python promo/compte_a_rebours/monter_jx.py 10` → petrocores_J-10_9x16.mp4.
 - 28/11 Claude Code (session promo) : vidéo de LANCEMENT du 15/12 (31,6 s, FR, voix d'Aymeric OmniVoice, validée par Gonzalo) montée par `promo/lancement_15-12/monter_lancement.py` ; carte finale « 20 codes testeurs offerts · valables 15 jours · à jouer sur place, à Saint-Geniès » + « Écris TEMPLIER en message privé » (jamais « de chez vous ») ; PROGRAMMÉE le 28/11 à 18:00 Paris sur Facebook + Instagram Dordrone, YouTube DORDRONE (https://youtube.com/shorts/rQxrVpc7_Zs) et TikTok.
 - 26/11 Claude Code (session promo) : teaser « Je code un jeu… » (21 s, FR, validé par Gonzalo) monté par `promo/monter_teaser.py` (sons CC0 + Earshot, voix OmniVoice) ; PROGRAMMÉ le 27/11 à 08:00 Paris : reel 9:16 sur Facebook + Instagram Dordrone (Business Suite), Short 1:1 sur YouTube DORDRONE (https://youtube.com/shorts/tTybx1bDBEo, IA déclarée). + 27/11 13 h 56 : PUBLIÉ sur TikTok (compte de Gonzalo, version sans musique CapCut, étiquettes IA + « Ta marque ») → SUPPRIMÉ par TikTok 2 min après (décision automatique, « Règles de la communauté ») → appel fait par Gonzalo le 27/11, ACCEPTÉ : le teaser est de nouveau public sur TikTok. ⚠ L'extrait « Voyageurs… vous voici enfin » vient de l'intro v4 : vérifier qu'il ne contient pas la musique CapCut.
 - 20/11 Claude Code : PUBLIÉ sw v24 (accord de Gonzalo) = correction des énigmes vides de la v23 + énigmes par niveau (variantes c/g), x1 refait (+ x1t), chapelle Chevalier KC, 502 voix de Claude chat. Vérifié en ligne (escape-game-dordogne.fr) : v24 servie, 33 étapes dont 28 chiffrées, aucune réponse en clair, énigme p0 affichée avec champ + Valider + Indice.
