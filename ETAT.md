@@ -6,7 +6,49 @@
 > dans « Derniers faits » (le détail va à la fin de `ETAT_ARCHIVE.md`). Les fichiers `CONSIGNES_*.md` gardent le détail de chaque demande.
 > Carte du code et des documents : `graphify-out/GRAPH_REPORT.md` (graphe du 12/11, textes + code).
 
+> **Règle de Gonzalo (04/12)** : au début de chaque nouvelle conversation (ou après une longue pause), Claude chat comme Claude Code
+> lisent D'ABORD ce fichier, les consignes en cours et les derniers commits (`git log --oneline -5`) AVANT de toucher à un fichier.
+
 ## ⚠ À LIRE EN PREMIER (02/12, Claude chat, à la demande de Gonzalo)
+▶ ✅ LOT 1 PUBLIÉ le 07/12 (v31, voir Derniers faits). **07/12 — ORDRE DE TRAVAIL (Gonzalo : le chat « Saint-Geniès » est chef d'orchestre) : lire `ORDRE_DE_TRAVAIL_CODE.md` AVANT toute consigne ci-dessous.**
+   LOT 1 Saint-Geniès (trajet Lauze + stats par code) PUIS LOT 2 Saint-Amand (branche git à part). Saint-Geniès en ligne, lancement 15/12 : ne rien casser.
+000. **07/12 — NOUVEAU (Claude chat) : `CONSIGNES_SAINT-AMAND_APP_07-12.md`** : mettre Saint-Amand-de-Coly dans l'app
+   (épisode prêt, 3 niveaux Novice/Chanoine/Abbé, narrateur Frère Guilhem, voix FR/EN/ES validées par Gonzalo).
+   ⚠ Voix à ranger PAR VILLAGE (mêmes clés qu'à Saint-Geniès). Tester en local, montrer à Gonzalo, publier après son oui.
+0sexies. ✅ FAIT v31 07/12 — **`CONSIGNES_TRAJET_LAUZE_07-12.md`** : point de passage « boucherie Gossinel » + zone à éviter (boussole rouge) vers La Lauze, f2 « neuf mètres cinquante ». Scénario déjà fait ; voix à venir.
+0quinquies. ✅ FAIT 07/12 (Worker déployé) — **`CONSIGNES_STATS_PAR_TESTEUR_06-12.md`** : admin → Statistiques par joueur (code + nom de la note), colonne `code` dans petro_events. Montrer en local, publier après accord.
+00. **04/12 soir — NOUVEAU VILLAGE (Claude Code) : `ESCAPE GAMES - TRAVAIL\Saint-Amand-de-Coly\SAINT-AMAND-DE-COLY.md`** :
+   photos du 04/12 triées et panneaux lus, proposition de fil rouge (code final 1304, visite de Bertrand de Got / futur Clément V)
+   et de 4 stations (abbatiale, seigneurie, tiroirs des offices, lutrins). ✅ VALIDÉ par Gonzalo le 04/12.
+   Parcours du Lébérou (bois) = jeu séparé, pas encore photographié. Rien de changé dans app/.
+   → **POUR CLAUDE CHAT : `CONSIGNES_CHAT_SAINT-AMAND_04-12.md`** (photos `sac_` faites, squelette `scenario/saint-amand-de-coly/_travail/fabriquer_episode.py`
+   qui tourne avec le code 1304 ; reste : textes FR définitifs + EN/ES, niveaux, voix).
+   ✅ 04/12 soir (Claude chat) : points 1 à 3 de la consigne FAITS dans fabriquer_episode.py (sauvegarde _avant_04-12.py) : textes FR/EN/ES (0 vide),
+   3 niveaux (14 variantes Chevalier/GM + stations de fin N noix → U puits → H vieil hôpital, x1 mémoire GM), 17 étapes, code 1304 vérifié.
+   EN ATTENTE du « oui » de Gonzalo sur les noms et textes clés (point 4) AVANT les voix OmniVoice. Pas encore de consigne pour Code.
+   04/12 23h (Gonzalo) : TOUT DEHORS (bâtiment des chanoines peut-être fermé) → stations S/C mises en réserve, remplacées par U puits (0) et H vieil hôpital (3) ;
+   fin Chevalier/GM = maison romane → séchoir à noix → séchoir à tabac ; plus de Lébérou ; départ = parking principal 45.063308, 1.245551 (clé "parking" de l'épisode,
+   pour villages.json). Plaque 1304 du parvis : « on avisera plus tard ». Sauvegarde : fabriquer_episode_avant_04-12_soir.py.
+   04/12 nuit (Gonzalo) : village de l'ABBAYE → narrateur = FRÈRE GUILHEM, jeune chanoine qui a caché Aymeric en 1307 (Aymeric ne parle pas ici).
+   Niveaux AFFICHÉS à Saint-Amand : 🕯 Novice / 📿 Chanoine / ⛪ Abbé (clés internes ecuyer/chevalier/grandmaitre inchangées).
+   ⚠ POUR CODE, plus tard : vérifier où les noms Écuyer/Chevalier/Grand Maître apparaissent hors épisode (site, codes vendus, admin, promo)
+   pour que l'acheteur comprenne « Chanoine = Chevalier ». Nouvelle VOIX de chanoine à créer (pas celle d'Aymeric). Sauvegarde : _avant_04-12_nuit.py.
+   05/12 1h (Claude chat) : VOIX de Guilhem = voix fournie par Gonzalo (la leur, ni film ni acteur), nettoyée avec UVR (installé sur le PC) →
+   OmniVoice\sorties\refs\ref_guilhem_fr.wav. Lot FR lancé la nuit du 05/12 dans l'onglet OmniVoice (147 phrases, liste : scenario/saint-amand-de-coly/_travail/voix_a_generer_fr.json ;
+   résultats dans le localStorage de l'onglet 127.0.0.1:8001, clé guilhem_fr_res). À faire par chat : rapatrier en MP3 + index + ECOUTER.html.
+   ✅ 05/12 matin : lot FR FINI (147/147) → ESCAPE GAMES - TRAVAIL\Saint-Amand-de-Coly\Dossier des modifications\1_Voix Guilhem FR\ (fr/*.mp3,
+   index_a_fusionner.json avec chemins media/voix/saint-amand-de-coly/fr/…, ECOUTER.html, 14,7 min). EN ATTENTE de l'écoute de Gonzalo. EN/ES : pas encore faits.
+   05/12 soir : final_texte FR refait (« Treize cent quatre ! » lu, « 1304 ! » affiché). EN/ES lancés dans l'onglet OmniVoice avec la MÊME voix
+   (ref_guilhem_fr.wav, demande de Gonzalo ; accent accepté) : localStorage guilhem_en_res puis guilhem_es_res, listes refs/liste_guilhem_en|es.json.
+   ✅ 06/12 : EN et ES FINIS (147 + 147) → Dossier des modifications\2_Voix Guilhem EN\ et 3_Voix Guilhem ES\ (mp3, index_a_fusionner.json, ECOUTER.html).
+   Voix FR/EN/ES complètes. Reste : écoute de Gonzalo, puis consigne pour Code (CONSIGNES_SAINT-AMAND_APP_<jj-mm>.md).
+   06/12 midi (Gonzalo) : accent de la voix FR en EN/ES refusé → anciens lots renommés OLD EN / OLD ES (à effacer plus tard).
+   Relance EN avec la voix ElevenLabs « Edward » et ES avec « Nestor » comme modèles OmniVoice (refs/ref_guilhem_en|es.mp3),
+   localStorage guilhem_en2_res puis guilhem_es2_res. Les voix FR (Guilhem) ne changent pas.
+   ✅ 07/12 : EN (Edward) et ES (Nestor) FINIS 147 + 147 → Dossier des modifications\2_Voix Guilhem EN\ et 3_Voix Guilhem ES\.
+   Voix de Saint-Amand COMPLÈTES (FR/EN/ES). Reste : écoute de Gonzalo, effacer OLD EN / OLD ES quand il le dit, puis consigne pour Code.
+   ⚠ POUR CODE : les clés de voix (p0_recit, e1_apres…) sont les MÊMES qu'à Saint-Geniès → il faudra un index de voix PAR ÉPISODE
+   (ex. media/voix/saint-amand-de-coly/<langue>/), sinon les MP3 se mélangent. Texte = texte exact de l'épisode ; voix lue sans « (en chiffres) ».
 0. **03/12 — PRIORITÉ : `CONSIGNES_MISE_EN_PLACE_ANIMATIONS_03-12.md`** : intégrer les 4 animations (La pierre, La Lauze, Abbé Delprat, Bienvenue), MONTRER LA VERSION LOCALE à Gonzalo, publier seulement après son accord. Faire aussi le point 1 ci-dessous (Écuyer par défaut) dans la même version.
    ✅ 03/12 (Claude Code) PUBLIÉ avec l'accord de Gonzalo (commit 089ea39, sw v28, sans les changements partenaires) : 5 mp4 dans app/media/,
    ligne `_par_id["p0"]["video_apres"]` ajoutée dans fabriquer_episode.py (le moteur gérait déjà `video_apres` et `video` des variantes d1c/d1g),
@@ -188,6 +230,7 @@
 - Tests sur téléphone (iPhone + Android) : GPS réel, voix MP3 et voix du téléphone, vidéos et sous-titres.
 
 ## Derniers faits (une ligne chacun ; détail dans ETAT_ARCHIVE.md)
+- 07/12 Claude Code (session « Pétrocores St AmandColy », exception validée par Gonzalo) : PUBLIÉ sw v31 = LOT 1 Saint-Geniès (commit e7de47a) : trajet La Lauze (moteur générique `via` + `zone_interdite` : flèche/carte vers la boucherie Gossinel puis l'étape, alerte rouge + bandeau + vibration après 5 s dans la zone, positions > 30 m ignorées ; testé en GPS simulé sur les 3 niveaux), 6 voix du dossier 9 (f2_apres, l1_consigne_trajet), épisode rechiffré ; Worker déployé : colonne `code` dans petro_events, admin Statistiques → tableau « Parties par code » + filtre « Joueur (code) » ; rattrapage sûr de 9 anciennes parties (`serveur/petrocores/rattrapage_codes_07-12.sql`, dont Sandrine SG-CC9Y-HT), 11 ambiguës laissées sans code ; bugs 5 et 6 marqués traités. Contrôle complet : 3 parcours × 3 niveaux → 1327 ✓, aucune voix manquante (m2 = silence voulu). Changements partenaires (?pv=) toujours NON publiés. ⚠ Cette session ne touche plus à Saint-Geniès en ligne : elle ne fait que Saint-Amand (branche `saint-amand`).
 - 04/12 Claude Code (session promo) : vidéo compte à rebours « J-11 » (29,4 s, FR, validée par Gonzalo) montée par `promo/compte_a_rebours/monter_jx.py [J]` (photos fixes + mouvement de caméra des 7 nouvelles animations, carte finale 20 codes TEMPLIER) ; PROGRAMMÉE le 04/12 à 18:00 Paris sur Facebook + Instagram Dordrone, YouTube DORDRONE (https://youtube.com/shorts/i3Nhwwnv5QE) et TikTok. Pour un autre jour : `python promo/compte_a_rebours/monter_jx.py 10` → petrocores_J-10_9x16.mp4.
 - 28/11 Claude Code (session promo) : vidéo de LANCEMENT du 15/12 (31,6 s, FR, voix d'Aymeric OmniVoice, validée par Gonzalo) montée par `promo/lancement_15-12/monter_lancement.py` ; carte finale « 20 codes testeurs offerts · valables 15 jours · à jouer sur place, à Saint-Geniès » + « Écris TEMPLIER en message privé » (jamais « de chez vous ») ; PROGRAMMÉE le 28/11 à 18:00 Paris sur Facebook + Instagram Dordrone, YouTube DORDRONE (https://youtube.com/shorts/rQxrVpc7_Zs) et TikTok.
 - 26/11 Claude Code (session promo) : teaser « Je code un jeu… » (21 s, FR, validé par Gonzalo) monté par `promo/monter_teaser.py` (sons CC0 + Earshot, voix OmniVoice) ; PROGRAMMÉ le 27/11 à 08:00 Paris : reel 9:16 sur Facebook + Instagram Dordrone (Business Suite), Short 1:1 sur YouTube DORDRONE (https://youtube.com/shorts/tTybx1bDBEo, IA déclarée). + 27/11 13 h 56 : PUBLIÉ sur TikTok (compte de Gonzalo, version sans musique CapCut, étiquettes IA + « Ta marque ») → SUPPRIMÉ par TikTok 2 min après (décision automatique, « Règles de la communauté ») → appel fait par Gonzalo le 27/11, ACCEPTÉ : le teaser est de nouveau public sur TikTok. ⚠ L'extrait « Voyageurs… vous voici enfin » vient de l'intro v4 : vérifier qu'il ne contient pas la musique CapCut.
