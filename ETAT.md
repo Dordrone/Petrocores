@@ -10,6 +10,11 @@
 > lisent D'ABORD ce fichier, les consignes en cours et les derniers commits (`git log --oneline -5`) AVANT de toucher à un fichier.
 
 ## ⚠ À LIRE EN PREMIER (02/12, Claude chat, à la demande de Gonzalo)
+▶ **07/12 (Gonzalo) — DEUX sessions Claude Code, qui se parlent par ce fichier (et les CONSIGNES_*.md) :**
+   · session « Pétrocores » (Saint-Geniès) : Saint-Geniès + le jeu en ligne commun (`app/`, sw, `villages.json`, index des voix de Saint-Geniès, site, serveur) ;
+   · session « Pétrocores St AmandColy » : Saint-Amand-de-Coly seulement (branche `saint-amand`, `app-coly/`, `scenario/saint-amand-de-coly/`, voix de Guilhem).
+   Avant de toucher un fichier commun : lire ce fichier + `git log --oneline -5`, noter ici ce qu'on change. Fusion de la branche saint-amand dans `app/`
+   et ouverture du village dans `villages.json` : seulement avec le « oui » de Gonzalo, et en prévenant l'autre session ici.
 ▶ ✅ LOT 1 PUBLIÉ le 07/12 (v31, voir Derniers faits). **07/12 — ORDRE DE TRAVAIL (Gonzalo : le chat « Saint-Geniès » est chef d'orchestre) : lire `ORDRE_DE_TRAVAIL_CODE.md` AVANT toute consigne ci-dessous.**
    LOT 1 Saint-Geniès (trajet Lauze + stats par code) PUIS LOT 2 Saint-Amand (branche git à part). Saint-Geniès en ligne, lancement 15/12 : ne rien casser.
 000. 🧪 07/12 après-midi (Claude Code, session St AmandColy) : Saint-Amand-de-Coly EN TEST pour Gonzalo seulement : https://escape-game-dordogne.fr/app-coly/?episode=saint-amand-de-coly
