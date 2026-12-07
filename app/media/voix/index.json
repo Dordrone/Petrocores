@@ -257,8 +257,8 @@
   },
   "f2_apres": {
    "fichier": "media/voix/fr/f2_apres.mp3",
-   "duree": 8.7,
-   "texte": "9,50 mètres, dont 7 pour le seul chemin. Retenez ce 7 : c'est le dernier chiffre de mon code."
+   "duree": 8.0,
+   "texte": "Neuf mètres cinquante, dont sept pour le seul chemin. Retenez ce 7 : c'est le dernier chiffre de mon code."
   },
   "f2_indice1": {
    "fichier": "media/voix/fr/f2_indice1.mp3",
@@ -377,8 +377,8 @@
   },
   "l1_consigne_trajet": {
    "fichier": "media/voix/fr/l1_consigne_trajet.mp3",
-   "duree": 8.4,
-   "texte": "Montez au jardin, à l'ouest de l'église : le totem « La Lauze » vous attend, à côté du grand cadre photo."
+   "duree": 18.0,
+   "texte": "Passez par le parking de l'église et montez jusqu'à la boucherie Gossinel. De là, une petite montée traverse la route jusqu'au totem « La Lauze », à côté du grand cadre photo. Ne prenez pas le chemin de terre derrière le grand panneau : il ne mène pas au totem."
   },
   "l1_recit": {
    "fichier": "media/voix/fr/l1_recit.mp3",
@@ -1964,8 +1964,8 @@
   },
   "f2_apres": {
    "fichier": "media/voix/en/f2_apres.mp3",
-   "duree": 8.6,
-   "texte": "9.50 metres, 7 of them for the path alone. Remember this 7: it is the last digit of my code."
+   "duree": 8.1,
+   "texte": "Nine and a half metres, seven of them for the path alone. Remember this 7: it is the last digit of my code."
   },
   "f2_indice1": {
    "fichier": "media/voix/en/f2_indice1.mp3",
@@ -2084,8 +2084,8 @@
   },
   "l1_consigne_trajet": {
    "fichier": "media/voix/en/l1_consigne_trajet.mp3",
-   "duree": 8.1,
-   "texte": "Go up to the garden west of the church: the « La Lauze » sign awaits you, next to the big photo frame."
+   "duree": 17.4,
+   "texte": "Go through the church car park and up to the Gossinel butcher's shop. From there, a short climb crosses the road to the « La Lauze » sign, next to the big photo frame. Do not take the dirt path behind the big sign: it does not lead there."
   },
   "l1_recit": {
    "fichier": "media/voix/en/l1_recit.mp3",
@@ -3671,8 +3671,8 @@
   },
   "f2_apres": {
    "fichier": "media/voix/es/f2_apres.mp3",
-   "duree": 9.4,
-   "texte": "9,50 metros, de los cuales 7 para el camino. Recordad este 7: es la última cifra de mi código."
+   "duree": 8.6,
+   "texte": "Nueve metros y medio, de los cuales siete para el camino. Recordad este 7: es la última cifra de mi código."
   },
   "f2_indice1": {
    "fichier": "media/voix/es/f2_indice1.mp3",
@@ -3791,8 +3791,8 @@
   },
   "l1_consigne_trajet": {
    "fichier": "media/voix/es/l1_consigne_trajet.mp3",
-   "duree": 8.7,
-   "texte": "Subid al jardín, al oeste de la iglesia: el panel « La Lauze » os espera, junto al gran marco de fotos."
+   "duree": 20.0,
+   "texte": "Pasad por el aparcamiento de la iglesia y subid hasta la carnicería Gossinel. Desde allí, una pequeña cuesta cruza la carretera hasta el panel « La Lauze », junto al gran marco de fotos. No toméis el camino de tierra detrás del gran panel: no lleva hasta él."
   },
   "l1_recit": {
    "fichier": "media/voix/es/l1_recit.mp3",

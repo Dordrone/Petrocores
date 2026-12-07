@@ -174,3 +174,7 @@ label { display: block; margin: 12px 0 4px; font-size: 16px; }
 .affiche { font-family: 'Courier New', Courier, monospace; font-size: 44px; font-weight: bold; letter-spacing: .25em; text-align: center; margin: 10px 0; }
 #boussole { display: block; width: 240px; height: 240px; margin: 8px auto; }
 .promo { border-left: 5px solid var(--or); font-weight: bold; text-align: center; }
+/* 07/12 : trajet avec point de passage et zone à éviter */
+.direction { font-weight: bold; margin: 4px 0; }
+.zone-alerte { background: #fde2df; border-left-color: #e0201b; color: #7a120e; font-weight: bold; animation: clignote-zone 1s ease-in-out 3; }
+@keyframes clignote-zone { 50% { opacity: .55; } }

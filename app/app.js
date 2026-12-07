@@ -14,6 +14,8 @@ const ACCURACY_MAX = 50;          // m : au-delà, on n'affiche plus de distance
 const ACCURACY_EXACTE = 100;      // m : au-delà, la position exacte est sans doute désactivée
 const EXACTE_ATTENTE_MS = 15000;  // durée au-delà de ACCURACY_EXACTE avant d'afficher le conseil
 const CONFIRMATIONS = 2;          // positions fiables consécutives dans le cercle
+const ROUGE_ALERTE = '#e0201b';   // flèche et carte quand le joueur est dans une zone à éviter
+const ACCURACY_ZONE = 30;         // m : au-delà, une position ne compte ni pour le point de passage ni pour la zone à éviter (07/12)
 const LISSAGE_NB = 3;             // positions fiables moyennées (poids 1/précision²)
 const LISSAGE_AGE_MS = 10000;     // positions plus anciennes exclues de la moyenne
 const SECOURS_DISTANCE_M = 25;    // proche du lieu mais GPS imprécis → bouton de secours
@@ -60,6 +62,8 @@ const UI = {
   etape: { fr: 'Étape', en: 'Step', es: 'Etapa' },
   enigmeFinale: { fr: 'Énigme finale', en: 'Final riddle', es: 'Enigma final' },
   choisirVariante: { fr: 'Comment voulez-vous jouer cette étape ?', en: 'How do you want to play this step?', es: '¿Cómo quiere jugar esta etapa?' },
+  direction: { fr: 'Direction : {n}', en: 'Heading for: {n}', es: 'Dirección: {n}' },
+  lieuEnigme: { fr: "le lieu de l'énigme", en: 'the place of the riddle', es: 'el lugar del enigma' },
   rendezVous: { fr: 'Rendez-vous à ce lieu', en: 'Go to this place', es: 'Vaya a este lugar' },
   silence: { fr: '🤫 Par respect pour ce lieu de culte, Frère Aymeric se tait ici. Lisez l\'énigme en silence.', en: '🤫 Out of respect for this place of worship, Brother Aymeric stays silent here. Read the riddle quietly.', es: '🤫 Por respeto a este lugar de culto, Fray Aymeric guarda silencio aquí. Leed el enigma en silencio.' },
   ecranAllume: { fr: "Gardez l'écran allumé : téléphone verrouillé, le GPS s'arrête.", en: 'Keep the screen on: when the phone locks, GPS stops.', es: 'Mantenga la pantalla encendida: con el teléfono bloqueado, el GPS se detiene.' },
@@ -519,6 +523,7 @@ function texteSolution(e) {
 // ---------- GPS ----------
 let idWatch = null, pos = null, gpsErreur = null, dernierFixBon = 0, debutTrajet = 0;
 let fixes = [], lisse = null, confirmations = 0, imprecisDepuis = 0, presDepuis = 0;
+let zoneDepuis = 0, zoneAlerte = false;
 
 function enTrajet() { return !!S && (S.phase === 'trajet' || S.phase === 'bienvenue'); }
 // Lieu visé : l'étape en cours, ou le panneau de la vidéo de bienvenue (rayon et précision plus stricts).
@@ -528,6 +533,39 @@ function cible() {
   return Object.assign({ nom: UI.bienvenue, consigne_trajet: UI.suivezMoi }, b, {
     rayon_m: b.rayon_m || RAYON_BIENVENUE, precision_m: b.precision_m || ACCURACY_BIENVENUE, panneau: true
   });
+}
+// 07/12 : point de passage (« via ») — la flèche ou la carte vise d'abord ce point, puis l'étape.
+function viaActif() {
+  if (!S || S.phase !== 'trajet') return null;
+  const e = cible();
+  return e.via && !(S.viaPasse && S.viaPasse[S.idx]) ? e.via : null;
+}
+function pointVise() { return viaActif() || cible(); }
+// Bascule sur l'étape : arrivé près du point de passage, ou déjà au-delà (plus près de l'étape, à mi-chemin, hors zone à éviter).
+function suivreVia(p) {
+  const v = viaActif();
+  if (!v || p.acc > ACCURACY_ZONE) return;
+  const e = cible(), z = e.zone_interdite;
+  const dVia = distanceM(p, v), dEtape = distanceM(p, e);
+  const auDela = dEtape < dVia && dEtape < distanceM(v, e) / 2 && !(z && distanceM(p, z) <= z.rayon_m + 10);
+  if (dVia <= (v.rayon_m || RAYON_DEFAUT) || auDela) {
+    S.viaPasse = S.viaPasse || {};
+    S.viaPasse[S.idx] = 1;
+    sauver();
+  }
+}
+// 07/12 : zone à éviter — alerte après « delai_s » secondes d'affilée dans le cercle, disparaît à la sortie.
+function suivreZone(p) {
+  const z = S && S.phase === 'trajet' ? cible().zone_interdite : null;
+  if (!z) { zoneDepuis = 0; zoneAlerte = false; return; }
+  if (p.acc > ACCURACY_ZONE) return;
+  if (distanceM(p, z) > z.rayon_m) { zoneDepuis = 0; zoneAlerte = false; return; }
+  const now = Date.now();
+  if (!zoneDepuis) zoneDepuis = now;
+  if (!zoneAlerte && now - zoneDepuis >= (z.delai_s || 5) * 1000) {
+    zoneAlerte = true;
+    if (navigator.vibrate) navigator.vibrate([300, 120, 300, 120, 300]);
+  }
 }
 function precisionVoulue(c) { return c.precision_m || ACCURACY_DECLENCHE; }
 
@@ -554,6 +592,8 @@ function oublierFixes() {
   lisse = null;
   confirmations = 0;
   presDepuis = 0;
+  zoneDepuis = 0;
+  zoneAlerte = false;
 }
 function positionLissee() {
   const recents = fixes.filter(f => fixes[fixes.length - 1].ts - f.ts < LISSAGE_AGE_MS);
@@ -576,6 +616,7 @@ function surPosition(p) {
   if (p.acc <= ACCURACY_EXACTE) imprecisDepuis = 0;
   else if (!imprecisDepuis) imprecisDepuis = Date.now();
   const e = enTrajet() ? cible() : null;
+  if (e && nouvelle) { suivreVia(p); suivreZone(p); }
   if (e && nouvelle && p.acc <= precisionVoulue(e)) {
     dernierFixBon = Date.now();
     fixes = fixes.concat(p).slice(-LISSAGE_NB);
@@ -597,7 +638,18 @@ function majTrajet() {
   const precise = pos && pos.acc <= precisionVoulue(e);
   const utilisable = pos && pos.acc <= ACCURACY_MAX;
   const brute = pos ? distanceM(pos, e) : null;
-  $('distance').textContent = utilisable ? (precise ? '' : '≈ ') + Math.round(brute) + ' m' : '… m';
+  const via = viaActif();
+  const vise = via || e;
+  const versVise = pos ? distanceM(pos, vise) : null;
+  $('distance').textContent = utilisable ? (precise ? '' : '≈ ') + Math.round(versVise) + ' m' : '… m';
+  const dir = $('direction');
+  if (dir) {
+    const enigme = !!$('boussole') || dir.dataset.enigme === '1';
+    dir.textContent = e.via ? t('direction', { n: via ? L(e.via.nom) : enigme ? t('lieuEnigme') : L(e.nom) }) : '';
+    dir.hidden = !e.via;
+  }
+  const za = $('zone-alerte');
+  if (za) { za.hidden = !zoneAlerte; za.textContent = zoneAlerte ? L(e.zone_interdite.message) : ''; }
   $('gps').textContent = gpsErreur === 'refuse' ? t('gpsRefuse')
     : gpsErreur === 'absent' ? t('gpsAbsent')
     : !pos ? t('gpsAttente')
@@ -653,7 +705,7 @@ function dessinerBoussole() {
   g.clearRect(0, 0, W, H);
   const R = Math.min(W, H) / 2 - 6, cx = W / 2, cy = H / 2;
   g.save(); g.translate(cx, cy);
-  g.fillStyle = '#fbf5e6'; g.strokeStyle = '#3b2a1a'; g.lineWidth = 3;
+  g.fillStyle = zoneAlerte ? '#fde2df' : '#fbf5e6'; g.strokeStyle = zoneAlerte ? ROUGE_ALERTE : '#3b2a1a'; g.lineWidth = zoneAlerte ? 6 : 3;
   g.beginPath(); g.arc(0, 0, R, 0, 7); g.fill(); g.stroke();
   g.rotate(-(cap || 0) * Math.PI / 180);   // le cadran suit le nord réel
   g.font = 'bold 18px Georgia, serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
@@ -662,8 +714,8 @@ function dessinerBoussole() {
     g.fillStyle = l === 'N' ? '#8c2f23' : '#6b6355'; g.fillText(l, x, y);
   });
   if (pos) {
-    g.rotate(azimut(pos, cible()) * Math.PI / 180);
-    g.fillStyle = '#8c2f23';
+    g.rotate(azimut(pos, pointVise()) * Math.PI / 180);
+    g.fillStyle = zoneAlerte ? ROUGE_ALERTE : '#8c2f23';
     g.beginPath(); g.moveTo(0, -(R - 40)); g.lineTo(18, 10); g.lineTo(0, 0); g.lineTo(-18, 10); g.closePath(); g.fill();
     g.fillStyle = '#3b2a1a';
     g.beginPath(); g.moveTo(0, R - 60); g.lineTo(10, 10); g.lineTo(0, 0); g.lineTo(-10, 10); g.closePath(); g.fill();
@@ -686,11 +738,13 @@ function dessinerCarte() {
   g.clearRect(0, 0, W, H);
 
   const vise = cible();
+  const via = viaActif();
   const faites = [];
   if (S.phase !== 'bienvenue') {
     for (let r = 0; r < S.rang; r++) { const e = resoudre(S.ordre[r]); if (aDesCoordonnees(e)) faites.push({ e, n: r + 1 }); }
   }
   const pts = [vise].concat(faites.map(f => f.e));
+  if (via) pts.push(via);
   if (pos) pts.push(pos);
 
   const lat0 = pts.reduce((s, p) => s + p.lat, 0) / pts.length;
@@ -715,11 +769,19 @@ function dessinerCarte() {
     g.fillText(f.n, X(f.e), Y(f.e));
   }
   if (pos) {
-    g.strokeStyle = '#8c2f23';
-    g.lineWidth = 2;
+    g.strokeStyle = zoneAlerte ? ROUGE_ALERTE : '#8c2f23';
+    g.lineWidth = zoneAlerte ? 4 : 2;
     g.setLineDash([7, 6]);
-    g.beginPath(); g.moveTo(X(pos), Y(pos)); g.lineTo(X(vise), Y(vise)); g.stroke();
+    g.beginPath(); g.moveTo(X(pos), Y(pos));
+    if (via) g.lineTo(X(via), Y(via));   // 07/12 : on passe d'abord par le point de passage
+    g.lineTo(X(vise), Y(vise)); g.stroke();
     g.setLineDash([]);
+  }
+  if (via) {
+    g.fillStyle = '#fff';
+    g.strokeStyle = '#8c2f23';
+    g.lineWidth = 3;
+    g.beginPath(); g.arc(X(via), Y(via), 8, 0, 7); g.fill(); g.stroke();
   }
   g.fillStyle = '#8c2f23';
   g.beginPath(); g.arc(X(vise), Y(vise), 13, 0, 7); g.fill();
@@ -740,6 +802,7 @@ function dessinerCarte() {
   }
   g.fillStyle = '#6b6355';
   g.fillText('N ↑', W - 22, 16);
+  if (zoneAlerte) { g.strokeStyle = ROUGE_ALERTE; g.lineWidth = 6; g.strokeRect(3, 3, W - 6, H - 6); }
 }
 
 // ---------- Voix ----------
@@ -1468,11 +1531,14 @@ function ecranTrajet(v) {
         .then(r => { if (r === 'granted') { capAutorise = true; ecouterBoussole(); b.remove(); } }).catch(() => {}), 'second');
       v.append(b);
     } else ecouterBoussole();
+    v.append(el('p', { id: 'direction', class: 'direction centre', hidden: true }));
     v.append(el('p', { id: 'distance', hidden: true }), el('p', { id: 'gps', class: 'discret' }));
   } else {
     v.append(el('canvas', { id: 'carte' }));
+    v.append(el('p', { id: 'direction', class: 'direction centre', hidden: true, 'data-enigme': enigme ? '1' : '0' }));
     v.append(el('p', { id: 'distance' }), el('p', { id: 'gps', class: 'discret' }));
   }
+  v.append(el('div', { id: 'zone-alerte', class: 'encart alerte zone-alerte', role: 'alert', hidden: true }));
   if (DEBUG) v.append(el('p', { id: 'debug-gps' }));
   v.append(el('div', { id: 'gps-exact', class: 'encart alerte', hidden: true }, t('gpsExact')));
   if (!enigme) { if (e.photo) v.append(imagePhoto(e.photo)); }
@@ -2113,6 +2179,8 @@ function verifierEpisode() {
   };
   const verifierEtape = (e, ou) => {
     for (const c of ['nom', 'consigne_trajet', 'trouver', 'recit', 'question', 'apres']) trilingue(e[c], ou + '.' + c);
+    if (e.via) trilingue(e.via.nom, ou + '.via.nom');
+    if (e.zone_interdite) trilingue(e.zone_interdite.message, ou + '.zone_interdite.message');
     (e.indices || []).forEach((x, i) => trilingue(x, ou + '.indices[' + i + ']'));
     (e.choix || []).forEach((x, i) => trilingue(x, ou + '.choix[' + i + ']'));
     if (e.type && !['texte', 'code', 'choix', 'photo'].includes(e.type)) pb.push(ou + ' : type inconnu « ' + e.type + ' »');
