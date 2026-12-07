@@ -1,0 +1,2213 @@
+{
+ "fr": {
+  "p0_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p0_consigne_trajet.mp3",
+   "duree": 8.6,
+   "texte": "Garez-vous au grand parking, à l'entrée ouest du bourg. Le grand panneau « Bienvenue à Saint Amand de Coly » est juste à côté."
+  },
+  "p0_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p0_recit.mp3",
+   "duree": 10.5,
+   "texte": "Voyageurs, bienvenue à Saint-Amand. Ce grand livre ouvert montre le chemin que l'on suit autour de l'abbaye. Avant de me suivre, prouvez-moi votre perspicacité."
+  },
+  "p0_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p0_question.mp3",
+   "duree": 3.1,
+   "texte": "Combien d'étapes compte le parcours historique ? (en chiffres)"
+  },
+  "p0_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p0_indice1.mp3",
+   "duree": 4.6,
+   "texte": "Regardez le livre ouvert dessiné sur le panneau, page de gauche."
+  },
+  "p0_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p0_indice2.mp3",
+   "duree": 3.1,
+   "texte": "La dernière étape est « Le paysage de l'abbaye »."
+  },
+  "p0_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p0_apres.mp3",
+   "duree": 10.0,
+   "texte": "Quinze. Je ne vous les ferai pas toutes visiter : seulement celles où Aymeric et moi avons laissé une trace. Montez maintenant vers l'abbatiale."
+  },
+  "p0c_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p0c_recit.mp3",
+   "duree": 6.4,
+   "texte": "Chanoines, ce panneau numérote chaque lieu du parcours, comme les étapes d'un pèlerinage."
+  },
+  "p0c_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p0c_question.mp3",
+   "duree": 2.6,
+   "texte": "Quel numéro porte le puits sur ce panneau ? (en chiffres)"
+  },
+  "p0c_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p0c_apres.mp3",
+   "duree": 5.9,
+   "texte": "Dix. Retenez où il se trouve : je vous y mènerai. Montez maintenant vers l'abbatiale."
+  },
+  "p0c_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p0c_indice1.mp3",
+   "duree": 3.7,
+   "texte": "Cherchez « Le puits » dans la liste numérotée, page de gauche."
+  },
+  "p0g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p0g_recit.mp3",
+   "duree": 8.6,
+   "texte": "Pères abbés, un abbé sait compter : c'est lui qui tient les comptes de l'abbaye. Ce panneau numérote chaque lieu du parcours."
+  },
+  "p0g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p0g_question.mp3",
+   "duree": 5.8,
+   "texte": "Additionnez le numéro du puits et celui du vieil hôpital. Quel nombre obtenez-vous ? (en chiffres)"
+  },
+  "p0g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p0g_apres.mp3",
+   "duree": 4.5,
+   "texte": "Vingt-deux. Bien compté. Montez maintenant vers l'abbatiale."
+  },
+  "p0g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p0g_indice1.mp3",
+   "duree": 4.0,
+   "texte": "Le puits et le vieil hôpital sont presque voisins dans la liste."
+  },
+  "p1_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p1_consigne_trajet.mp3",
+   "duree": 3.7,
+   "texte": "Avancez jusqu'au pied de l'abbatiale, sur le parvis."
+  },
+  "p1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p1_recit.mp3",
+   "duree": 8.6,
+   "texte": "Les hommes venus bien après moi ont scellé dans ces murs un petit rond de métal, pour mesurer la hauteur du pays. Trouvez-le."
+  },
+  "p1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p1_question.mp3",
+   "duree": 4.1,
+   "texte": "Quelle altitude, en mètres, est inscrite sur le repère ? (en chiffres)"
+  },
+  "p1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p1_indice1.mp3",
+   "duree": 4.9,
+   "texte": "C'est un rond gris marqué « Nivellement général – IGN », au bas d'un mur."
+  },
+  "p1_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p1_indice2.mp3",
+   "duree": 2.1,
+   "texte": "L'altitude commence par 17…"
+  },
+  "p1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p1_apres.mp3",
+   "duree": 8.9,
+   "texte": "Cent soixante-seize mètres. Ici, même la pierre garde des secrets. L'abbaye et son village vont maintenant vous raconter leur vie."
+  },
+  "p1g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p1g_recit.mp3",
+   "duree": 8.9,
+   "texte": "Pères abbés, quelque part sur ce parvis, du métal a été scellé dans la pierre pour mesurer la hauteur du pays. À vous de le débusquer."
+  },
+  "p1g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p1g_question.mp3",
+   "duree": 3.8,
+   "texte": "Quelle altitude, en mètres, est inscrite sur le repère ? (en chiffres)"
+  },
+  "p1g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p1g_apres.mp3",
+   "duree": 7.2,
+   "texte": "Cent soixante-seize mètres. Bien vu. L'abbaye et son village vont maintenant vous raconter leur vie."
+  },
+  "p1g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/p1g_indice1.mp3",
+   "duree": 3.6,
+   "texte": "Il est bas, rond et gris, et il porte trois lettres."
+  },
+  "e1_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/e1_consigne_trajet.mp3",
+   "duree": 5.8,
+   "texte": "Cherchez la plaque blanche « Grandeur et décadence d'une abbaye », sur le mur du parvis."
+  },
+  "e1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/e1_trouver.mp3",
+   "duree": 8.9,
+   "texte": "Au pied du grand clocher-porche, une vieille plaque blanche, toute fendillée, raconte la gloire et la chute de l'abbaye. Trouvez-la sur le mur."
+  },
+  "e1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/e1_recit.mp3",
+   "duree": 11.6,
+   "texte": "Sur ce mur, une vieille plaque raconte la grandeur de l'abbaye… puis sa chute. La grandeur, je la vois de mes yeux. La chute, ce sont les malheurs que ces murs ont vus après moi."
+  },
+  "e1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/e1_question.mp3",
+   "duree": 6.3,
+   "texte": "En 1450, après la guerre de Cent Ans, combien de moines restait-il dans l'abbaye ? (en chiffres)"
+  },
+  "e1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/e1_indice1.mp3",
+   "duree": 2.5,
+   "texte": "Lisez la colonne de droite de la plaque."
+  },
+  "e1_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/e1_indice2.mp3",
+   "duree": 2.0,
+   "texte": "« Il ne reste plus qu'… moine »."
+  },
+  "e1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/e1_apres.mp3",
+   "duree": 6.7,
+   "texte": "Un seul moine, dans une abbaye à moitié démolie. Retenez ce un : c'est le premier chiffre du code."
+  },
+  "e1c_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/e1c_recit.mp3",
+   "duree": 11.2,
+   "texte": "Chanoines, cette plaque raconte d'abord l'apogée de l'abbaye. En ce temps-là, elle avait tant d'églises à servir que le pape lui-même lui envoya de nouveaux clercs."
+  },
+  "e1c_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/e1c_question.mp3",
+   "duree": 5.4,
+   "texte": "Combien d'églises et de prieurés dépendaient de Saint-Amand au milieu du treizième siècle ? (en chiffres)"
+  },
+  "e1c_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/e1c_apres.mp3",
+   "duree": 8.9,
+   "texte": "Dix-neuf. Mais après la guerre de Cent Ans, il ne restait plus qu'un seul moine. Retenez ce un : c'est le premier chiffre du code."
+  },
+  "e1c_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/e1c_indice1.mp3",
+   "duree": 3.6,
+   "texte": "C'est écrit en toutes lettres, à côté du dessin de l'abbaye."
+  },
+  "e1g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/e1g_recit.mp3",
+   "duree": 6.6,
+   "texte": "Pères abbés, cette plaque compte les années comme un intendant compte ses pièces. Faites de même."
+  },
+  "e1g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/e1g_question.mp3",
+   "duree": 7.5,
+   "texte": "Combien d'années séparent le début de la construction de l'hôpital pour les pauvres et le jour où il ne restait qu'un moine ? (en chiffres)"
+  },
+  "e1g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/e1g_apres.mp3",
+   "duree": 9.3,
+   "texte": "Soixante-neuf ans pour passer de la charité à la ruine. Et le dernier moine était seul : un. Retenez ce un : c'est le premier chiffre du code."
+  },
+  "e1g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/e1g_indice1.mp3",
+   "duree": 5.4,
+   "texte": "Cherchez deux dates : celle de l'hôpital, et celle de l'abbaye à moitié démolie."
+  },
+  "l1_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l1_consigne_trajet.mp3",
+   "duree": 7.9,
+   "texte": "Prenez le petit sentier derrière l'abbatiale : des pupitres en bois (les lutrins) jalonnent le chemin. Cherchez « Une église romane »."
+  },
+  "l1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l1_trouver.mp3",
+   "duree": 9.0,
+   "texte": "Prenez le sentier derrière l'abbatiale. Des pupitres de bois se soulèvent le long du chemin : cherchez celui qui parle d'église romane."
+  },
+  "l1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l1_recit.mp3",
+   "duree": 10.1,
+   "texte": "Quand je suis entré à l'abbaye, l'abbatiale était déjà debout depuis près de deux siècles. Son style a un nom, et ce lutrin vous apprend à le reconnaître."
+  },
+  "l1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l1_question.mp3",
+   "duree": 4.1,
+   "texte": "Combien d'indices permettent de reconnaître une église romane ? (en chiffres)"
+  },
+  "l1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l1_indice1.mp3",
+   "duree": 2.6,
+   "texte": "La liste est numérotée à droite du lutrin."
+  },
+  "l1_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l1_indice2.mp3",
+   "duree": 5.4,
+   "texte": "Une coupole, des arcs plein cintre, de rares ouvertures, des murs très épais."
+  },
+  "l1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l1_apres.mp3",
+   "duree": 9.5,
+   "texte": "Quatre : une coupole, des arcs en plein cintre, de rares ouvertures, des murs très épais. Retenez ce quatre : c'est le dernier chiffre du code."
+  },
+  "l1c_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l1c_recit.mp3",
+   "duree": 9.2,
+   "texte": "Quand je suis entré à l'abbaye, l'abbatiale était déjà debout depuis près de deux siècles. Ce lutrin donne la liste des signes qui trahissent son style."
+  },
+  "l1c_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l1c_question.mp3",
+   "duree": 4.5,
+   "texte": "Quel est le premier signe qui permet de reconnaître une église romane ?"
+  },
+  "l1c_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l1c_apres.mp3",
+   "duree": 7.4,
+   "texte": "Une coupole. C'est le premier des quatre signes du roman. Retenez ce quatre : c'est le dernier chiffre du code."
+  },
+  "l1c_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l1c_indice1.mp3",
+   "duree": 2.6,
+   "texte": "Il porte le numéro un dans la liste."
+  },
+  "l1g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l1g_recit.mp3",
+   "duree": 6.6,
+   "texte": "Pères abbés, un bâtisseur reconnaît une église romane au premier coup d'œil. Prouvez-moi que vous aussi."
+  },
+  "l1g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l1g_question.mp3",
+   "duree": 3.8,
+   "texte": "Comment appelle-t-on les arcs en demi-cercle de l'art roman ?"
+  },
+  "l1g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l1g_apres.mp3",
+   "duree": 7.4,
+   "texte": "Plein cintre. C'est le deuxième des quatre signes du roman. Retenez ce quatre : c'est le dernier chiffre du code."
+  },
+  "l1g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l1g_indice1.mp3",
+   "duree": 2.7,
+   "texte": "C'est le deuxième signe de la liste."
+  },
+  "l2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l2_recit.mp3",
+   "duree": 8.4,
+   "texte": "Bien après moi, l'abbaye fut prise par un capitaine protestant. Soulevez le lutrin « Une abbaye fortifiée » pour lire la suite."
+  },
+  "l2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l2_question.mp3",
+   "duree": 5.0,
+   "texte": "Comment s'appelait le chef protestant qui prit l'abbaye en 1575 ?"
+  },
+  "l2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l2_indice1.mp3",
+   "duree": 3.7,
+   "texte": "Rubrique « Les guerres de religions », sous le couvercle."
+  },
+  "l2_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l2_indice2.mp3",
+   "duree": 1.4,
+   "texte": "Jean de C…"
+  },
+  "l2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l2_apres.mp3",
+   "duree": 6.3,
+   "texte": "Jean de Cugnac. Il fallut des canons pour le déloger, et la brèche se voit encore dans le mur."
+  },
+  "l2g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l2g_recit.mp3",
+   "duree": 9.4,
+   "texte": "Pères abbés, soulevez le lutrin « Une abbaye fortifiée ». Les huguenots s'étaient réfugiés dans l'église, et l'abbé dut faire venir de quoi ouvrir ses murs."
+  },
+  "l2g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l2g_question.mp3",
+   "duree": 3.6,
+   "texte": "De quelle ville vinrent les canons qui ouvrirent la brèche ?"
+  },
+  "l2g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l2g_apres.mp3",
+   "duree": 5.3,
+   "texte": "Brive. Des canons contre une église… et la brèche se voit encore dans le mur."
+  },
+  "l2g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/l2g_indice1.mp3",
+   "duree": 3.9,
+   "texte": "Rubrique « Les guerres de religions », sous le couvercle."
+  },
+  "u1_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u1_consigne_trajet.mp3",
+   "duree": 7.3,
+   "texte": "Redescendez un peu à l'ouest de l'abbatiale : cherchez le panneau « Le puits », sur un mur, tout près d'une margelle."
+  },
+  "u1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u1_trouver.mp3",
+   "duree": 9.8,
+   "texte": "Ici, aucune rivière ne coule. L'eau se cache sous la terre : trouvez, à l'ouest de l'abbatiale, le panneau qui en parle, tout près d'une margelle."
+  },
+  "u1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u1_recit.mp3",
+   "duree": 6.0,
+   "texte": "Ce vallon n'a pas de rivière. Pour boire, les hommes ont dû creuser, encore et encore."
+  },
+  "u1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u1_question.mp3",
+   "duree": 2.8,
+   "texte": "Combien de puits existent encore dans le village ? (en chiffres)"
+  },
+  "u1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u1_indice1.mp3",
+   "duree": 2.7,
+   "texte": "C'est écrit à la fin du premier paragraphe."
+  },
+  "u1_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u1_indice2.mp3",
+   "duree": 1.3,
+   "texte": "Une douzaine…"
+  },
+  "u1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u1_apres.mp3",
+   "duree": 5.5,
+   "texte": "Douze puits. La nuit, j'allais y puiser de l'eau pour Aymeric, sans qu'on me voie."
+  },
+  "u1c_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u1c_recit.mp3",
+   "duree": 4.3,
+   "texte": "Chanoines, ce panneau donne un nom à ce vallon sans rivière."
+  },
+  "u1c_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u1c_question.mp3",
+   "duree": 2.5,
+   "texte": "Comment appelle-t-on ce genre de vallon ? (deux mots)"
+  },
+  "u1c_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u1c_apres.mp3",
+   "duree": 8.8,
+   "texte": "Un vallon sec. Et pourtant, douze puits y trouvent encore de l'eau. La nuit, j'allais y puiser pour Aymeric, sans qu'on me voie."
+  },
+  "u1c_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u1c_indice1.mp3",
+   "duree": 3.6,
+   "texte": "C'est entre guillemets, dans la première phrase."
+  },
+  "u1g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u1g_recit.mp3",
+   "duree": 4.7,
+   "texte": "Pères abbés, tirer l'eau d'un puits demande de la force… ou de l'astuce."
+  },
+  "u1g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u1g_question.mp3",
+   "duree": 5.3,
+   "texte": "Quel système simple transforme la force horizontale en force verticale ?"
+  },
+  "u1g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u1g_apres.mp3",
+   "duree": 6.9,
+   "texte": "La poulie. Avec elle, un enfant remonte un seau plein. Et douze puits la font encore tourner en pensée."
+  },
+  "u1g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u1g_indice1.mp3",
+   "duree": 2.8,
+   "texte": "Regardez la flèche en haut à gauche du dessin."
+  },
+  "u2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u2_recit.mp3",
+   "duree": 5.7,
+   "texte": "Regardez ce puits, sans vous pencher. L'eau est tout en bas, bien plus loin qu'on ne croit."
+  },
+  "u2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u2_question.mp3",
+   "duree": 5.2,
+   "texte": "À peu près à quelle profondeur, en mètres, a-t-il fallu creuser pour atteindre l'eau ? (en chiffres)"
+  },
+  "u2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u2_indice1.mp3",
+   "duree": 2.9,
+   "texte": "Lisez la flèche en bas à droite du dessin."
+  },
+  "u2_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u2_indice2.mp3",
+   "duree": 1.4,
+   "texte": "« Une dizaine… »"
+  },
+  "u2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/u2_apres.mp3",
+   "duree": 5.7,
+   "texte": "Une dizaine de mètres. Gardez le zéro de ce dix : il prend la troisième place du code."
+  },
+  "h1_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h1_consigne_trajet.mp3",
+   "duree": 6.9,
+   "texte": "Montez vers le nord par la rue du Vieil-Hôpital. Le panneau « Le vieil hôpital » est fixé sur un mur."
+  },
+  "h1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h1_trouver.mp3",
+   "duree": 10.4,
+   "texte": "Montez vers le nord. Là où l'on soignait jadis les pèlerins et les malades, une rue porte encore le nom de leur maison : un panneau vous y attend sur le mur."
+  },
+  "h1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h1_recit.mp3",
+   "duree": 6.9,
+   "texte": "Après moi, les chanoines bâtirent ici une maison pour accueillir les pèlerins, les pauvres et les malades."
+  },
+  "h1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h1_question.mp3",
+   "duree": 3.4,
+   "texte": "En quelle année commença la construction de l'hôpital ? (en chiffres)"
+  },
+  "h1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h1_indice1.mp3",
+   "duree": 2.4,
+   "texte": "C'est la toute première date du panneau."
+  },
+  "h1_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h1_indice2.mp3",
+   "duree": 2.0,
+   "texte": "Treize cent quatre-vingt…"
+  },
+  "h1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h1_apres.mp3",
+   "duree": 8.2,
+   "texte": "Treize cent quatre-vingt-un. Gardez le deuxième chiffre de cette année, le trois : il prend la deuxième place du code."
+  },
+  "h1c_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h1c_recit.mp3",
+   "duree": 6.5,
+   "texte": "Chanoines, les murs de cet hôpital ont été rebâtis. Une date gravée dans la pierre le prouve."
+  },
+  "h1c_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h1c_question.mp3",
+   "duree": 4.3,
+   "texte": "Quelle date est visible sur un linteau, d'après le panneau ? (en chiffres)"
+  },
+  "h1c_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h1c_apres.mp3",
+   "duree": 11.4,
+   "texte": "Seize cent vingt-sept. Mais tout a commencé en treize cent quatre-vingt-un : gardez le deuxième chiffre de cette année-là, le trois. Il prend la deuxième place du code."
+  },
+  "h1c_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h1c_indice1.mp3",
+   "duree": 2.1,
+   "texte": "Lisez la première phrase en entier."
+  },
+  "h1g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h1g_recit.mp3",
+   "duree": 6.5,
+   "texte": "Pères abbés, un hôpital se bâtit, puis se rebâtit. Le panneau donne les deux âges de ces murs."
+  },
+  "h1g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h1g_question.mp3",
+   "duree": 5.7,
+   "texte": "Combien d'années séparent le début de la construction et la date gravée sur le linteau ? (en chiffres)"
+  },
+  "h1g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h1g_apres.mp3",
+   "duree": 8.9,
+   "texte": "Deux cent quarante-six ans. Et la première de ces deux années cache un trois, en deuxième position : il prend la deuxième place du code."
+  },
+  "h1g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h1g_indice1.mp3",
+   "duree": 2.4,
+   "texte": "Les deux dates sont dans la première phrase."
+  },
+  "h2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h2_recit.mp3",
+   "duree": 7.6,
+   "texte": "Pour payer la construction, l'abbé demanda l'aide du pape. Et le pape promit une récompense à ceux qui donneraient."
+  },
+  "h2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h2_question.mp3",
+   "duree": 4.4,
+   "texte": "Combien de jours d'indulgence le pape accorda-t-il aux paroissiens généreux ? (en chiffres)"
+  },
+  "h2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h2_indice1.mp3",
+   "duree": 4.2,
+   "texte": "Lisez la partie « La construction de l'hôpital », en bas à droite."
+  },
+  "h2_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h2_indice2.mp3",
+   "duree": 1.7,
+   "texte": "Un chiffre rond…"
+  },
+  "h2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h2_apres.mp3",
+   "duree": 9.6,
+   "texte": "Cent jours. Un pape, encore un. Décidément, cette abbaye aime les papes… et vous allez bientôt comprendre pourquoi Aymeric pâlissait à ce mot."
+  },
+  "h2g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h2g_recit.mp3",
+   "duree": 7.0,
+   "texte": "Pour payer ces murs, un abbé demanda l'aide d'un pape. Retenez bien son nom : il ressemble à un autre…"
+  },
+  "h2g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h2g_question.mp3",
+   "duree": 2.5,
+   "texte": "Quel pape accorda les indulgences ? (son nom, sans le numéro)"
+  },
+  "h2g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h2g_apres.mp3",
+   "duree": 7.9,
+   "texte": "Clément. Un autre Clément est passé avant lui dans cette abbaye… et celui-là, Aymeric le maudissait chaque soir."
+  },
+  "h2g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/h2g_indice1.mp3",
+   "duree": 2.5,
+   "texte": "Lisez la partie « La construction de l'hôpital »."
+  },
+  "r1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/r1_trouver.mp3",
+   "duree": 9.1,
+   "texte": "Descendez dans le village. Une vieille maison y est appelée « livre de pierre » : ses murs racontent tous les siècles qu'elle a traversés."
+  },
+  "r1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/r1_recit.mp3",
+   "duree": 7.3,
+   "texte": "Cette maison existait peut-être déjà quand j'étais jeune chanoine. Les chanoines y gardaient ce que le peuple leur devait."
+  },
+  "r1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/r1_question.mp3",
+   "duree": 4.1,
+   "texte": "Cette maison a peut-être été une grange… Quel mot manque ?"
+  },
+  "r1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/r1_indice1.mp3",
+   "duree": 3.4,
+   "texte": "C'est écrit tout en haut, dans la première phrase."
+  },
+  "r1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/r1_apres.mp3",
+   "duree": 8.2,
+   "texte": "Dîmière. La dîme, c'était la part des récoltes que chacun devait à l'Église. Chaque automne, c'est moi qui la comptais."
+  },
+  "r2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/r2_recit.mp3",
+   "duree": 6.5,
+   "texte": "Les siècles ne bâtissent pas seulement : ils enterrent aussi. Là où vous marchez, le sol a monté."
+  },
+  "r2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/r2_question.mp3",
+   "duree": 4.5,
+   "texte": "De combien de centimètres le sol d'autrefois était-il plus bas qu'aujourd'hui ? (en chiffres)"
+  },
+  "r2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/r2_indice1.mp3",
+   "duree": 2.9,
+   "texte": "Le panneau le dit en mètres : convertissez."
+  },
+  "r2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/r2_apres.mp3",
+   "duree": 6.5,
+   "texte": "Cent cinquante centimètres. Ce que j'ai foulé de mes pieds dort aujourd'hui sous les vôtres."
+  },
+  "n1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/n1_trouver.mp3",
+   "duree": 6.7,
+   "texte": "Continuez vers le sud. Cherchez le bâtiment où l'on faisait sécher un fruit qui valait de l'or."
+  },
+  "n1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/n1_recit.mp3",
+   "duree": 6.3,
+   "texte": "Aymeric était arrivé sans un sou. Mais dans ce pays, il existait une autre richesse que l'or…"
+  },
+  "n1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/n1_question.mp3",
+   "duree": 4.5,
+   "texte": "Au Moyen Âge, qu'est-ce qui remplaçait l'or comme monnaie d'échange ?"
+  },
+  "n1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/n1_indice1.mp3",
+   "duree": 3.1,
+   "texte": "C'est un liquide tiré du fruit de ce séchoir."
+  },
+  "n1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/n1_apres.mp3",
+   "duree": 6.7,
+   "texte": "L'huile de noix. Avec quelques pots, j'ai payé son pain… et le silence de ceux qui l'avaient vu passer."
+  },
+  "n2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/n2_recit.mp3",
+   "duree": 6.2,
+   "texte": "Les noix sèchent mieux quand l'air passe par en dessous. Le plancher de ce séchoir est fait pour ça."
+  },
+  "n2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/n2_question.mp3",
+   "duree": 3.1,
+   "texte": "En quel bois est fait le plancher à claire-voie ?"
+  },
+  "n2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/n2_indice1.mp3",
+   "duree": 2.7,
+   "texte": "Un grand arbre droit des bords de rivière."
+  },
+  "n2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/n2_apres.mp3",
+   "duree": 5.2,
+   "texte": "Du peuplier. Il laisse passer l'air… mais pas les oiseaux ni les rongeurs."
+  },
+  "t1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/t1_trouver.mp3",
+   "duree": 9.9,
+   "texte": "Encore un peu plus au sud, un séchoir de planches abrite une plante que je n'ai jamais connue : elle venait d'un monde qu'on n'avait pas encore découvert."
+  },
+  "t1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/t1_recit.mp3",
+   "duree": 6.1,
+   "texte": "De mon temps, on fumait des herbes pour se soigner. Mais cette plante-là, personne ne la connaissait encore."
+  },
+  "t1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/t1_question.mp3",
+   "duree": 2.7,
+   "texte": "Combien de feuilles de tabac compte une manoque ? (en chiffres)"
+  },
+  "t1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/t1_indice1.mp3",
+   "duree": 2.7,
+   "texte": "Cherchez le mot « manoques », en rouge."
+  },
+  "t1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/t1_apres.mp3",
+   "duree": 6.4,
+   "texte": "Vingt-cinq feuilles, liées en paquet pour la vente. Le tabac a fait vivre ce village bien après moi."
+  },
+  "t2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/t2_recit.mp3",
+   "duree": 4.2,
+   "texte": "Un homme l'a fait entrer en France, en la prenant pour un remède."
+  },
+  "t2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/t2_question.mp3",
+   "duree": 3.2,
+   "texte": "Comment s'appelait l'homme qui introduisit le tabac en France ? (son nom de famille)"
+  },
+  "t2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/t2_indice1.mp3",
+   "duree": 4.3,
+   "texte": "Son prénom est Jean. Son nom a donné celui d'un poison du tabac."
+  },
+  "t2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/t2_apres.mp3",
+   "duree": 6.2,
+   "texte": "Jean Nicot. Et son nom est resté dans la nicotine. Le secret d'Aymeric n'est plus très loin."
+  },
+  "x1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/x1_recit.mp3",
+   "duree": 3.8,
+   "texte": "Assez de lecture. Voyons si vous avez de la mémoire."
+  },
+  "x1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/x1_question.mp3",
+   "duree": 7.9,
+   "texte": "Combien d'années séparent le début de la construction du vieil hôpital et la prise de l'abbaye par le capitaine protestant ? (en chiffres)"
+  },
+  "x1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/x1_indice1.mp3",
+   "duree": 4.7,
+   "texte": "Reprenez l'année du capitaine des lutrins, et celle de l'hôpital."
+  },
+  "x1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/x1_apres.mp3",
+   "duree": 7.1,
+   "texte": "Cent quatre-vingt-quatorze ans. Vous avez bonne mémoire. Il vous en faudra pour la dernière épreuve."
+  },
+  "niveau_ecuyer": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/niveau_ecuyer.mp3",
+   "duree": 9.6,
+   "texte": "Novices, bienvenue à l'abbaye. Je suis Frère Guilhem. Je vous montrerai chaque lieu, et je vous aiderai si vous vous égarez. Ouvrez bien les yeux."
+  },
+  "niveau_chevalier": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/niveau_chevalier.mp3",
+   "duree": 10.2,
+   "texte": "Chanoines, je ne vous tiendrai plus la main. Je vous dirai où aller par énigmes, et mon aide sera rare. Montrez-moi que vous méritez votre place au chœur."
+  },
+  "niveau_grandmaitre": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/niveau_grandmaitre.mp3",
+   "duree": 11.4,
+   "texte": "Pères abbés… Peu sont arrivés jusqu'ici. Pas d'image, pas de chemin tracé, pas de retour en arrière. Seuls votre esprit et votre mémoire vous mèneront au secret d'Aymeric."
+  },
+  "final_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/final_recit.mp3",
+   "duree": 26.0,
+   "texte": "Quand Aymeric est arrivé, je lui ai avoué à voix basse qui notre abbé avait reçu avant lui : l'archevêque de Bordeaux, Bertrand de Got. Peu après, cet homme devenait pape sous le nom de Clément… celui qui laissa le roi détruire l'Ordre du Temple. Aymeric a souri, pour la première fois. Il a caché son secret là où le pape avait dormi : le dernier endroit où l'on penserait à le chercher."
+  },
+  "final_question": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/final_question.mp3",
+   "duree": 9.6,
+   "texte": "Remettez vos quatre chiffres dans le bon ordre : ils forment l'année où l'abbaye reçut l'archevêque Bertrand de Got, le futur pape Clément V."
+  },
+  "final_texte": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/final_texte.mp3",
+   "duree": 20.2,
+   "texte": "1304 ! Vous avez brisé le sceau de l'abbaye. Le secret d'Aymeric dort là où dormit le futur pape, et personne ne l'y a jamais cherché. Je l'ai gardé toute ma vie ; désormais, vous le gardez avec moi. Gravez vos noms sur le parchemin de l'Ordre… et revenez : d'autres sceaux vous attendent."
+  },
+  "final_question_ecuyer": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/final_question_ecuyer.mp3",
+   "duree": 11.1,
+   "texte": "Remettez vos quatre chiffres dans le bon ordre : ils forment l'année où l'abbaye reçut le futur pape Clément V, trois ans avant l'arrestation des Templiers en 1307."
+  },
+  "final_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/final_indice1.mp3",
+   "duree": 4.1,
+   "texte": "Relisez la vieille plaque du parvis : elle cite cet hôte illustre."
+  },
+  "final_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/fr/final_indice2.mp3",
+   "duree": 3.8,
+   "texte": "C'est trois ans avant l'arrestation des Templiers, en 1307."
+  }
+ },
+ "en": {
+  "p0_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p0_consigne_trajet.mp3",
+   "duree": 9.0,
+   "texte": "Park in the main car park, at the western entrance to the village. The big “Bienvenue à Saint Amand de Coly” sign is right next to it."
+  },
+  "p0_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p0_recit.mp3",
+   "duree": 9.4,
+   "texte": "Travellers, welcome to Saint-Amand. This big open book shows the path around the abbey. Before you follow me, prove your sharp wits to me."
+  },
+  "p0_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p0_question.mp3",
+   "duree": 3.3,
+   "texte": "How many stops does the historical trail have? (in digits)"
+  },
+  "p0_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p0_indice1.mp3",
+   "duree": 3.7,
+   "texte": "Look at the open book drawn on the sign, left-hand page."
+  },
+  "p0_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p0_indice2.mp3",
+   "duree": 2.9,
+   "texte": "The last stop is “Le paysage de l'abbaye”."
+  },
+  "p0_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p0_apres.mp3",
+   "duree": 8.2,
+   "texte": "Fifteen. I will not take you to all of them: only those where Aymeric and I left a trace. Now go up towards the abbey church."
+  },
+  "p0c_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p0c_recit.mp3",
+   "duree": 5.6,
+   "texte": "Canons, this sign numbers every place on the trail, like the stages of a pilgrimage."
+  },
+  "p0c_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p0c_question.mp3",
+   "duree": 3.0,
+   "texte": "What number does the well have on this sign? (in digits)"
+  },
+  "p0c_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p0c_apres.mp3",
+   "duree": 5.6,
+   "texte": "Ten. Remember where it is: I will lead you there. Now go up towards the abbey church."
+  },
+  "p0c_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p0c_indice1.mp3",
+   "duree": 3.7,
+   "texte": "Look for “Le puits” in the numbered list, left-hand page."
+  },
+  "p0g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p0g_recit.mp3",
+   "duree": 7.9,
+   "texte": "Father abbots, an abbot knows how to count: he keeps the abbey's accounts. This sign numbers every place on the trail."
+  },
+  "p0g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p0g_question.mp3",
+   "duree": 5.3,
+   "texte": "Add the number of the well and the number of the old hospital. What do you get? (in digits)"
+  },
+  "p0g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p0g_apres.mp3",
+   "duree": 4.1,
+   "texte": "Twenty-two. Well counted. Now go up towards the abbey church."
+  },
+  "p0g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p0g_indice1.mp3",
+   "duree": 4.7,
+   "texte": "The well and the old hospital are almost next to each other in the list."
+  },
+  "p1_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p1_consigne_trajet.mp3",
+   "duree": 4.8,
+   "texte": "Walk up to the foot of the abbey church, onto the square in front of it."
+  },
+  "p1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p1_recit.mp3",
+   "duree": 7.5,
+   "texte": "Men who came long after me sealed a small metal disc into these walls, to measure the height of the land. Find it."
+  },
+  "p1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p1_question.mp3",
+   "duree": 3.5,
+   "texte": "What altitude, in metres, is written on the marker? (in digits)"
+  },
+  "p1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p1_indice1.mp3",
+   "duree": 4.9,
+   "texte": "It is a grey disc marked “Nivellement général – IGN”, low down on a wall."
+  },
+  "p1_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p1_indice2.mp3",
+   "duree": 2.5,
+   "texte": "The altitude starts with 17…"
+  },
+  "p1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p1_apres.mp3",
+   "duree": 8.8,
+   "texte": "One hundred and seventy-six metres. Here, even the stone keeps secrets. Now the abbey and its village will tell you their story."
+  },
+  "p1g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p1g_recit.mp3",
+   "duree": 9.4,
+   "texte": "Father abbots, somewhere on this square, metal has been sealed into the stone to measure the height of the land. It is up to you to find it."
+  },
+  "p1g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p1g_question.mp3",
+   "duree": 3.6,
+   "texte": "What altitude, in metres, is written on the marker? (in digits)"
+  },
+  "p1g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p1g_apres.mp3",
+   "duree": 7.2,
+   "texte": "One hundred and seventy-six metres. Well spotted. Now the abbey and its village will tell you their story."
+  },
+  "p1g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/p1g_indice1.mp3",
+   "duree": 3.6,
+   "texte": "It is low, round and grey, and it bears three letters."
+  },
+  "e1_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/en/e1_consigne_trajet.mp3",
+   "duree": 6.5,
+   "texte": "Look for the white plaque “Grandeur et décadence d'une abbaye” on the wall by the church square."
+  },
+  "e1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/en/e1_trouver.mp3",
+   "duree": 8.9,
+   "texte": "At the foot of the great porch-tower, an old white plaque, cracked all over, tells of the abbey's glory and fall. Find it on the wall."
+  },
+  "e1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/e1_recit.mp3",
+   "duree": 11.6,
+   "texte": "On this wall, an old plaque tells of the abbey's greatness… then its fall. The greatness I can see with my own eyes. The fall is the misfortune these walls saw after my time."
+  },
+  "e1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/e1_question.mp3",
+   "duree": 6.0,
+   "texte": "In 1450, after the Hundred Years' War, how many monks were left in the abbey? (in digits)"
+  },
+  "e1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/e1_indice1.mp3",
+   "duree": 2.8,
+   "texte": "Read the right-hand column of the plaque."
+  },
+  "e1_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/en/e1_indice2.mp3",
+   "duree": 2.0,
+   "texte": "“Il ne reste plus qu'… moine” (only … monk left)."
+  },
+  "e1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/e1_apres.mp3",
+   "duree": 6.3,
+   "texte": "A single monk, in an abbey half in ruins. Remember this one: it is the first digit of the code."
+  },
+  "e1c_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/e1c_recit.mp3",
+   "duree": 9.6,
+   "texte": "Canons, this plaque first tells of the abbey's heyday. In those days it had so many churches to serve that the Pope himself sent it new clerics."
+  },
+  "e1c_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/e1c_question.mp3",
+   "duree": 6.1,
+   "texte": "How many churches and priories depended on Saint-Amand in the mid-thirteenth century? (in digits)"
+  },
+  "e1c_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/e1c_apres.mp3",
+   "duree": 8.1,
+   "texte": "Nineteen. But after the Hundred Years' War, only one monk was left. Remember this one: it is the first digit of the code."
+  },
+  "e1c_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/e1c_indice1.mp3",
+   "duree": 4.1,
+   "texte": "It is written out in words, next to the drawing of the abbey."
+  },
+  "e1g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/e1g_recit.mp3",
+   "duree": 6.0,
+   "texte": "Father abbots, this plaque counts the years as a steward counts his coins. Do the same."
+  },
+  "e1g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/e1g_question.mp3",
+   "duree": 6.3,
+   "texte": "How many years separate the start of the paupers' hospital and the day only one monk was left? (in digits)"
+  },
+  "e1g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/e1g_apres.mp3",
+   "duree": 8.8,
+   "texte": "Sixty-nine years to go from charity to ruin. And the last monk was alone: one. Remember this one: it is the first digit of the code."
+  },
+  "e1g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/e1g_indice1.mp3",
+   "duree": 5.1,
+   "texte": "Find two dates: the hospital's, and the one when the abbey was half in ruins."
+  },
+  "l1_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l1_consigne_trajet.mp3",
+   "duree": 6.9,
+   "texte": "Take the little path behind the abbey church: wooden desks (lecterns) line the way. Look for “Une église romane”."
+  },
+  "l1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l1_trouver.mp3",
+   "duree": 8.3,
+   "texte": "Take the path behind the abbey church. Wooden desks that lift up line the way: look for the one about a Romanesque church."
+  },
+  "l1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l1_recit.mp3",
+   "duree": 10.8,
+   "texte": "When I entered the abbey, the abbey church had already been standing for nearly two centuries. Its style has a name, and this lectern teaches you to recognise it."
+  },
+  "l1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l1_question.mp3",
+   "duree": 3.8,
+   "texte": "How many clues help you recognise a Romanesque church? (in digits)"
+  },
+  "l1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l1_indice1.mp3",
+   "duree": 3.2,
+   "texte": "The list is numbered on the right of the lectern."
+  },
+  "l1_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l1_indice2.mp3",
+   "duree": 3.7,
+   "texte": "A dome, round arches, few openings, very thick walls."
+  },
+  "l1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l1_apres.mp3",
+   "duree": 7.6,
+   "texte": "Four: a dome, round arches, few openings, very thick walls. Remember this four: it is the last digit of the code."
+  },
+  "l1c_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l1c_recit.mp3",
+   "duree": 10.2,
+   "texte": "When I entered the abbey, the abbey church had already been standing for nearly two centuries. This lectern lists the signs that give its style away."
+  },
+  "l1c_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l1c_question.mp3",
+   "duree": 4.6,
+   "texte": "What is the first sign that helps you recognise a Romanesque church?"
+  },
+  "l1c_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l1c_apres.mp3",
+   "duree": 7.2,
+   "texte": "A dome. It is the first of the four signs of Romanesque. Remember this four: it is the last digit of the code."
+  },
+  "l1c_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l1c_indice1.mp3",
+   "duree": 1.8,
+   "texte": "It is number one in the list."
+  },
+  "l1g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l1g_recit.mp3",
+   "duree": 7.0,
+   "texte": "Father abbots, a builder recognises a Romanesque church at first glance. Prove to me that you can too."
+  },
+  "l1g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l1g_question.mp3",
+   "duree": 4.2,
+   "texte": "What are the semicircular arches of Romanesque art called?"
+  },
+  "l1g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l1g_apres.mp3",
+   "duree": 8.0,
+   "texte": "Round arches. They are the second of the four signs of Romanesque. Remember this four: it is the last digit of the code."
+  },
+  "l1g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l1g_indice1.mp3",
+   "duree": 2.2,
+   "texte": "It is the second sign on the list."
+  },
+  "l2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l2_recit.mp3",
+   "duree": 8.6,
+   "texte": "Long after my time, the abbey was taken by a Protestant captain. Lift the lectern “Une abbaye fortifiée” to read what happened."
+  },
+  "l2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l2_question.mp3",
+   "duree": 5.5,
+   "texte": "What was the name of the Protestant leader who took the abbey in 1575?"
+  },
+  "l2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l2_indice1.mp3",
+   "duree": 3.4,
+   "texte": "Section “Les guerres de religions”, under the lid."
+  },
+  "l2_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l2_indice2.mp3",
+   "duree": 1.4,
+   "texte": "Jean de C…"
+  },
+  "l2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l2_apres.mp3",
+   "duree": 6.3,
+   "texte": "Jean de Cugnac. It took cannons to drive him out, and the breach can still be seen in the wall."
+  },
+  "l2g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l2g_recit.mp3",
+   "duree": 10.7,
+   "texte": "Father abbots, lift the lectern “Une abbaye fortifiée”. The Huguenots had taken refuge in the church, and the abbot had to send for something to open its walls."
+  },
+  "l2g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l2g_question.mp3",
+   "duree": 4.0,
+   "texte": "From which town did the cannons that opened the breach come?"
+  },
+  "l2g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l2g_apres.mp3",
+   "duree": 5.3,
+   "texte": "Brive. Cannons against a church… and the breach can still be seen in the wall."
+  },
+  "l2g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/l2g_indice1.mp3",
+   "duree": 3.4,
+   "texte": "Section “Les guerres de religions”, under the lid."
+  },
+  "u1_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u1_consigne_trajet.mp3",
+   "duree": 6.9,
+   "texte": "Go back down a little, west of the abbey church: look for the sign “Le puits” on a wall, close to a well."
+  },
+  "u1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u1_trouver.mp3",
+   "duree": 7.5,
+   "texte": "No river flows here. Water hides underground: west of the abbey church, find the sign about it, close to a well."
+  },
+  "u1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u1_recit.mp3",
+   "duree": 4.7,
+   "texte": "This valley has no river. To drink, people had to dig, again and again."
+  },
+  "u1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u1_question.mp3",
+   "duree": 2.6,
+   "texte": "How many wells still exist in the village? (in digits)"
+  },
+  "u1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u1_indice1.mp3",
+   "duree": 3.0,
+   "texte": "It is written at the end of the first paragraph."
+  },
+  "u1_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u1_indice2.mp3",
+   "duree": 1.2,
+   "texte": "A dozen…"
+  },
+  "u1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u1_apres.mp3",
+   "duree": 4.8,
+   "texte": "Twelve wells. At night I went to draw water there for Aymeric, unseen."
+  },
+  "u1c_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u1c_recit.mp3",
+   "duree": 4.2,
+   "texte": "Canons, this sign gives a name to this valley without a river."
+  },
+  "u1c_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u1c_question.mp3",
+   "duree": 2.2,
+   "texte": "What is this kind of valley called? (the two French words on the sign)"
+  },
+  "u1c_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u1c_apres.mp3",
+   "duree": 7.3,
+   "texte": "A dry valley. And yet twelve wells still find water there. At night I went to draw water for Aymeric, unseen."
+  },
+  "u1c_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u1c_indice1.mp3",
+   "duree": 3.0,
+   "texte": "It is in quotation marks, in the first sentence."
+  },
+  "u1g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u1g_recit.mp3",
+   "duree": 4.7,
+   "texte": "Father abbots, drawing water from a well takes strength… or cunning."
+  },
+  "u1g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u1g_question.mp3",
+   "duree": 4.5,
+   "texte": "Which simple device turns horizontal force into vertical force?"
+  },
+  "u1g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u1g_apres.mp3",
+   "duree": 6.3,
+   "texte": "The pulley. With it, a child can raise a full bucket. And twelve wells still turn it in memory."
+  },
+  "u1g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u1g_indice1.mp3",
+   "duree": 3.2,
+   "texte": "Look at the arrow at the top left of the drawing."
+  },
+  "u2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u2_recit.mp3",
+   "duree": 7.2,
+   "texte": "Look at this well, without leaning over. The water is right at the bottom, much further down than you think."
+  },
+  "u2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u2_question.mp3",
+   "duree": 4.8,
+   "texte": "Roughly how deep, in metres, did people have to dig to reach the water? (in digits)"
+  },
+  "u2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u2_indice1.mp3",
+   "duree": 3.2,
+   "texte": "Read the arrow at the bottom right of the drawing."
+  },
+  "u2_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u2_indice2.mp3",
+   "duree": 1.2,
+   "texte": "“Une dizaine…” (about ten…)"
+  },
+  "u2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/u2_apres.mp3",
+   "duree": 5.4,
+   "texte": "About ten metres. Keep the zero of this ten: it takes the third place in the code."
+  },
+  "h1_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h1_consigne_trajet.mp3",
+   "duree": 5.8,
+   "texte": "Head north along rue du Vieil-Hôpital. The sign “Le vieil hôpital” is fixed to a wall."
+  },
+  "h1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h1_trouver.mp3",
+   "duree": 9.6,
+   "texte": "Head north. Where pilgrims and the sick were once cared for, a street still bears the name of their house: a sign awaits you there on the wall."
+  },
+  "h1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h1_recit.mp3",
+   "duree": 5.9,
+   "texte": "After my time, the canons built a house here to take in pilgrims, the poor and the sick."
+  },
+  "h1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h1_question.mp3",
+   "duree": 3.5,
+   "texte": "In what year did the building of the hospital begin? (in digits)"
+  },
+  "h1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h1_indice1.mp3",
+   "duree": 2.4,
+   "texte": "It is the very first date on the sign."
+  },
+  "h1_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h1_indice2.mp3",
+   "duree": 1.5,
+   "texte": "Thirteen eighty…"
+  },
+  "h1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h1_apres.mp3",
+   "duree": 7.2,
+   "texte": "Thirteen eighty-one. Keep the second digit of that year, the three: it takes the second place in the code."
+  },
+  "h1c_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h1c_recit.mp3",
+   "duree": 6.0,
+   "texte": "Canons, the walls of this hospital were rebuilt. A date carved into the stone proves it."
+  },
+  "h1c_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h1c_question.mp3",
+   "duree": 4.0,
+   "texte": "According to the sign, which date can be seen on a lintel? (in digits)"
+  },
+  "h1c_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h1c_apres.mp3",
+   "duree": 9.9,
+   "texte": "Sixteen twenty-seven. But it all began in thirteen eighty-one: keep the second digit of that year, the three. It takes the second place in the code."
+  },
+  "h1c_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h1c_indice1.mp3",
+   "duree": 2.1,
+   "texte": "Read the whole first sentence."
+  },
+  "h1g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h1g_recit.mp3",
+   "duree": 6.1,
+   "texte": "Father abbots, a hospital is built, then rebuilt. The sign gives both ages of these walls."
+  },
+  "h1g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h1g_question.mp3",
+   "duree": 5.7,
+   "texte": "How many years separate the start of construction and the date carved on the lintel? (in digits)"
+  },
+  "h1g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h1g_apres.mp3",
+   "duree": 9.3,
+   "texte": "Two hundred and forty-six years. And the first of those two years hides a three, in second position: it takes the second place in the code."
+  },
+  "h1g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h1g_indice1.mp3",
+   "duree": 2.4,
+   "texte": "Both dates are in the first sentence."
+  },
+  "h2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h2_recit.mp3",
+   "duree": 7.1,
+   "texte": "To pay for the building, the abbot asked the Pope for help. And the Pope promised a reward to those who gave."
+  },
+  "h2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h2_question.mp3",
+   "duree": 4.8,
+   "texte": "How many days of indulgence did the Pope grant to generous parishioners? (in digits)"
+  },
+  "h2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h2_indice1.mp3",
+   "duree": 4.1,
+   "texte": "Read the part “La construction de l'hôpital”, bottom right."
+  },
+  "h2_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h2_indice2.mp3",
+   "duree": 1.4,
+   "texte": "A round number…"
+  },
+  "h2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h2_apres.mp3",
+   "duree": 9.0,
+   "texte": "A hundred days. A pope, yet again. This abbey is truly fond of popes… and you will soon understand why Aymeric went pale at that word."
+  },
+  "h2g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h2g_recit.mp3",
+   "duree": 7.0,
+   "texte": "To pay for these walls, the abbot asked a pope for help. Remember his name well: it is like another one…"
+  },
+  "h2g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h2g_question.mp3",
+   "duree": 2.3,
+   "texte": "Which pope granted the indulgences? (his name, without the number)"
+  },
+  "h2g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h2g_apres.mp3",
+   "duree": 6.6,
+   "texte": "Clement. Another Clement came to this abbey before him… and that one, Aymeric cursed every night."
+  },
+  "h2g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/h2g_indice1.mp3",
+   "duree": 3.1,
+   "texte": "Read the part “La construction de l'hôpital”."
+  },
+  "r1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/en/r1_trouver.mp3",
+   "duree": 8.2,
+   "texte": "Go down into the village. An old house there is called a “stone book”: its walls tell of every century it has lived through."
+  },
+  "r1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/r1_recit.mp3",
+   "duree": 7.4,
+   "texte": "This house may already have stood when I was a young canon. The canons kept there what the people owed them."
+  },
+  "r1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/r1_question.mp3",
+   "duree": 3.7,
+   "texte": "This house may have been a … barn. Which word is missing? (the French word on the sign)"
+  },
+  "r1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/r1_indice1.mp3",
+   "duree": 3.3,
+   "texte": "It is written at the very top, in the first sentence."
+  },
+  "r1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/r1_apres.mp3",
+   "duree": 8.8,
+   "texte": "Dîmière: a tithe barn. The tithe was the share of the harvest everyone owed the Church. Every autumn, I was the one who counted it."
+  },
+  "r2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/r2_recit.mp3",
+   "duree": 6.1,
+   "texte": "The centuries do not only build: they bury too. Where you are walking, the ground has risen."
+  },
+  "r2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/r2_question.mp3",
+   "duree": 4.0,
+   "texte": "By how many centimetres was the old ground lower than today's? (in digits)"
+  },
+  "r2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/r2_indice1.mp3",
+   "duree": 2.8,
+   "texte": "The sign gives it in metres: convert it."
+  },
+  "r2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/r2_apres.mp3",
+   "duree": 5.6,
+   "texte": "One hundred and fifty centimetres. The ground I walked on now sleeps beneath yours."
+  },
+  "n1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/en/n1_trouver.mp3",
+   "duree": 5.6,
+   "texte": "Carry on south. Look for the building where a fruit worth its weight in gold was dried."
+  },
+  "n1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/n1_recit.mp3",
+   "duree": 6.6,
+   "texte": "Aymeric had arrived without a penny. But in this land there was another kind of wealth than gold…"
+  },
+  "n1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/n1_question.mp3",
+   "duree": 3.7,
+   "texte": "In the Middle Ages, what replaced gold as a currency?"
+  },
+  "n1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/n1_indice1.mp3",
+   "duree": 3.7,
+   "texte": "It is a liquid made from the fruit of this drying shed."
+  },
+  "n1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/n1_apres.mp3",
+   "duree": 6.5,
+   "texte": "Walnut oil. With a few jars I paid for his bread… and for the silence of those who had seen him pass."
+  },
+  "n2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/n2_recit.mp3",
+   "duree": 6.1,
+   "texte": "Walnuts dry better when the air flows underneath. The floor of this shed is made for that."
+  },
+  "n2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/n2_question.mp3",
+   "duree": 2.7,
+   "texte": "What wood is the slatted floor made of?"
+  },
+  "n2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/n2_indice1.mp3",
+   "duree": 2.8,
+   "texte": "A tall, straight tree that grows by rivers."
+  },
+  "n2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/n2_apres.mp3",
+   "duree": 4.3,
+   "texte": "Poplar. It lets the air through… but not the birds or the rodents."
+  },
+  "t1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/en/t1_trouver.mp3",
+   "duree": 8.7,
+   "texte": "A little further south, a plank-built drying shed houses a plant I never knew: it came from a world not yet discovered in my time."
+  },
+  "t1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/t1_recit.mp3",
+   "duree": 5.8,
+   "texte": "In my day, people smoked herbs to heal themselves. But this plant, nobody knew it yet."
+  },
+  "t1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/t1_question.mp3",
+   "duree": 3.0,
+   "texte": "How many tobacco leaves make up a “manoque”? (in digits)"
+  },
+  "t1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/t1_indice1.mp3",
+   "duree": 2.5,
+   "texte": "Look for the word “manoques”, in red."
+  },
+  "t1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/t1_apres.mp3",
+   "duree": 6.4,
+   "texte": "Twenty-five leaves, tied in a bundle for sale. Tobacco kept this village alive long after me."
+  },
+  "t2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/t2_recit.mp3",
+   "duree": 3.9,
+   "texte": "One man brought it into France, believing it was a remedy."
+  },
+  "t2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/t2_question.mp3",
+   "duree": 4.0,
+   "texte": "What was the name of the man who brought tobacco into France? (surname)"
+  },
+  "t2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/t2_indice1.mp3",
+   "duree": 4.7,
+   "texte": "His first name is Jean. His name gave its name to a poison in tobacco."
+  },
+  "t2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/t2_apres.mp3",
+   "duree": 5.4,
+   "texte": "Jean Nicot. And his name lives on in nicotine. Aymeric's secret is not far now."
+  },
+  "x1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/x1_recit.mp3",
+   "duree": 3.2,
+   "texte": "Enough reading. Let us see if you have a memory."
+  },
+  "x1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/x1_question.mp3",
+   "duree": 8.4,
+   "texte": "How many years separate the start of the old hospital's construction and the capture of the abbey by the Protestant captain? (in digits)"
+  },
+  "x1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/x1_indice1.mp3",
+   "duree": 4.8,
+   "texte": "Take the year of the captain from the lecterns, and the hospital's year."
+  },
+  "x1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/en/x1_apres.mp3",
+   "duree": 6.4,
+   "texte": "One hundred and ninety-four years. You have a good memory. You will need it for the last trial."
+  },
+  "niveau_ecuyer": {
+   "fichier": "media/voix/saint-amand-de-coly/en/niveau_ecuyer.mp3",
+   "duree": 9.2,
+   "texte": "Novices, welcome to the abbey. I am Brother Guilhem. I will show you every place, and help you if you lose your way. Keep your eyes open."
+  },
+  "niveau_chevalier": {
+   "fichier": "media/voix/saint-amand-de-coly/en/niveau_chevalier.mp3",
+   "duree": 9.9,
+   "texte": "Canons, I will no longer hold your hand. I will tell you where to go in riddles, and my help will be rare. Show me you deserve your place in the choir."
+  },
+  "niveau_grandmaitre": {
+   "fichier": "media/voix/saint-amand-de-coly/en/niveau_grandmaitre.mp3",
+   "duree": 10.0,
+   "texte": "Father abbots… Few have come this far. No picture, no marked path, no turning back. Only your wits and your memory will lead you to Aymeric's secret."
+  },
+  "final_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/en/final_recit.mp3",
+   "duree": 25.3,
+   "texte": "When Aymeric arrived, I told him in a whisper whom our abbot had welcomed before him: the Archbishop of Bordeaux, Bertrand de Got. Soon afterwards that man became Pope, under the name of Clement… the one who let the King destroy the Order of the Temple. Aymeric smiled, for the first time. He hid his secret where the Pope had slept: the last place anyone would think of looking."
+  },
+  "final_question": {
+   "fichier": "media/voix/saint-amand-de-coly/en/final_question.mp3",
+   "duree": 9.1,
+   "texte": "Put your four digits in the right order: they form the year the abbey received Archbishop Bertrand de Got, the future Pope Clement V."
+  },
+  "final_texte": {
+   "fichier": "media/voix/saint-amand-de-coly/en/final_texte.mp3",
+   "duree": 18.8,
+   "texte": "1304! You have broken the abbey's seal. Aymeric's secret sleeps where the future Pope slept, and no one has ever looked for it there. I kept it all my life; from now on, you keep it with me. Engrave your names on the Order's parchment… and come back: other seals await you."
+  },
+  "final_question_ecuyer": {
+   "fichier": "media/voix/saint-amand-de-coly/en/final_question_ecuyer.mp3",
+   "duree": 11.7,
+   "texte": "Put your four digits in the right order: they form the year the abbey received the future Pope Clement V, three years before the Templars were arrested in 1307."
+  },
+  "final_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/en/final_indice1.mp3",
+   "duree": 5.6,
+   "texte": "Read the old plaque on the church square again: it mentions this illustrious guest."
+  },
+  "final_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/en/final_indice2.mp3",
+   "duree": 5.0,
+   "texte": "It is three years before the Templars were arrested, in 1307."
+  }
+ },
+ "es": {
+  "p0_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p0_consigne_trajet.mp3",
+   "duree": 9.2,
+   "texte": "Aparcad en el aparcamiento principal, a la entrada oeste del pueblo. El gran panel «Bienvenue à Saint Amand de Coly» está justo al lado."
+  },
+  "p0_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p0_recit.mp3",
+   "duree": 10.8,
+   "texte": "Viajeros, bienvenidos a Saint-Amand. Este gran libro abierto muestra el camino alrededor de la abadía. Antes de seguirme, demostradme vuestra perspicacia."
+  },
+  "p0_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p0_question.mp3",
+   "duree": 3.2,
+   "texte": "¿Cuántas etapas tiene el recorrido histórico? (en cifras)"
+  },
+  "p0_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p0_indice1.mp3",
+   "duree": 4.5,
+   "texte": "Mirad el libro abierto dibujado en el panel, página de la izquierda."
+  },
+  "p0_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p0_indice2.mp3",
+   "duree": 2.9,
+   "texte": "La última etapa es el paisaje de la abadía («Le paysage de l'abbaye»)."
+  },
+  "p0_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p0_apres.mp3",
+   "duree": 8.5,
+   "texte": "Quince. No os las haré visitar todas: solo aquellas donde Aymeric y yo dejamos huella. Subid ahora hacia la iglesia abacial."
+  },
+  "p0c_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p0c_recit.mp3",
+   "duree": 6.5,
+   "texte": "Canónigos, este panel numera cada lugar del recorrido, como las etapas de una peregrinación."
+  },
+  "p0c_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p0c_question.mp3",
+   "duree": 2.8,
+   "texte": "¿Qué número lleva el pozo en este panel? (en cifras)"
+  },
+  "p0c_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p0c_apres.mp3",
+   "duree": 5.5,
+   "texte": "Diez. Recordad dónde está: os llevaré allí. Subid ahora hacia la iglesia abacial."
+  },
+  "p0c_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p0c_indice1.mp3",
+   "duree": 4.3,
+   "texte": "Buscad «Le puits» en la lista numerada, página de la izquierda."
+  },
+  "p0g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p0g_recit.mp3",
+   "duree": 8.4,
+   "texte": "Padres abades, un abad sabe contar: es él quien lleva las cuentas de la abadía. Este panel numera cada lugar del recorrido."
+  },
+  "p0g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p0g_question.mp3",
+   "duree": 4.8,
+   "texte": "Sumad el número del pozo y el del viejo hospital. ¿Qué número obtenéis? (en cifras)"
+  },
+  "p0g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p0g_apres.mp3",
+   "duree": 4.5,
+   "texte": "Veintidós. Bien contado. Subid ahora hacia la iglesia abacial."
+  },
+  "p0g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p0g_indice1.mp3",
+   "duree": 4.0,
+   "texte": "El pozo y el viejo hospital están casi juntos en la lista."
+  },
+  "p1_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p1_consigne_trajet.mp3",
+   "duree": 3.7,
+   "texte": "Avanzad hasta el pie de la iglesia abacial, en el atrio."
+  },
+  "p1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p1_recit.mp3",
+   "duree": 8.6,
+   "texte": "Hombres llegados mucho después de mí sellaron en estos muros un pequeño disco de metal, para medir la altura del país. Encontradlo."
+  },
+  "p1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p1_question.mp3",
+   "duree": 3.6,
+   "texte": "¿Qué altitud, en metros, está inscrita en la marca? (en cifras)"
+  },
+  "p1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p1_indice1.mp3",
+   "duree": 6.2,
+   "texte": "Es un disco gris con la inscripción «Nivellement général – IGN», en la parte baja de un muro."
+  },
+  "p1_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p1_indice2.mp3",
+   "duree": 2.3,
+   "texte": "La altitud empieza por 17…"
+  },
+  "p1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p1_apres.mp3",
+   "duree": 8.3,
+   "texte": "Ciento setenta y seis metros. Aquí, hasta la piedra guarda secretos. Ahora la abadía y su pueblo os contarán su historia."
+  },
+  "p1g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p1g_recit.mp3",
+   "duree": 8.9,
+   "texte": "Padres abades, en algún lugar de este atrio, se selló metal en la piedra para medir la altura del país. Os toca a vosotros dar con él."
+  },
+  "p1g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p1g_question.mp3",
+   "duree": 3.5,
+   "texte": "¿Qué altitud, en metros, está inscrita en la marca? (en cifras)"
+  },
+  "p1g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p1g_apres.mp3",
+   "duree": 6.5,
+   "texte": "Ciento setenta y seis metros. Bien visto. Ahora la abadía y su pueblo os contarán su historia."
+  },
+  "p1g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/p1g_indice1.mp3",
+   "duree": 3.5,
+   "texte": "Está abajo, es redondo y gris, y lleva tres letras."
+  },
+  "e1_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/es/e1_consigne_trajet.mp3",
+   "duree": 5.6,
+   "texte": "Buscad la placa blanca «Grandeur et décadence d'une abbaye», en el muro del atrio."
+  },
+  "e1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/es/e1_trouver.mp3",
+   "duree": 9.6,
+   "texte": "Al pie del gran campanario-pórtico, una vieja placa blanca, toda agrietada, cuenta la gloria y la caída de la abadía. Encontradla en el muro."
+  },
+  "e1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/e1_recit.mp3",
+   "duree": 12.5,
+   "texte": "En este muro, una vieja placa cuenta la grandeza de la abadía… y luego su caída. La grandeza la veo con mis propios ojos. La caída son las desgracias que estos muros vieron después de mí."
+  },
+  "e1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/e1_question.mp3",
+   "duree": 6.3,
+   "texte": "En 1450, tras la guerra de los Cien Años, ¿cuántos monjes quedaban en la abadía? (en cifras)"
+  },
+  "e1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/e1_indice1.mp3",
+   "duree": 2.5,
+   "texte": "Leed la columna derecha de la placa."
+  },
+  "e1_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/es/e1_indice2.mp3",
+   "duree": 2.0,
+   "texte": "«Il ne reste plus qu'… moine» (solo queda … monje)."
+  },
+  "e1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/e1_apres.mp3",
+   "duree": 6.5,
+   "texte": "Un solo monje, en una abadía medio derruida. Recordad este uno: es la primera cifra del código."
+  },
+  "e1c_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/e1c_recit.mp3",
+   "duree": 10.6,
+   "texte": "Canónigos, esta placa cuenta primero el apogeo de la abadía. En aquel tiempo tenía tantas iglesias que atender que el mismo papa le envió nuevos clérigos."
+  },
+  "e1c_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/e1c_question.mp3",
+   "duree": 5.8,
+   "texte": "¿Cuántas iglesias y prioratos dependían de Saint-Amand a mediados del siglo trece? (en cifras)"
+  },
+  "e1c_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/e1c_apres.mp3",
+   "duree": 8.3,
+   "texte": "Diecinueve. Pero tras la guerra de los Cien Años, solo quedaba un monje. Recordad este uno: es la primera cifra del código."
+  },
+  "e1c_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/e1c_indice1.mp3",
+   "duree": 3.7,
+   "texte": "Está escrito en letras, junto al dibujo de la abadía."
+  },
+  "e1g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/e1g_recit.mp3",
+   "duree": 6.6,
+   "texte": "Padres abades, esta placa cuenta los años como un intendente cuenta sus monedas. Haced lo mismo."
+  },
+  "e1g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/e1g_question.mp3",
+   "duree": 7.7,
+   "texte": "¿Cuántos años separan el inicio de la construcción del hospital para los pobres y el día en que solo quedaba un monje? (en cifras)"
+  },
+  "e1g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/e1g_apres.mp3",
+   "duree": 9.6,
+   "texte": "Sesenta y nueve años para pasar de la caridad a la ruina. Y el último monje estaba solo: uno. Recordad este uno: es la primera cifra del código."
+  },
+  "e1g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/e1g_indice1.mp3",
+   "duree": 4.7,
+   "texte": "Buscad dos fechas: la del hospital y la de la abadía medio derruida."
+  },
+  "l1_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l1_consigne_trajet.mp3",
+   "duree": 7.9,
+   "texte": "Tomad el sendero detrás de la iglesia abacial: unos atriles de madera jalonan el camino. Buscad «Une église romane»."
+  },
+  "l1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l1_trouver.mp3",
+   "duree": 10.2,
+   "texte": "Tomad el sendero detrás de la iglesia abacial. A lo largo del camino hay atriles de madera que se levantan: buscad el que habla de una iglesia románica."
+  },
+  "l1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l1_recit.mp3",
+   "duree": 9.8,
+   "texte": "Cuando entré en la abadía, la iglesia abacial llevaba ya casi dos siglos en pie. Su estilo tiene un nombre, y este atril os enseña a reconocerlo."
+  },
+  "l1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l1_question.mp3",
+   "duree": 4.2,
+   "texte": "¿Cuántos indicios permiten reconocer una iglesia románica? (en cifras)"
+  },
+  "l1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l1_indice1.mp3",
+   "duree": 3.0,
+   "texte": "La lista está numerada a la derecha del atril."
+  },
+  "l1_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l1_indice2.mp3",
+   "duree": 4.7,
+   "texte": "Una cúpula, arcos de medio punto, pocas aberturas, muros muy gruesos."
+  },
+  "l1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l1_apres.mp3",
+   "duree": 8.8,
+   "texte": "Cuatro: una cúpula, arcos de medio punto, pocas aberturas, muros muy gruesos. Recordad este cuatro: es la última cifra del código."
+  },
+  "l1c_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l1c_recit.mp3",
+   "duree": 9.4,
+   "texte": "Cuando entré en la abadía, la iglesia abacial llevaba ya casi dos siglos en pie. Este atril da la lista de los signos que delatan su estilo."
+  },
+  "l1c_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l1c_question.mp3",
+   "duree": 4.5,
+   "texte": "¿Cuál es el primer signo que permite reconocer una iglesia románica?"
+  },
+  "l1c_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l1c_apres.mp3",
+   "duree": 7.7,
+   "texte": "Una cúpula. Es el primero de los cuatro signos del románico. Recordad este cuatro: es la última cifra del código."
+  },
+  "l1c_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l1c_indice1.mp3",
+   "duree": 2.2,
+   "texte": "Lleva el número uno en la lista."
+  },
+  "l1g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l1g_recit.mp3",
+   "duree": 7.9,
+   "texte": "Padres abades, un constructor reconoce una iglesia románica al primer vistazo. Demostradme que vosotros también."
+  },
+  "l1g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l1g_question.mp3",
+   "duree": 3.9,
+   "texte": "¿Cómo se llaman los arcos en semicírculo del arte románico?"
+  },
+  "l1g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l1g_apres.mp3",
+   "duree": 7.8,
+   "texte": "Medio punto. Es el segundo de los cuatro signos del románico. Recordad este cuatro: es la última cifra del código."
+  },
+  "l1g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l1g_indice1.mp3",
+   "duree": 2.0,
+   "texte": "Es el segundo signo de la lista."
+  },
+  "l2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l2_recit.mp3",
+   "duree": 9.4,
+   "texte": "Mucho después de mí, la abadía fue tomada por un capitán protestante. Levantad el atril «Une abbaye fortifiée» para leer la continuación."
+  },
+  "l2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l2_question.mp3",
+   "duree": 5.2,
+   "texte": "¿Cómo se llamaba el jefe protestante que tomó la abadía en 1575?"
+  },
+  "l2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l2_indice1.mp3",
+   "duree": 3.5,
+   "texte": "Apartado «Les guerres de religions», bajo la tapa."
+  },
+  "l2_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l2_indice2.mp3",
+   "duree": 1.3,
+   "texte": "Jean de C…"
+  },
+  "l2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l2_apres.mp3",
+   "duree": 6.1,
+   "texte": "Jean de Cugnac. Hicieron falta cañones para desalojarlo, y la brecha aún se ve en el muro."
+  },
+  "l2g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l2g_recit.mp3",
+   "duree": 11.1,
+   "texte": "Padres abades, levantad el atril «Une abbaye fortifiée». Los hugonotes se habían refugiado en la iglesia, y el abad tuvo que mandar traer algo para abrir sus muros."
+  },
+  "l2g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l2g_question.mp3",
+   "duree": 4.2,
+   "texte": "¿De qué ciudad vinieron los cañones que abrieron la brecha?"
+  },
+  "l2g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l2g_apres.mp3",
+   "duree": 4.6,
+   "texte": "Brive. Cañones contra una iglesia… y la brecha aún se ve en el muro."
+  },
+  "l2g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/l2g_indice1.mp3",
+   "duree": 3.5,
+   "texte": "Apartado «Les guerres de religions», bajo la tapa."
+  },
+  "u1_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u1_consigne_trajet.mp3",
+   "duree": 7.1,
+   "texte": "Bajad un poco al oeste de la iglesia abacial: buscad el panel «Le puits», en un muro, muy cerca de un brocal."
+  },
+  "u1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u1_trouver.mp3",
+   "duree": 10.1,
+   "texte": "Aquí no corre ningún río. El agua se esconde bajo tierra: al oeste de la iglesia abacial, encontrad el panel que habla de ella, muy cerca de un brocal."
+  },
+  "u1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u1_recit.mp3",
+   "duree": 5.6,
+   "texte": "Este valle no tiene río. Para beber, los hombres tuvieron que cavar, una y otra vez."
+  },
+  "u1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u1_question.mp3",
+   "duree": 2.7,
+   "texte": "¿Cuántos pozos existen todavía en el pueblo? (en cifras)"
+  },
+  "u1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u1_indice1.mp3",
+   "duree": 2.7,
+   "texte": "Está escrito al final del primer párrafo."
+  },
+  "u1_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u1_indice2.mp3",
+   "duree": 1.4,
+   "texte": "Una docena…"
+  },
+  "u1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u1_apres.mp3",
+   "duree": 5.0,
+   "texte": "Doce pozos. De noche iba a sacar agua para Aymeric, sin que nadie me viera."
+  },
+  "u1c_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u1c_recit.mp3",
+   "duree": 3.9,
+   "texte": "Canónigos, este panel da un nombre a este valle sin río."
+  },
+  "u1c_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u1c_question.mp3",
+   "duree": 2.2,
+   "texte": "¿Cómo se llama este tipo de valle? (las dos palabras francesas del panel)"
+  },
+  "u1c_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u1c_apres.mp3",
+   "duree": 8.4,
+   "texte": "Un valle seco. Y sin embargo, doce pozos aún encuentran agua. De noche iba a sacar agua para Aymeric, sin que nadie me viera."
+  },
+  "u1c_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u1c_indice1.mp3",
+   "duree": 3.0,
+   "texte": "Está entre comillas, en la primera frase."
+  },
+  "u1g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u1g_recit.mp3",
+   "duree": 4.2,
+   "texte": "Padres abades, sacar agua de un pozo exige fuerza… o ingenio."
+  },
+  "u1g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u1g_question.mp3",
+   "duree": 5.0,
+   "texte": "¿Qué sistema sencillo transforma la fuerza horizontal en fuerza vertical?"
+  },
+  "u1g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u1g_apres.mp3",
+   "duree": 6.3,
+   "texte": "La polea. Con ella, un niño sube un cubo lleno. Y doce pozos aún la hacen girar en el recuerdo."
+  },
+  "u1g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u1g_indice1.mp3",
+   "duree": 3.4,
+   "texte": "Mirad la flecha arriba a la izquierda del dibujo."
+  },
+  "u2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u2_recit.mp3",
+   "duree": 6.0,
+   "texte": "Mirad este pozo, sin asomaros. El agua está muy abajo, mucho más lejos de lo que creéis."
+  },
+  "u2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u2_question.mp3",
+   "duree": 5.7,
+   "texte": "¿Aproximadamente a qué profundidad, en metros, hubo que cavar para llegar al agua? (en cifras)"
+  },
+  "u2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u2_indice1.mp3",
+   "duree": 2.9,
+   "texte": "Leed la flecha abajo a la derecha del dibujo."
+  },
+  "u2_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u2_indice2.mp3",
+   "duree": 1.3,
+   "texte": "«Une dizaine…» (unos diez…)"
+  },
+  "u2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/u2_apres.mp3",
+   "duree": 5.5,
+   "texte": "Unos diez metros. Guardad el cero de este diez: ocupa el tercer lugar del código."
+  },
+  "h1_consigne_trajet": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h1_consigne_trajet.mp3",
+   "duree": 6.7,
+   "texte": "Subid hacia el norte por la rue du Vieil-Hôpital. El panel «Le vieil hôpital» está fijado en un muro."
+  },
+  "h1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h1_trouver.mp3",
+   "duree": 9.9,
+   "texte": "Subid hacia el norte. Donde antaño se cuidaba a peregrinos y enfermos, una calle aún lleva el nombre de su casa: allí os espera un panel en el muro."
+  },
+  "h1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h1_recit.mp3",
+   "duree": 6.8,
+   "texte": "Después de mí, los canónigos construyeron aquí una casa para acoger a peregrinos, pobres y enfermos."
+  },
+  "h1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h1_question.mp3",
+   "duree": 3.5,
+   "texte": "¿En qué año empezó la construcción del hospital? (en cifras)"
+  },
+  "h1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h1_indice1.mp3",
+   "duree": 2.5,
+   "texte": "Es la primerísima fecha del panel."
+  },
+  "h1_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h1_indice2.mp3",
+   "duree": 2.1,
+   "texte": "Mil trescientos ochenta…"
+  },
+  "h1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h1_apres.mp3",
+   "duree": 7.5,
+   "texte": "Mil trescientos ochenta y uno. Guardad la segunda cifra de ese año, el tres: ocupa el segundo lugar del código."
+  },
+  "h1c_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h1c_recit.mp3",
+   "duree": 7.3,
+   "texte": "Canónigos, los muros de este hospital fueron reconstruidos. Una fecha grabada en la piedra lo demuestra."
+  },
+  "h1c_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h1c_question.mp3",
+   "duree": 3.1,
+   "texte": "Según el panel, ¿qué fecha se ve en un dintel? (en cifras)"
+  },
+  "h1c_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h1c_apres.mp3",
+   "duree": 10.9,
+   "texte": "Mil seiscientos veintisiete. Pero todo empezó en mil trescientos ochenta y uno: guardad la segunda cifra de ese año, el tres. Ocupa el segundo lugar del código."
+  },
+  "h1c_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h1c_indice1.mp3",
+   "duree": 2.0,
+   "texte": "Leed la primera frase entera."
+  },
+  "h1g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h1g_recit.mp3",
+   "duree": 7.2,
+   "texte": "Padres abades, un hospital se construye y luego se reconstruye. El panel da las dos edades de estos muros."
+  },
+  "h1g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h1g_question.mp3",
+   "duree": 5.4,
+   "texte": "¿Cuántos años separan el inicio de la construcción y la fecha grabada en el dintel? (en cifras)"
+  },
+  "h1g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h1g_apres.mp3",
+   "duree": 9.2,
+   "texte": "Doscientos cuarenta y seis años. Y el primero de esos dos años esconde un tres, en segunda posición: ocupa el segundo lugar del código."
+  },
+  "h1g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h1g_indice1.mp3",
+   "duree": 2.9,
+   "texte": "Las dos fechas están en la primera frase."
+  },
+  "h2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h2_recit.mp3",
+   "duree": 7.5,
+   "texte": "Para pagar la construcción, el abad pidió ayuda al papa. Y el papa prometió una recompensa a quienes dieran."
+  },
+  "h2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h2_question.mp3",
+   "duree": 5.0,
+   "texte": "¿Cuántos días de indulgencia concedió el papa a los feligreses generosos? (en cifras)"
+  },
+  "h2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h2_indice1.mp3",
+   "duree": 4.4,
+   "texte": "Leed la parte «La construction de l'hôpital», abajo a la derecha."
+  },
+  "h2_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h2_indice2.mp3",
+   "duree": 1.8,
+   "texte": "Un número redondo…"
+  },
+  "h2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h2_apres.mp3",
+   "duree": 9.5,
+   "texte": "Cien días. Un papa, otra vez. Desde luego, esta abadía quiere a los papas… y pronto entenderéis por qué Aymeric palidecía al oír esa palabra."
+  },
+  "h2g_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h2g_recit.mp3",
+   "duree": 6.5,
+   "texte": "Para pagar estos muros, el abad pidió ayuda a un papa. Recordad bien su nombre: se parece a otro…"
+  },
+  "h2g_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h2g_question.mp3",
+   "duree": 2.7,
+   "texte": "¿Qué papa concedió las indulgencias? (su nombre, sin el número)"
+  },
+  "h2g_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h2g_apres.mp3",
+   "duree": 6.7,
+   "texte": "Clemente. Otro Clemente pasó antes que él por esta abadía… y a ese, Aymeric lo maldecía cada noche."
+  },
+  "h2g_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/h2g_indice1.mp3",
+   "duree": 3.1,
+   "texte": "Leed la parte «La construction de l'hôpital»."
+  },
+  "r1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/es/r1_trouver.mp3",
+   "duree": 8.2,
+   "texte": "Bajad al pueblo. Allí a una vieja casa la llaman «libro de piedra»: sus muros cuentan todos los siglos que ha atravesado."
+  },
+  "r1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/r1_recit.mp3",
+   "duree": 8.0,
+   "texte": "Puede que esta casa ya existiera cuando yo era un joven canónigo. Los canónigos guardaban en ella lo que el pueblo les debía."
+  },
+  "r1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/r1_question.mp3",
+   "duree": 3.6,
+   "texte": "Esta casa quizá fue una granja… ¿Qué palabra falta? (la palabra francesa del panel)"
+  },
+  "r1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/r1_indice1.mp3",
+   "duree": 3.6,
+   "texte": "Está escrito arriba del todo, en la primera frase."
+  },
+  "r1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/r1_apres.mp3",
+   "duree": 9.0,
+   "texte": "Dîmière: granja del diezmo. El diezmo era la parte de la cosecha que cada uno debía a la Iglesia. Cada otoño, era yo quien lo contaba."
+  },
+  "r2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/r2_recit.mp3",
+   "duree": 6.0,
+   "texte": "Los siglos no solo construyen: también entierran. Donde camináis, el suelo ha subido."
+  },
+  "r2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/r2_question.mp3",
+   "duree": 4.3,
+   "texte": "¿Cuántos centímetros más bajo que hoy estaba el suelo de antaño? (en cifras)"
+  },
+  "r2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/r2_indice1.mp3",
+   "duree": 2.6,
+   "texte": "El panel lo da en metros: convertidlo."
+  },
+  "r2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/r2_apres.mp3",
+   "duree": 5.3,
+   "texte": "Ciento cincuenta centímetros. El suelo que pisé duerme hoy bajo el vuestro."
+  },
+  "n1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/es/n1_trouver.mp3",
+   "duree": 5.4,
+   "texte": "Seguid hacia el sur. Buscad el edificio donde se secaba un fruto que valía oro."
+  },
+  "n1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/n1_recit.mp3",
+   "duree": 6.6,
+   "texte": "Aymeric había llegado sin un céntimo. Pero en esta tierra existía otra riqueza distinta del oro…"
+  },
+  "n1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/n1_question.mp3",
+   "duree": 4.0,
+   "texte": "En la Edad Media, ¿qué sustituía al oro como moneda de cambio?"
+  },
+  "n1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/n1_indice1.mp3",
+   "duree": 3.2,
+   "texte": "Es un líquido sacado del fruto de este secadero."
+  },
+  "n1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/n1_apres.mp3",
+   "duree": 6.6,
+   "texte": "Aceite de nuez. Con unos cuantos tarros pagué su pan… y el silencio de quienes lo habían visto pasar."
+  },
+  "n2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/n2_recit.mp3",
+   "duree": 7.1,
+   "texte": "Las nueces se secan mejor cuando el aire pasa por debajo. El suelo de este secadero está hecho para eso."
+  },
+  "n2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/n2_question.mp3",
+   "duree": 3.1,
+   "texte": "¿De qué madera está hecho el suelo de listones?"
+  },
+  "n2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/n2_indice1.mp3",
+   "duree": 3.3,
+   "texte": "Un árbol alto y recto de las orillas de los ríos."
+  },
+  "n2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/n2_apres.mp3",
+   "duree": 4.5,
+   "texte": "Álamo. Deja pasar el aire… pero no a los pájaros ni a los roedores."
+  },
+  "t1_trouver": {
+   "fichier": "media/voix/saint-amand-de-coly/es/t1_trouver.mp3",
+   "duree": 8.6,
+   "texte": "Un poco más al sur, un secadero de tablas guarda una planta que nunca conocí: venía de un mundo aún no descubierto en mi tiempo."
+  },
+  "t1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/t1_recit.mp3",
+   "duree": 6.1,
+   "texte": "En mi tiempo se fumaban hierbas para curarse. Pero esta planta todavía no la conocía nadie."
+  },
+  "t1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/t1_question.mp3",
+   "duree": 3.0,
+   "texte": "¿Cuántas hojas de tabaco tiene una «manoque»? (en cifras)"
+  },
+  "t1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/t1_indice1.mp3",
+   "duree": 2.6,
+   "texte": "Buscad la palabra «manoques», en rojo."
+  },
+  "t1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/t1_apres.mp3",
+   "duree": 7.5,
+   "texte": "Veinticinco hojas, atadas en un manojo para la venta. El tabaco dio de comer a este pueblo mucho después de mí."
+  },
+  "t2_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/t2_recit.mp3",
+   "duree": 4.5,
+   "texte": "Un hombre la hizo entrar en Francia, creyendo que era un remedio."
+  },
+  "t2_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/t2_question.mp3",
+   "duree": 4.3,
+   "texte": "¿Cómo se llamaba el hombre que introdujo el tabaco en Francia? (su apellido)"
+  },
+  "t2_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/t2_indice1.mp3",
+   "duree": 4.5,
+   "texte": "Su nombre es Jean. Su apellido dio nombre a un veneno del tabaco."
+  },
+  "t2_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/t2_apres.mp3",
+   "duree": 6.2,
+   "texte": "Jean Nicot. Y su apellido sigue vivo en la nicotina. El secreto de Aymeric ya no está lejos."
+  },
+  "x1_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/x1_recit.mp3",
+   "duree": 2.9,
+   "texte": "Basta de leer. Veamos si tenéis memoria."
+  },
+  "x1_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/x1_question.mp3",
+   "duree": 8.1,
+   "texte": "¿Cuántos años separan el inicio de la construcción del viejo hospital y la toma de la abadía por el capitán protestante? (en cifras)"
+  },
+  "x1_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/x1_indice1.mp3",
+   "duree": 4.2,
+   "texte": "Retomad el año del capitán de los atriles y el del hospital."
+  },
+  "x1_apres": {
+   "fichier": "media/voix/saint-amand-de-coly/es/x1_apres.mp3",
+   "duree": 6.3,
+   "texte": "Ciento noventa y cuatro años. Tenéis buena memoria. La necesitaréis para la última prueba."
+  },
+  "niveau_ecuyer": {
+   "fichier": "media/voix/saint-amand-de-coly/es/niveau_ecuyer.mp3",
+   "duree": 8.4,
+   "texte": "Novicios, bienvenidos a la abadía. Soy Fray Guilhem. Os mostraré cada lugar y os ayudaré si os perdéis. Abrid bien los ojos."
+  },
+  "niveau_chevalier": {
+   "fichier": "media/voix/saint-amand-de-coly/es/niveau_chevalier.mp3",
+   "duree": 9.8,
+   "texte": "Canónigos, ya no os llevaré de la mano. Os diré adónde ir con enigmas, y mi ayuda será escasa. Demostradme que merecéis vuestro sitio en el coro."
+  },
+  "niveau_grandmaitre": {
+   "fichier": "media/voix/saint-amand-de-coly/es/niveau_grandmaitre.mp3",
+   "duree": 11.5,
+   "texte": "Padres abades… Pocos han llegado hasta aquí. Sin imagen, sin camino trazado, sin vuelta atrás. Solo vuestro ingenio y vuestra memoria os llevarán al secreto de Aymeric."
+  },
+  "final_recit": {
+   "fichier": "media/voix/saint-amand-de-coly/es/final_recit.mp3",
+   "duree": 27.3,
+   "texte": "Cuando llegó Aymeric, le confesé en voz baja a quién había recibido nuestro abad antes que a él: al arzobispo de Burdeos, Bertrand de Got. Poco después, ese hombre se convertía en papa con el nombre de Clemente… el que dejó que el rey destruyera la Orden del Temple. Aymeric sonrió, por primera vez. Escondió su secreto allí donde el papa había dormido: el último lugar donde a nadie se le ocurriría buscarlo."
+  },
+  "final_question": {
+   "fichier": "media/voix/saint-amand-de-coly/es/final_question.mp3",
+   "duree": 9.9,
+   "texte": "Poned vuestras cuatro cifras en el orden correcto: forman el año en que la abadía recibió al arzobispo Bertrand de Got, el futuro papa Clemente V."
+  },
+  "final_texte": {
+   "fichier": "media/voix/saint-amand-de-coly/es/final_texte.mp3",
+   "duree": 19.9,
+   "texte": "¡1304! Habéis roto el sello de la abadía. El secreto de Aymeric duerme donde durmió el futuro papa, y nadie lo ha buscado jamás allí. Lo guardé toda mi vida; desde ahora, lo guardáis conmigo. Grabad vuestros nombres en el pergamino de la Orden… y volved: otros sellos os esperan."
+  },
+  "final_question_ecuyer": {
+   "fichier": "media/voix/saint-amand-de-coly/es/final_question_ecuyer.mp3",
+   "duree": 12.3,
+   "texte": "Poned vuestras cuatro cifras en el orden correcto: forman el año en que la abadía recibió al futuro papa Clemente V, tres años antes del arresto de los templarios en 1307."
+  },
+  "final_indice1": {
+   "fichier": "media/voix/saint-amand-de-coly/es/final_indice1.mp3",
+   "duree": 4.4,
+   "texte": "Releed la vieja placa del atrio: menciona a ese huésped ilustre."
+  },
+  "final_indice2": {
+   "fichier": "media/voix/saint-amand-de-coly/es/final_indice2.mp3",
+   "duree": 4.8,
+   "texte": "Es tres años antes del arresto de los templarios, en 1307."
+  }
+ }
+}

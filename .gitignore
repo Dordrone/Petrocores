@@ -1,5 +1,6 @@
 Photos*iCloud/
 scenario/saint-genies/_travail/
+scenario/saint-amand-de-coly/_travail/
 scenario/voix-essais/
 *.MOV
 *.mov
@@ -23,3 +24,6 @@ graphify-out/
 
 # Documents administratifs privés (Kbis, attestation INPI…) — NE JAMAIS PUBLIER
 PRIVE_ne_pas_publier/
+
+# Dossier de travail des animations (copies d'images + vidéos brutes) — pas publié
+Dossier des modifications/
