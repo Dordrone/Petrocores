@@ -12,6 +12,11 @@
 ## ⚠ À LIRE EN PREMIER (02/12, Claude chat, à la demande de Gonzalo)
 ▶ ✅ LOT 1 PUBLIÉ le 07/12 (v31, voir Derniers faits). **07/12 — ORDRE DE TRAVAIL (Gonzalo : le chat « Saint-Geniès » est chef d'orchestre) : lire `ORDRE_DE_TRAVAIL_CODE.md` AVANT toute consigne ci-dessous.**
    LOT 1 Saint-Geniès (trajet Lauze + stats par code) PUIS LOT 2 Saint-Amand (branche git à part). Saint-Geniès en ligne, lancement 15/12 : ne rien casser.
+000. 🧪 07/12 après-midi (Claude Code, session St AmandColy) : Saint-Amand-de-Coly EN TEST pour Gonzalo seulement : https://escape-game-dordogne.fr/app-coly/?episode=saint-amand-de-coly
+   avec le code testeur **ENKY01** (épisode saint-amand-de-coly, 5 tél., 15 j). Copie de test `app-coly/` (<base href="../app/">, moteur de la branche `saint-amand` commit ba09cdb, sans service worker).
+   Voix de Guilhem : `app/media/voix/saint-amand-de-coly/` (champ `voix_index` de l'épisode). Clé : `scenario/saint-amand-de-coly/_travail/cle_saint-amand-de-coly.txt` (enregistrée sur le serveur).
+   ⚠ Rien de Saint-Geniès touché (app/app.js, sw v31, villages.json : Saint-Amand reste « bientôt »). Le moteur de la branche n'ira dans app/ qu'avec l'accord de Gonzalo (et des sessions Saint-Geniès).
+   Questions ouvertes : partie gratuite p0+p1 ? sens des parcours ? textes Guilhem du parchemin/silence (dans fabriquer_episode.py, à relire).
 000. **07/12 — NOUVEAU (Claude chat) : `CONSIGNES_SAINT-AMAND_APP_07-12.md`** : mettre Saint-Amand-de-Coly dans l'app
    (épisode prêt, 3 niveaux Novice/Chanoine/Abbé, narrateur Frère Guilhem, voix FR/EN/ES validées par Gonzalo).
    ⚠ Voix à ranger PAR VILLAGE (mêmes clés qu'à Saint-Geniès). Tester en local, montrer à Gonzalo, publier après son oui.
