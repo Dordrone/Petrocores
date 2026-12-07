@@ -17,6 +17,7 @@
    et ouverture du village dans `villages.json` : seulement avec le « oui » de Gonzalo, et en prévenant l'autre session ici.
 ▶ ✅ LOT 1 PUBLIÉ le 07/12 (v31, voir Derniers faits). **07/12 — ORDRE DE TRAVAIL (Gonzalo : le chat « Saint-Geniès » est chef d'orchestre) : lire `ORDRE_DE_TRAVAIL_CODE.md` AVANT toute consigne ci-dessous.**
    LOT 1 Saint-Geniès (trajet Lauze + stats par code) PUIS LOT 2 Saint-Amand (branche git à part). Saint-Geniès en ligne, lancement 15/12 : ne rien casser.
+000. ✅ PUBLIÉ v32 le 07/12 (commit 08f1d7c, session « Pétrocores ») — `CONSIGNES_ANIMATION_LA_TOURMENTE_07-12.md` : vidéo totem_la_tourmente.mp4 sur t1 (jouée à l'arrivée, son, « Touchez pour commencer »), photo sg_totem_dans_la_turmente_3.jpg, épisode rechiffré, sw v32 / VERSION_APP v32. Vérifié en local (Chevalier) et en ligne.
 000. 🧪 07/12 après-midi (Claude Code, session St AmandColy) : Saint-Amand-de-Coly EN TEST pour Gonzalo seulement : https://escape-game-dordogne.fr/app-coly/?episode=saint-amand-de-coly
    avec le code testeur **ENKY01** (épisode saint-amand-de-coly, 5 tél., 15 j). Copie de test `app-coly/` (<base href="../app/">, moteur de la branche `saint-amand` commit ba09cdb, sans service worker).
    Voix de Guilhem : `app/media/voix/saint-amand-de-coly/` (champ `voix_index` de l'épisode). Clé : `scenario/saint-amand-de-coly/_travail/cle_saint-amand-de-coly.txt` (enregistrée sur le serveur).
