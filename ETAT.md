@@ -16,6 +16,7 @@
    `fabriquer_episode.py` modifié (sauvegarde `_avant_11-12_vierge.py`), épisode rechiffré (seul m3 change). Testé 3 niveaux : trajet muet,
    voix à l'arrivée. Publication = episode.json + sw v34, sur le « oui » de Gonzalo (⚠ app.js a des changements partenaires NON publiés).
 
+000. ✅ PUBLIÉ le 11/12 (commit a5277a6, session « Pétrocores ») — CGV §9 Médiation : médiateur = CM2C (49 rue de Ponthieu 75008 Paris, www.cm2c.net, contact@cm2c.net, 01 89 47 00 14), réclamation écrite d'abord à contact@. Affichette vitrophanie de Gonzalo : Z:\GONZALO MIGUEZ\Entreprse Dordogne\Assurance\CM2C vitrophanie.pdf.
 000. ✅ PUBLIÉ le 11/12 (commit 94ba644, session « Pétrocores », oui de Gonzalo) — `CONSIGNES_RESEAUX_SOCIAUX_11-12.md` : icônes SVG Facebook/Instagram/YouTube/TikTok/WhatsApp (or/brun, titres FR/EN/ES) en pied des 4 pages + email ; bouton « Une question ? Écrivez-nous sur WhatsApp » sous les 2 boutons d'achat (message pré-rempli dans la langue, numéro seulement dans le lien wa.me, rendu par vitrine.js `reseaux()`). CGV « 10 € par code » publiées en même temps (accord de Gonzalo). vitrine.js : seuls les ajouts réseaux publiés, partenaires (?pv=) toujours en local. Jeu non touché (pas de nouvelle version sw).
 ▶ **07/12 (Gonzalo) — DEUX sessions Claude Code, qui se parlent par ce fichier (et les CONSIGNES_*.md) :**
    · session « Pétrocores » (Saint-Geniès) : Saint-Geniès + le jeu en ligne commun (`app/`, sw, `villages.json`, index des voix de Saint-Geniès, site, serveur) ;
