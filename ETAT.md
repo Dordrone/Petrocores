@@ -10,6 +10,13 @@
 > lisent D'ABORD ce fichier, les consignes en cours et les derniers commits (`git log --oneline -5`) AVANT de toucher à un fichier.
 
 ## ⚠ À LIRE EN PREMIER (02/12, Claude chat, à la demande de Gonzalo)
+▶ **11/12 (session « Pétrocores ») — VIERGE DU PORTAIL (m3) — ✅ PUBLIÉ v34 (commit 2855e9c, accord de Gonzalo ; app.js : seule la ligne VERSION_APP publiée, partenaires toujours en local) :** la voix de m3 partait dans l'église juste après
+   saint Roch (m3 était en « reponse » au même point que m2). m3 → étape GPS, point des photos IMG_0368/0369 de Gonzalo prises sous la
+   statue (44.9941125, 1.2505611, ~4 m), rayon 8 m, consigne_trajet FR/EN/ES « Ressortez de l'église sans bruit… », photo inchangée.
+   `fabriquer_episode.py` modifié (sauvegarde `_avant_11-12_vierge.py`), épisode rechiffré (seul m3 change). Testé 3 niveaux : trajet muet,
+   voix à l'arrivée. Publication = episode.json + sw v34, sur le « oui » de Gonzalo (⚠ app.js a des changements partenaires NON publiés).
+
+000. ✅ PUBLIÉ le 11/12 (commit 94ba644, session « Pétrocores », oui de Gonzalo) — `CONSIGNES_RESEAUX_SOCIAUX_11-12.md` : icônes SVG Facebook/Instagram/YouTube/TikTok/WhatsApp (or/brun, titres FR/EN/ES) en pied des 4 pages + email ; bouton « Une question ? Écrivez-nous sur WhatsApp » sous les 2 boutons d'achat (message pré-rempli dans la langue, numéro seulement dans le lien wa.me, rendu par vitrine.js `reseaux()`). CGV « 10 € par code » publiées en même temps (accord de Gonzalo). vitrine.js : seuls les ajouts réseaux publiés, partenaires (?pv=) toujours en local. Jeu non touché (pas de nouvelle version sw).
 ▶ **07/12 (Gonzalo) — DEUX sessions Claude Code, qui se parlent par ce fichier (et les CONSIGNES_*.md) :**
    · session « Pétrocores » (Saint-Geniès) : Saint-Geniès + le jeu en ligne commun (`app/`, sw, `villages.json`, index des voix de Saint-Geniès, site, serveur) ;
    · session « Pétrocores St AmandColy » : Saint-Amand-de-Coly seulement (branche `saint-amand`, `app-coly/`, `scenario/saint-amand-de-coly/`, voix de Guilhem).
@@ -153,6 +160,25 @@
   Décisions de Gonzalo (20/11) : il crée lui-même l'identifiant + mot de passe de chaque partenaire ; achat en ligne venu du QR d'un
   partenaire = Gonzalo encaisse 15 € et doit au partenaire 3 € MOINS les frais SumUp (réglage « commission en ligne », 2,62 € par défaut
   = 3 € − ~2,5 % de 15 €, À VÉRIFIER avec son tarif SumUp) ; vente encaissée au comptoir = le partenaire garde 3 € et doit 12 € (pas de frais).
+  · 08/12 (Gonzalo) : PRIX D'UN CODE = 10 € → défaut `vente_prix` du Worker passé à 10.00 et DÉPLOYÉ (version e85f761b, /api/offre = 10 vérifié ;
+    la vitrine et l'espace partenaire lisent ce prix). `cgv.html` corrigé (10 € par code) EN LOCAL, pas encore publié sur le site.
+    Commissions en ligne (base) : 2,50 € en ligne, 3,00 € au comptoir (le partenaire doit donc 7 € par code comptoir) — CONFIRMÉ par Gonzalo le 08/12 : on garde 3 €.
+  · 08/12 MOT DE PASSE OUBLIÉ (espace partenaire) — testé en local puis DÉPLOYÉ (version c4da2202, avec l'accord de Gonzalo ; envoi réel de l'email à vérifier par son essai) : lien « Mot de passe oublié ? » →
+    identifiant ou email → email (FR/EN/ES, depuis contact@) avec l'identifiant + un lien valable 1 h, une seule fois (table `petro_pv_reinit`,
+    empreinte SHA-256 du jeton ; max 3 liens/h/partenaire ; réponse identique que le compte existe ou non). Nouveau mot de passe ≥ 8 caractères,
+    anciennes sessions coupées, connexion directe. L'email est pris dans le champ « Contact » de la fiche. Routes `/api/pv/oubli`, `/api/pv/reinit`.
+  · 08/12 EMAIL DE BIENVENUE (admin, bouton « ✉ Bienvenue » par partenaire) — testé en local puis DÉPLOYÉ (version 51ee88ce, accord de Gonzalo ; envoi réel à vérifier par son essai) :
+    le serveur prépare le texte FR/EN/ES avec les chiffres du partenaire (prix, commission en ligne, comptoir, tickets imprimés 2,50 € =
+    `TICKET_MARGE`, accès à l'espace) ; Gonzalo relit/retouche, choisit l'adresse (essai possible vers la sienne), envoie (copie cachée contact@).
+    Colonne `bienvenue` (date, notée seulement si envoyé à l'adresse de la fiche). Routes GET/POST `/api/partenaires/bienvenue`.
+    ⚠ Les « tickets imprimés » (2,50 €) sont dans l'email mais PAS encore suivis par le logiciel (les codes comptoir comptent 3 €).
+  · 08/12 CARTE CADEAU (espace partenaire) — testé en local puis DÉPLOYÉ (version 8039fbf7, accord de Gonzalo) : après « Créer un code » (et bouton « 🖨 Carte » dans
+    « Mes ventes »), le partenaire imprime le code + QR sur une carte (FR/EN/ES au choix), avec en option « Offert à : nom » (colonne
+    `beneficiaire` de petro_codes, recopié dans la note ; route `/api/pv/nom`). Le nom n'est PAS dans le QR (le QR = lien de l'app + code).
+    Puis (version 40a15c74) : impression A4 vertical forcée (@page), carte plus grande, décor ⚔️🛡️ (+ 🎁 si carte cadeau).
+  · 08/12 (DÉPLOYÉ, version 96950e4f) : boutons « Désactiver / Réactiver » (accès + QR coupés, comptabilité gardée) et « Supprimer »
+    (pour les essais ; alerte + « tapez SUPPRIMER » s'il a des ventes ; codes clients gardés valables) — routes `/api/partenaires/actif`,
+    `/api/partenaires/supprimer`. Partenaire d'essai « Boulangerie ST Genies » (PCEW88, 0 vente) effacé en ligne à la demande de Gonzalo.
   · Serveur (`src/index.js`) : tables `petro_partenaires` (id = code du QR, identifiant, mdp PBKDF2, mode 'lien' | 'comptoir', commissions
     particulières), `petro_pv_sessions`, `petro_pv_visites`, `petro_pv_reglements` ; colonnes `pv`/`pv_commission` (ventes), `pv`/`pv_commission`/`pv_du`
     (codes), `pv` (évènements) — créées toutes seules au 1er appel comme le reste. Routes publiques `/api/pv/visite`, `/api/pv/connexion` ;
@@ -242,6 +268,7 @@
 - Tests sur téléphone (iPhone + Android) : GPS réel, voix MP3 et voix du téléphone, vidéos et sous-titres.
 
 ## Derniers faits (une ligne chacun ; détail dans ETAT_ARCHIVE.md)
+- 07/12 Claude Code (session promo) : compte à rebours en VRAIES animations vidéo — script `promo/compte_a_rebours/monter_jx_animations.py <J>` (banque de 15 moments pris dans toutes les animations des totems + Frère Aymeric, programme différent chaque jour J-7…J-1, bandeau de niveau, carte « Choisissez votre niveau… »). J-7 validé par Gonzalo et PROGRAMMÉ le 08/12 à 08:00 Paris sur Facebook + Instagram Dordrone, YouTube (https://youtube.com/shorts/VV-4RB48tgs) et TikTok. J-6 à J-1 fabriqués (`petrocores_J-<n>_anim_9x16.mp4`, copies dans promo/publication/), un style par jour (J-6 orbite autour du blason, J-5 téléphone + liste à cocher, J-4 vitrail, J-3 parchemin, J-2 polaroïds, J-1 « J-1 » géant), validés par Gonzalo le 08/12 et PROGRAMMÉS à 08:00 Paris du 09/12 au 14/12 sur Facebook + Instagram Dordrone, TikTok et YouTube (J-6 https://youtube.com/shorts/GIsTrn7fzcA, J-5 https://youtube.com/shorts/R-gipXPkZpI, J-4 https://youtube.com/shorts/-USx3U9oAGg, J-3 https://youtube.com/shorts/a9xEqRmQwDk, J-2 https://youtube.com/shorts/sutxqpMYOpo, J-1 https://youtube.com/shorts/Tl49Gp6dw88). Affiche A4 parchemin 300 dpi sans QR (« ICI vous pouvez jouer ! » + « Achetez votre ticket sur escape-game-dordogne.fr ») : `promo/affiche/faire_affiche.py` → affiche_A4_templiers.jpg/.pdf, pour impression chez L'Éclair.
 - 07/12 Claude Code (session « Pétrocores St AmandColy », exception validée par Gonzalo) : PUBLIÉ sw v31 = LOT 1 Saint-Geniès (commit e7de47a) : trajet La Lauze (moteur générique `via` + `zone_interdite` : flèche/carte vers la boucherie Gossinel puis l'étape, alerte rouge + bandeau + vibration après 5 s dans la zone, positions > 30 m ignorées ; testé en GPS simulé sur les 3 niveaux), 6 voix du dossier 9 (f2_apres, l1_consigne_trajet), épisode rechiffré ; Worker déployé : colonne `code` dans petro_events, admin Statistiques → tableau « Parties par code » + filtre « Joueur (code) » ; rattrapage sûr de 9 anciennes parties (`serveur/petrocores/rattrapage_codes_07-12.sql`, dont Sandrine SG-CC9Y-HT), 11 ambiguës laissées sans code ; bugs 5 et 6 marqués traités. Contrôle complet : 3 parcours × 3 niveaux → 1327 ✓, aucune voix manquante (m2 = silence voulu). Changements partenaires (?pv=) toujours NON publiés. ⚠ Cette session ne touche plus à Saint-Geniès en ligne : elle ne fait que Saint-Amand (branche `saint-amand`).
 - 04/12 Claude Code (session promo) : vidéo compte à rebours « J-11 » (29,4 s, FR, validée par Gonzalo) montée par `promo/compte_a_rebours/monter_jx.py [J]` (photos fixes + mouvement de caméra des 7 nouvelles animations, carte finale 20 codes TEMPLIER) ; PROGRAMMÉE le 04/12 à 18:00 Paris sur Facebook + Instagram Dordrone, YouTube DORDRONE (https://youtube.com/shorts/i3Nhwwnv5QE) et TikTok. Pour un autre jour : `python promo/compte_a_rebours/monter_jx.py 10` → petrocores_J-10_9x16.mp4.
 - 28/11 Claude Code (session promo) : vidéo de LANCEMENT du 15/12 (31,6 s, FR, voix d'Aymeric OmniVoice, validée par Gonzalo) montée par `promo/lancement_15-12/monter_lancement.py` ; carte finale « 20 codes testeurs offerts · valables 15 jours · à jouer sur place, à Saint-Geniès » + « Écris TEMPLIER en message privé » (jamais « de chez vous ») ; PROGRAMMÉE le 28/11 à 18:00 Paris sur Facebook + Instagram Dordrone, YouTube DORDRONE (https://youtube.com/shorts/rQxrVpc7_Zs) et TikTok.
