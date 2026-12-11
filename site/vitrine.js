@@ -91,6 +91,11 @@ const T = {
   // pied de page / pages légales
   mentions: { fr: 'Mentions légales', en: 'Legal notice', es: 'Aviso legal' },
   cgvLien: { fr: 'Conditions de vente', en: 'Terms of sale', es: 'Condiciones de venta' },
+  // 11/12 réseaux sociaux + WhatsApp (CONSIGNES_RESEAUX_SOCIAUX_11-12)
+  whatsapp: { fr: 'Une question ? Écrivez-nous sur WhatsApp', en: 'A question? Message us on WhatsApp', es: '¿Una pregunta? Escríbenos por WhatsApp' },
+  whatsappMessage: { fr: "Bonjour, j'ai une question sur l'escape game Pétrocores.", en: 'Hello, I have a question about the Pétrocores escape game.', es: 'Hola, tengo una pregunta sobre el escape game Pétrocores.' },
+  suivre: { fr: 'Suivez-nous sur {R}', en: 'Follow us on {R}', es: 'Síguenos en {R}' },
+  ecrire: { fr: 'Écrivez-nous sur WhatsApp', en: 'Message us on WhatsApp', es: 'Escríbenos por WhatsApp' },
   enFrancais: { fr: '', en: 'This legal text is available in French only.', es: 'Este texto legal solo está disponible en francés.' },
 };
 
@@ -140,7 +145,30 @@ function traduire() {
   document.querySelectorAll('.langues button').forEach(b => b.classList.toggle('actif', b.dataset.lang === lang));
   const fr = $('#en-francais');
   if (fr) { fr.textContent = t('enFrancais'); fr.hidden = lang === 'fr'; }
+  reseaux();
   if (window.rendrePage) window.rendrePage();
+}
+
+// 11/12 : réseaux sociaux (comptes DORDRONE) dans chaque pied de page [.reseaux], et lien WhatsApp des boutons [.b-whatsapp]
+// (numéro jamais affiché en clair : seulement dans le lien wa.me).
+const WHATSAPP = 'https://wa.me/33688608222';
+const RESEAUX = [
+  ['Facebook', 'https://www.facebook.com/profile.php?id=61582382312606', '<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>'],
+  ['Instagram', 'https://www.instagram.com/dordrone/', '<rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none"/>'],
+  ['YouTube', 'https://www.youtube.com/channel/UCaZeVsi65eP1w0o50agRVYw', '<rect x="2" y="5.5" width="20" height="13" rx="4"/><path d="m10 9.5 5 2.5-5 2.5z"/>'],
+  ['TikTok', 'https://www.tiktok.com/@xlloollxgonzo', '<path d="M15.5 3c.4 2.6 2 4.2 4.5 4.6v3.1c-1.7 0-3.2-.6-4.5-1.5v6.1a5.8 5.8 0 1 1-5.8-5.8h.6v3.1h-.6a2.7 2.7 0 1 0 2.7 2.7V3h3.1z"/>'],
+  ['WhatsApp', null, '<path d="M3.5 20.5l1.3-4.6A8.5 8.5 0 1 1 8.2 19.3z"/><path d="M9 8.3c.3-.6.9-.6 1.1 0l.6 1.5c.1.3 0 .6-.2.8l-.5.5c.6 1.2 1.6 2.2 2.8 2.8l.5-.5c.2-.2.5-.3.8-.2l1.5.6c.6.2.6.8 0 1.1-.8.6-1.8.8-2.8.3A8.3 8.3 0 0 1 9 10.9c-.4-1-.4-2 0-2.6z"/>'],
+];
+const lienWhatsapp = () => WHATSAPP + '?text=' + encodeURIComponent(t('whatsappMessage'));
+function reseaux() {
+  document.querySelectorAll('.reseaux').forEach(el => {
+    el.innerHTML = RESEAUX.map(([nom, url, svg]) => {
+      const titre = esc(url ? t('suivre', { R: nom }) : t('ecrire'));
+      return '<a href="' + esc(url || lienWhatsapp()) + '" target="_blank" rel="noopener" aria-label="' + titre + '" title="' + titre + '">'
+        + '<svg viewBox="0 0 24 24" aria-hidden="true">' + svg + '</svg></a>';
+    }).join('');
+  });
+  document.querySelectorAll('.b-whatsapp').forEach(a => { a.href = lienWhatsapp(); });
 }
 function boutonsLangue() {
   const l = $('.langues');
