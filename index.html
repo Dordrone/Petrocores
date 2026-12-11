@@ -3,11 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Pétrocores — Escape game en plein air à Saint-Geniès (Dordogne)</title>
-<meta name="description" content="Escape game en plein air à Saint-Geniès, Périgord noir. Sur votre téléphone, en autonomie, toute l'année. Gratuit jusqu'à l'église. En français, anglais et espagnol.">
-<meta name="theme-color" content="#1c1a17">
-<meta property="og:title" content="Pétrocores — L'escape game en plein air de Saint-Geniès">
+<title>Escape game en plein air en Dordogne, près de Sarlat – Pétrocores</title>
+<meta name="description" content="Escape game en plein air à Saint-Geniès, près de Sarlat (Périgord Noir). Sur votre téléphone, en famille ou entre amis, toute l'année. En français, anglais, espagnol.">
+<link rel="canonical" href="https://escape-game-dordogne.fr/">
+<link rel="alternate" hreflang="fr" href="https://escape-game-dordogne.fr/">
+<link rel="alternate" hreflang="en" href="https://escape-game-dordogne.fr/en/">
+<link rel="alternate" hreflang="es" href="https://escape-game-dordogne.fr/es/">
+<link rel="alternate" hreflang="x-default" href="https://escape-game-dordogne.fr/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pétrocores — l'escape game en plein air de Saint-Geniès (Dordogne)">
+<meta property="og:description" content="Escape game en plein air à Saint-Geniès, près de Sarlat (Périgord Noir). Sur votre téléphone, en famille ou entre amis, toute l'année. En français, anglais, espagnol.">
+<meta property="og:url" content="https://escape-game-dordogne.fr/">
 <meta property="og:image" content="https://escape-game-dordogne.fr/site/aymeric.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="es_ES">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "TouristAttraction",
+    "LocalBusiness"
+  ],
+  "name": "Pétrocores – escape game en plein air",
+  "description": "Escape game en plein air à Saint-Geniès, près de Sarlat (Périgord Noir). Sur votre téléphone, en famille ou entre amis, toute l'année. En français, anglais, espagnol.",
+  "url": "https://escape-game-dordogne.fr/",
+  "email": "contact@escape-game-dordogne.fr",
+  "priceRange": "10,00 €",
+  "image": [
+    "https://escape-game-dordogne.fr/site/aymeric.jpg",
+    "https://escape-game-dordogne.fr/scenario/saint-genies/photos/sg_chateau_place_1.jpg"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Saint-Geniès",
+    "postalCode": "24590",
+    "addressRegion": "Dordogne",
+    "addressCountry": "FR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 44.99414,
+    "longitude": 1.25383
+  },
+  "isAccessibleForFree": false,
+  "availableLanguage": [
+    "fr",
+    "en",
+    "es"
+  ],
+  "touristType": [
+    "Familles",
+    "Groupes d'amis"
+  ],
+  "makesOffer": {
+    "@type": "Offer",
+    "name": "Pétrocores – escape game en plein air",
+    "price": "10.00",
+    "priceCurrency": "EUR",
+    "url": "https://escape-game-dordogne.fr/",
+    "availability": "https://schema.org/InStock"
+  },
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "DORDRONE",
+    "email": "contact@escape-game-dordogne.fr",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Saint-Geniès",
+      "postalCode": "24590",
+      "addressCountry": "FR"
+    }
+  }
+}
+</script>
+<meta name="theme-color" content="#1c1a17">
 <link rel="icon" href="app/icons/icon-192.png">
 <link rel="apple-touch-icon" href="app/icons/apple-touch-icon.png">
 <script>
@@ -16,50 +86,55 @@
 </script>
 <link rel="stylesheet" href="site/vitrine.css">
 </head>
+<!-- Page fabriquée par outils/fabriquer_pages_langues.mjs à partir de outils/modele_accueil.html : ne pas la modifier à la main. -->
 <body data-page="accueil">
-<div id="bandeau-test" class="test" data-t="bandeauTest" hidden></div>
+<div id="bandeau-test" class="test" data-t="bandeauTest" hidden>🧪 MODE TEST — aucun paiement réel</div>
 
 <header class="entete">
-  <div class="langues"></div>
+  <nav class="langues"><a href="/" hreflang="fr" lang="fr" data-lang="fr" class="actif">Français</a><a href="/en/" hreflang="en" lang="en" data-lang="en">English</a><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></nav>
   <div class="page">
-    <h1><small>Pétrocores</small><span data-t="titre"></span></h1>
-    <p data-t="accroche"></p>
+    <h1><small>Pétrocores</small><span data-t="titre">L'escape game en plein air de Saint-Geniès</span></h1>
+    <p data-t="accroche">Octobre 1307. Le roi fait arrêter les Templiers. En fuite, Frère Aymeric a caché un secret dans ce village du Périgord noir. Téléphone en main, suivez sa trace de panneau en panneau et percez son secret.</p>
     <div class="boutons">
-      <button id="b-acheter" class="bouton" data-t="acheter" disabled></button>
-      <button id="b-offrir" class="bouton or" data-t="offrir" hidden></button>
-      <a class="bouton second" href="app/?episode=saint-genies" data-t="essayer"></a>
-      <a class="bouton whatsapp b-whatsapp" href="#" target="_blank" rel="noopener" data-t="whatsapp"></a>
+      <button id="b-acheter" class="bouton" data-t="acheter" disabled>Acheter un code — 10,00 €</button>
+      <button id="b-offrir" class="bouton or" data-t="offrir" hidden>🎁 Offrir</button>
+      <a class="bouton second b-essayer" href="app/?episode=saint-genies" data-t="essayer">Essayer gratuitement</a>
+      <a class="bouton whatsapp b-whatsapp" href="#" target="_blank" rel="noopener" data-t="whatsapp">Une question ? Écrivez-nous sur WhatsApp</a>
     </div>
-    <p class="lien-testeur"><a href="app/?episode=saint-genies&amp;testeur=1" data-t="testeur"></a></p>
+    <p class="lien-testeur"><a class="b-essayer" href="app/?episode=saint-genies&amp;testeur=1" data-t="testeur">🐞 Mode testeur (avec un code testeur)</a></p>
   </div>
 </header>
 
 <main class="page">
-  <h2 data-t="hComment"></h2>
-  <ol id="comment" class="etapes"></ol>
+  <h2 data-t="hComment">Comment ça marche</h2>
+  <ol id="comment" class="etapes"><li>Achetez votre code en ligne : il s'affiche aussitôt et arrive par email.</li><li>Rendez-vous sur le parking du lavoir de Saint-Geniès, quand vous voulez, de jour.</li><li>Ouvrez le jeu, entrez votre code et laissez Frère Aymeric vous guider.</li></ol>
   <div class="photos">
-    <img src="scenario/saint-genies/photos/sg_chateau_place_1.jpg" alt="Saint-Geniès : le château" loading="lazy">
-    <img src="scenario/saint-genies/photos/sg_eglise_vierge_portail.jpg" alt="Saint-Geniès : l'église" loading="lazy">
-    <img src="scenario/saint-genies/photos/sg_totem_la_chapelle_4.jpg" alt="Saint-Geniès : la chapelle" loading="lazy">
+    <img src="scenario/saint-genies/photos/sg_chateau_place_1.jpg" data-alt="alt1" alt="Le château de Saint-Geniès, Périgord Noir" loading="lazy">
+    <img src="scenario/saint-genies/photos/sg_eglise_vierge_portail.jpg" data-alt="alt2" alt="L'église de Saint-Geniès, étape de l'escape game" loading="lazy">
+    <img src="scenario/saint-genies/photos/sg_totem_la_chapelle_4.jpg" data-alt="alt3" alt="Un panneau du jeu devant la chapelle" loading="lazy">
   </div>
 
-  <h2 data-t="hQuetes"></h2>
-  <div id="quetes" class="quetes"></div>
-  <p class="note" data-t="quetesNote"></p>
+  <h2 data-t="hSortie">Une sortie originale en Dordogne, près de Sarlat</h2>
+  <p data-t="sortie1">Pétrocores est un escape game en plein air — un jeu de piste à énigmes — à Saint-Geniès, l'un des villages les plus typiques du Périgord Noir, avec ses toits de lauzes, à 15 minutes de Sarlat-la-Canéda. Pas de salle fermée : c'est le village entier qui devient le terrain de jeu. Votre téléphone vous guide de lieu en lieu, du château à la chapelle du Cheylard, avec des énigmes, des vidéos et la voix de Frère Aymeric.</p>
+  <p data-t="sortie2">Une activité à faire en famille, entre amis ou en couple, toute l'année, même en hiver, à votre rythme et sans réservation. Facile à combiner avec une journée à Sarlat, à Lascaux (Montignac) ou dans la vallée de la Vézère.</p>
 
-  <h2 data-t="hInfos"></h2>
-  <ul id="infos" class="infos"></ul>
+  <h2 data-t="hQuetes">Les 3 quêtes</h2>
+  <div id="quetes" class="quetes"><div class="quete"><h3>🛡 Écuyer</h3><div class="sous">Débutant · environ 45 min</div><p>Idéal en famille, avec des enfants ou pour une première fois. Le jeu vous montre la photo de chaque lieu et la distance qui vous en sépare. Deux indices par énigme, pénalités légères. Un parcours facile dans le bourg.</p></div><div class="quete"><h3>⚔ Chevalier</h3><div class="sous">Intermédiaire · environ 1 h 15</div><p>Pour ceux qui ont fini l'Écuyer ou qui aiment chercher. Quatre lieux de plus, jusqu'à la chapelle du Cheylard. Plus de photo : Frère Aymeric décrit chaque lieu par une énigme (la photo devient un indice). Un seul indice par énigme, pénalités doublées. Ça monte un peu : bonnes chaussures conseillées.</p></div><div class="quete"><h3>✠ Grand Maître</h3><div class="sous">Expert · environ 2 h</div><p>Pour les équipes aguerries. Tous les lieux de la balade, jusqu'à la chapelle du Cheylard où se cache le secret d'Aymeric. Ni photo ni distance : seulement l'énigme et la boussole. Questions de mémoire, message chiffré final, pas de bouton « Passer », pénalités triplées. Votre temps entre au classement des Grands Maîtres.</p></div></div>
+  <p class="note" data-t="quetesNote">Un code ouvre les trois quêtes le jour de votre venue.</p>
 
-  <h2 data-t="hFaq"></h2>
-  <dl id="faq" class="faq"></dl>
+  <h2 data-t="hInfos">Infos pratiques</h2>
+  <ul id="infos" class="infos"><li>En autonomie, toute l'année, de jour.</li><li>Votre code est valable un jour : il s'active sur place à Saint-Geniès, sur 2 téléphones, jusqu'à minuit. Vous avez 12 mois pour venir jouer.</li><li>En français, anglais ou espagnol, avec la voix de Frère Aymeric.</li><li>Gratuit jusqu'à l'église : essayez avant d'acheter.</li><li>Prévoyez un téléphone chargé et des données mobiles (vidéos et voix).</li><li>Le village est habité : respectez les lieux, la circulation et le silence dans l'église.</li></ul>
+
+  <h2 data-t="hFaq">Questions fréquentes</h2>
+  <dl id="faq" class="faq"><dt>Combien de joueurs ?</dt><dd>Autant que vous voulez par code ; l'idéal est 2 à 6 par téléphone.</dd><dt>Avec des enfants ?</dt><dd>Oui, la quête Écuyer est faite pour ça. Les poussettes passent sur l'Écuyer ; ça monte un peu vers la chapelle.</dd><dt>On peut s'arrêter et reprendre ?</dt><dd>Oui, la partie reste sur le téléphone.</dd><dt>Un souci ?</dt><dd>Écrivez à contact@escape-game-dordogne.fr.</dd></dl>
 
   <div class="boutons" style="margin-top:28px">
-    <button id="b-acheter-2" class="bouton" data-t="acheter" disabled></button>
-    <a class="bouton whatsapp b-whatsapp" href="#" target="_blank" rel="noopener" data-t="whatsapp"></a>
+    <button id="b-acheter-2" class="bouton" data-t="acheter" disabled>Acheter un code — 10,00 €</button>
+    <a class="bouton whatsapp b-whatsapp" href="#" target="_blank" rel="noopener" data-t="whatsapp">Une question ? Écrivez-nous sur WhatsApp</a>
   </div>
 
   <footer>
-    <a href="mentions.html" data-t="mentions"></a> · <a href="cgv.html" data-t="cgvLien"></a> · <a href="mailto:contact@escape-game-dordogne.fr">contact@escape-game-dordogne.fr</a>
+    <a href="mentions.html" data-t="mentions">Mentions légales</a> · <a href="cgv.html" data-t="cgvLien">Conditions de vente</a> · <a href="mailto:contact@escape-game-dordogne.fr">contact@escape-game-dordogne.fr</a>
     <div class="reseaux"></div>
     <p>DORDRONE · Saint-Geniès, Dordogne</p>
   </footer>
@@ -68,19 +143,19 @@
 <div id="achat" class="fond" hidden>
   <form id="f-achat" class="panneau" novalidate>
     <button type="button" class="fermer" aria-label="×">×</button>
-    <h2 id="h-achat"></h2>
-    <label for="f-email" data-t="email"></label>
+    <h2 id="h-achat" data-t="hAchat">Acheter votre code</h2>
+    <label for="f-email" data-t="email">Votre email (pour recevoir le code)</label>
     <input id="f-email" type="email" autocomplete="email" inputmode="email" required>
     <div id="z-cadeau" hidden>
-      <label for="f-prenom" data-t="prenom"></label>
+      <label for="f-prenom" data-t="prenom">Prénom du destinataire</label>
       <input id="f-prenom" type="text" maxlength="40" autocomplete="off">
-      <label for="f-message" data-t="message"></label>
+      <label for="f-message" data-t="message">Petit mot (facultatif)</label>
       <textarea id="f-message" maxlength="300"></textarea>
     </div>
-    <label class="case"><input id="f-cgv" type="checkbox"><span data-html="cgv"></span></label>
+    <label class="case"><input id="f-cgv" type="checkbox"><span data-html="cgv">J'accepte les <a href="cgv.html" target="_blank">conditions générales de vente</a> et je demande à recevoir mon code tout de suite : je renonce donc à mon droit de rétractation.</span></label>
     <div class="erreur" id="erreur" role="alert"></div>
-    <button id="b-payer" class="bouton" type="submit"></button>
-    <p class="securise">🔒 <span data-t="securise"></span><br><small data-t="tva"></small></p>
+    <button id="b-payer" class="bouton" type="submit" data-t="payer">Payer 10,00 € par carte</button>
+    <p class="securise">🔒 <span data-t="securise">Paiement sécurisé par SumUp</span><br><small data-t="tva">TVA non applicable, art. 293 B du CGI</small></p>
   </form>
 </div>
 

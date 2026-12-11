@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{{HEAD}}
+<meta name="theme-color" content="#1c1a17">
+<link rel="icon" href="app/icons/icon-192.png">
+<link rel="apple-touch-icon" href="app/icons/apple-touch-icon.png">
+<script>
+  // Anciens liens et QR vers la racine avec ?code= ou ?episode= : on les envoie au jeu, comme avant.
+  if (/[?&](code|episode)=/.test(location.search)) location.replace('app/index.html' + location.search);
+</script>
+<link rel="stylesheet" href="site/vitrine.css">
+</head>
+<!-- Page fabriquée par outils/fabriquer_pages_langues.mjs à partir de outils/modele_accueil.html : ne pas la modifier à la main. -->
+<body data-page="accueil">
+<div id="bandeau-test" class="test" data-t="bandeauTest" hidden></div>
+
+<header class="entete">
+  <nav class="langues">{{LANGUES}}</nav>
+  <div class="page">
+    <h1><small>Pétrocores</small><span data-t="titre"></span></h1>
+    <p data-t="accroche"></p>
+    <div class="boutons">
+      <button id="b-acheter" class="bouton" data-t="acheter" disabled></button>
+      <button id="b-offrir" class="bouton or" data-t="offrir" hidden></button>
+      <a class="bouton second b-essayer" href="app/?episode=saint-genies" data-t="essayer"></a>
+      <a class="bouton whatsapp b-whatsapp" href="#" target="_blank" rel="noopener" data-t="whatsapp"></a>
+    </div>
+    <p class="lien-testeur"><a class="b-essayer" href="app/?episode=saint-genies&amp;testeur=1" data-t="testeur"></a></p>
+  </div>
+</header>
+
+<main class="page">
+  <h2 data-t="hComment"></h2>
+  <ol id="comment" class="etapes"></ol>
+  <div class="photos">
+    <img src="scenario/saint-genies/photos/sg_chateau_place_1.jpg" data-alt="alt1" alt="" loading="lazy">
+    <img src="scenario/saint-genies/photos/sg_eglise_vierge_portail.jpg" data-alt="alt2" alt="" loading="lazy">
+    <img src="scenario/saint-genies/photos/sg_totem_la_chapelle_4.jpg" data-alt="alt3" alt="" loading="lazy">
+  </div>
+
+  <h2 data-t="hSortie"></h2>
+  <p data-t="sortie1"></p>
+  <p data-t="sortie2"></p>
+
+  <h2 data-t="hQuetes"></h2>
+  <div id="quetes" class="quetes"></div>
+  <p class="note" data-t="quetesNote"></p>
+
+  <h2 data-t="hInfos"></h2>
+  <ul id="infos" class="infos"></ul>
+
+  <h2 data-t="hFaq"></h2>
+  <dl id="faq" class="faq"></dl>
+
+  <div class="boutons" style="margin-top:28px">
+    <button id="b-acheter-2" class="bouton" data-t="acheter" disabled></button>
+    <a class="bouton whatsapp b-whatsapp" href="#" target="_blank" rel="noopener" data-t="whatsapp"></a>
+  </div>
+
+  <footer>
+    <a href="mentions.html" data-t="mentions"></a> · <a href="cgv.html" data-t="cgvLien"></a> · <a href="mailto:contact@escape-game-dordogne.fr">contact@escape-game-dordogne.fr</a>
+    <div class="reseaux"></div>
+    <p>DORDRONE · Saint-Geniès, Dordogne</p>
+  </footer>
+</main>
+
+<div id="achat" class="fond" hidden>
+  <form id="f-achat" class="panneau" novalidate>
+    <button type="button" class="fermer" aria-label="×">×</button>
+    <h2 id="h-achat" data-t="hAchat"></h2>
+    <label for="f-email" data-t="email"></label>
+    <input id="f-email" type="email" autocomplete="email" inputmode="email" required>
+    <div id="z-cadeau" hidden>
+      <label for="f-prenom" data-t="prenom"></label>
+      <input id="f-prenom" type="text" maxlength="40" autocomplete="off">
+      <label for="f-message" data-t="message"></label>
+      <textarea id="f-message" maxlength="300"></textarea>
+    </div>
+    <label class="case"><input id="f-cgv" type="checkbox"><span data-html="cgv"></span></label>
+    <div class="erreur" id="erreur" role="alert"></div>
+    <button id="b-payer" class="bouton" type="submit" data-t="payer"></button>
+    <p class="securise">🔒 <span data-t="securise"></span><br><small data-t="tva"></small></p>
+  </form>
+</div>
+
+<script src="site/vitrine.js"></script>
+<script src="site/accueil-video.js"></script>
+</body>
+</html>

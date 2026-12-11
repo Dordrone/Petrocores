@@ -170,3 +170,12 @@ html.video-ouverte, html.video-ouverte body { overflow: hidden; }
   font: 20px/1.35 Georgia, serif; color: #fff; text-shadow: 0 1px 3px #000;
   pointer-events: none;
 }
+
+/* 11/12 référencement : langues en liens (page d'accueil /, /en/, /es/) + bandeau « English version » sur / */
+.langues a {
+  background: rgba(28, 26, 23, .55); color: var(--parchemin); border: 1px solid rgba(244, 234, 213, .5);
+  border-radius: 6px; padding: 3px 8px; font-size: 14px; text-decoration: none;
+}
+.langues a.actif { background: var(--parchemin); color: var(--encre); }
+.bandeau-langue { margin: 0; padding: 8px 12px; text-align: center; background: var(--parchemin); font-size: 15px; }
+.bandeau-langue a { color: var(--rouge); font-weight: bold; }

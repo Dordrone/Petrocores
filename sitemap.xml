@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://escape-game-dordogne.fr/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://escape-game-dordogne.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://escape-game-dordogne.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://escape-game-dordogne.fr/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://escape-game-dordogne.fr/"/>
+  </url>
+  <url>
+    <loc>https://escape-game-dordogne.fr/en/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://escape-game-dordogne.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://escape-game-dordogne.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://escape-game-dordogne.fr/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://escape-game-dordogne.fr/"/>
+  </url>
+  <url>
+    <loc>https://escape-game-dordogne.fr/es/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://escape-game-dordogne.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://escape-game-dordogne.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://escape-game-dordogne.fr/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://escape-game-dordogne.fr/"/>
+  </url>
+  <url>
+    <loc>https://escape-game-dordogne.fr/cgv.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://escape-game-dordogne.fr/mentions.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+</urlset>

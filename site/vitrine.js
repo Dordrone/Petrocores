@@ -97,7 +97,25 @@ const T = {
   suivre: { fr: 'Suivez-nous sur {R}', en: 'Follow us on {R}', es: 'Síguenos en {R}' },
   ecrire: { fr: 'Écrivez-nous sur WhatsApp', en: 'Message us on WhatsApp', es: 'Escríbenos por WhatsApp' },
   enFrancais: { fr: '', en: 'This legal text is available in French only.', es: 'Este texto legal solo está disponible en francés.' },
+  // 11/12 référencement (CONSIGNES_REFERENCEMENT_11-12, textes relus par Claude chat) : aussi écrits en dur dans /, /en/, /es/
+  // par outils/fabriquer_pages_langues.mjs (relancer ce script après toute modification d'un texte de la page d'accueil).
+  hSortie: { fr: 'Une sortie originale en Dordogne, près de Sarlat', en: 'A unique day out in the Dordogne, near Sarlat', es: 'Una excursión original en la Dordoña, cerca de Sarlat' },
+  sortie1: {
+    fr: "Pétrocores est un escape game en plein air — un jeu de piste à énigmes — à Saint-Geniès, l'un des villages les plus typiques du Périgord Noir, avec ses toits de lauzes, à 15 minutes de Sarlat-la-Canéda. Pas de salle fermée : c'est le village entier qui devient le terrain de jeu. Votre téléphone vous guide de lieu en lieu, du château à la chapelle du Cheylard, avec des énigmes, des vidéos et la voix de Frère Aymeric.",
+    en: 'Pétrocores is an outdoor escape game — a treasure hunt full of riddles — in Saint-Geniès, one of the most charming villages of the Périgord Noir, with its traditional stone roofs, 15 minutes from Sarlat-la-Canéda. No locked room: the whole village is your playground. Your phone guides you from place to place, from the castle to the Cheylard chapel, with riddles, videos and the voice of Brother Aymeric — entirely in English.',
+    es: 'Pétrocores es un escape game al aire libre —un juego de pistas con enigmas— en Saint-Geniès, uno de los pueblos más típicos del Périgord Negro, con sus tejados de losas de piedra, a 15 minutos de Sarlat-la-Canéda. Sin sala cerrada: todo el pueblo se convierte en el terreno de juego. El móvil os guía de lugar en lugar, del castillo a la capilla del Cheylard, con enigmas, vídeos y la voz de Fray Aymeric, totalmente en español.',
+  },
+  sortie2: {
+    fr: 'Une activité à faire en famille, entre amis ou en couple, toute l\'année, même en hiver, à votre rythme et sans réservation. Facile à combiner avec une journée à Sarlat, à Lascaux (Montignac) ou dans la vallée de la Vézère.',
+    en: 'A great thing to do in the Dordogne with family, friends or as a couple, all year round, even in winter, at your own pace and with no booking needed. Easy to combine with a day in Sarlat, at Lascaux (Montignac) or in the Vézère valley.',
+    es: 'Una actividad para hacer en familia, con amigos o en pareja, todo el año, incluso en invierno, a vuestro ritmo y sin reserva. Fácil de combinar con un día en Sarlat, en Lascaux (Montignac) o en el valle del Vézère.',
+  },
+  alt1: { fr: 'Le château de Saint-Geniès, Périgord Noir', en: 'Saint-Geniès castle, Périgord Noir, Dordogne', es: 'El castillo de Saint-Geniès, Périgord Negro' },
+  alt2: { fr: "L'église de Saint-Geniès, étape de l'escape game", en: 'Saint-Geniès church, a stop of the escape game', es: 'La iglesia de Saint-Geniès, etapa del escape game' },
+  alt3: { fr: 'Un panneau du jeu devant la chapelle', en: 'A game sign in front of the chapel', es: 'Un panel del juego delante de la capilla' },
 };
+// Adresse et nom de chaque version de la page d'accueil (/, /en/, /es/).
+const PAGES_LANGUE = { fr: ['/', 'Français'], en: ['/en/', 'English'], es: ['/es/', 'Español'] };
 
 // Le vrai site parle au serveur en ligne ; en local, « ?serveur=http://localhost:8787 » vise le serveur de test.
 const PARAMS = new URLSearchParams(location.search);
@@ -112,8 +130,15 @@ const EMAIL_AUTO = true;
 const LANGUES = ['fr', 'en', 'es'];
 function lire(k) { try { return localStorage.getItem(k); } catch { return null; } }
 function ecrire(k, v) { try { localStorage.setItem(k, v); } catch { /* navigation privée */ } }
-let lang = PARAMS.get('lang') || lire('petrocores_vitrine_lang') || (navigator.language || 'fr').slice(0, 2);
+// 11/12 référencement : /en/ et /es/ ont leur langue imposée par la page (<html lang>), avant ?lang= et le choix mémorisé.
+// Sur la page d'accueil /, la langue du navigateur ne change plus le texte (Google lit / en français) : elle affiche un bandeau
+// vers /en/ ou /es/. ?lang= et le choix mémorisé restent valables partout.
+const ACCUEIL = document.body && document.body.dataset.page === 'accueil';
+const LANG_PAGE = ['en', 'es'].includes(document.documentElement.lang) ? document.documentElement.lang : '';
+const LANG_NAV = (navigator.language || 'fr').slice(0, 2);
+let lang = LANG_PAGE || PARAMS.get('lang') || lire('petrocores_vitrine_lang') || (ACCUEIL ? 'fr' : LANG_NAV);
 if (!LANGUES.includes(lang)) lang = 'fr';
+if (LANG_PAGE) ecrire('petrocores_vitrine_lang', LANG_PAGE);
 
 const t = (cle, vars) => {
   let s = (T[cle] && (T[cle][lang] ?? T[cle].fr)) ?? cle;
@@ -142,7 +167,8 @@ function traduire() {
   document.documentElement.lang = lang;
   document.querySelectorAll('[data-t]').forEach(e => { e.textContent = t(e.dataset.t, { PRIX: prixTexte(), VALIDITE: validiteTexte(), APPAREILS: appareils() }); });
   document.querySelectorAll('[data-html]').forEach(e => { e.innerHTML = t(e.dataset.html); });
-  document.querySelectorAll('.langues button').forEach(b => b.classList.toggle('actif', b.dataset.lang === lang));
+  document.querySelectorAll('[data-alt]').forEach(e => { e.alt = t(e.dataset.alt); });
+  document.querySelectorAll('.langues [data-lang]').forEach(b => b.classList.toggle('actif', b.dataset.lang === lang));
   const fr = $('#en-francais');
   if (fr) { fr.textContent = t('enFrancais'); fr.hidden = lang === 'fr'; }
   reseaux();
@@ -173,12 +199,36 @@ function reseaux() {
 function boutonsLangue() {
   const l = $('.langues');
   if (!l) return;
+  if (ACCUEIL) { liensLangue(l); return; }
   l.innerHTML = LANGUES.map(x => '<button type="button" data-lang="' + x + '">' + x.toUpperCase() + '</button>').join('');
   l.addEventListener('click', e => {
     const b = e.target.closest('button');
     if (!b) return;
     lang = b.dataset.lang; ecrire('petrocores_vitrine_lang', lang); traduire();
   });
+}
+
+// 11/12 référencement : sur la page d'accueil, les langues sont de vrais liens vers /, /en/, /es/ (paramètres gardés, ex. ?pv=).
+function liensLangue(l) {
+  const q = new URLSearchParams(location.search);
+  q.delete('lang');
+  const suite = (q.toString() ? '?' + q : '') + location.hash;
+  l.innerHTML = LANGUES.map(x => '<a href="' + esc(PAGES_LANGUE[x][0] + suite) + '" hreflang="' + x + '" lang="' + x + '" data-lang="' + x + '">'
+    + esc(PAGES_LANGUE[x][1]) + '</a>').join('');
+  l.addEventListener('click', e => { const a = e.target.closest('a[data-lang]'); if (a) ecrire('petrocores_vitrine_lang', a.dataset.lang); });
+  // Sur /, navigateur en anglais ou en espagnol : petit bandeau vers la bonne version (jamais de redirection automatique).
+  if (!LANG_PAGE && lang === 'fr' && (LANG_NAV === 'en' || LANG_NAV === 'es')) {
+    const b = document.createElement('p');
+    b.className = 'bandeau-langue';
+    b.innerHTML = '<a href="' + esc(PAGES_LANGUE[LANG_NAV][0] + suite) + '" hreflang="' + LANG_NAV + '" lang="' + LANG_NAV + '">'
+      + (LANG_NAV === 'en' ? '🇬🇧 English version' : '🇪🇸 Versión en español') + '</a>';
+    b.querySelector('a').addEventListener('click', () => ecrire('petrocores_vitrine_lang', LANG_NAV));
+    document.body.prepend(b);
+  }
+  // Sur /en/ et /es/ : « Essayer gratuitement » ouvre le jeu dans la langue de la page (le jeu lit petrocores_langue).
+  if (LANG_PAGE) document.querySelectorAll('.b-essayer').forEach(a => a.addEventListener('click', () => {
+    try { localStorage.setItem('petrocores_langue', JSON.stringify(LANG_PAGE)); } catch { /* navigation privée */ }
+  }));
 }
 
 async function chargerOffre() {
