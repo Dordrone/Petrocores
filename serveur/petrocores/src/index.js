@@ -689,6 +689,21 @@ export default {
           return json(req, { ok: true });
         } catch (e) { return json(req, { ok: false, erreur: txt(String((e && e.message) || e), 200) }); }
       }
+      // 11/12 contrôle de la clé SumUp SANS paiement (CONSIGNES_VENTE_REELLE_11-12) : demande à SumUp « qui suis-je ? ».
+      // Ne renvoie ni la clé ni le code marchand complet : seulement ses 2 premiers caractères et s'il correspond au secret.
+      if (req.method === 'GET' && url.pathname === '/api/sumup-verif') {
+        if (!env.SUMUP_API_KEY) return json(req, { ok: false, erreur: 'clé SumUp absente' });
+        const r = await fetch(SUMUP + '/me', { headers: { Authorization: 'Bearer ' + env.SUMUP_API_KEY } });
+        const d = await r.json().catch(() => ({}));
+        const p = d.merchant_profile || {};
+        const code = String(p.merchant_code || '');
+        return json(req, {
+          ok: r.ok, http: r.status, mode_test: modeTest(env),
+          code_debut: code ? code.slice(0, 2) + '…' : '', code_identique: !!code && code === env.SUMUP_MERCHANT_CODE,
+          nom: txt(p.company_name || (p.doing_business_as || {}).business_name || '', 80), pays: txt(p.country || '', 10),
+          sandbox: /sandbox|test/i.test(JSON.stringify(p.doing_business_as || {}) + ' ' + (p.company_name || '')),
+        });
+      }
       if (req.method === 'GET' && url.pathname === '/api/ventes.csv') {
         const lignes = [['commande', 'date', 'email', 'montant', 'statut', 'statut_sumup', 'transaction', 'code', 'cadeau', 'prenom', 'langue', 'test', 'email_envoye']
           .map(csvCase).join(';')];
